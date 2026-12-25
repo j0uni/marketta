@@ -1,0 +1,3268 @@
+# Marketta: tr. See README.md in this folder.
+
+# Menu (appearance.cpp)
+en: &Themes
+to: &Temalar
+
+# Menu command (appearance.cpp)
+en: Follow System Theme
+to: Sistem Temasını Kullan
+
+# Menu (appearance.cpp)
+en: Light
+context: themes
+to: Açık
+
+# Menu (appearance.cpp)
+en: Dark
+context: themes
+to: Koyu
+
+# Menu (blockmenu.cpp)
+en: Block
+to: Blok
+
+# Menu command (blockmenu.cpp)
+en: Duplicate Block
+to: Bloğu Çoğalt
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph Before
+to: Öncesine Yeni Paragraf
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph After
+to: Sonrasına Yeni Paragraf
+
+# Menu command (blockmenu.cpp)
+en: Move Block Up
+to: Bloğu Yukarı Taşı
+
+# Menu command (blockmenu.cpp)
+en: Move Block Down
+to: Bloğu Aşağı Taşı
+
+# Menu (blockmenu.cpp)
+en: Turn Into
+to: Şuna Dönüştür
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Paragraph
+to: Paragraf
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Heading %1
+to: Başlık %1
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Quote
+to: Alıntı
+
+# Menu command (blockmenu.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Code Block
+to: Kod Bloğu
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Math Block
+to: Formül Bloğu
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: HTML Block
+to: HTML Bloğu
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Unordered List
+to: Sırasız Liste
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Ordered List
+to: Sıralı Liste
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Task List
+to: Görev Listesi
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Markdown
+to: Bloğu Markdown Olarak Kopyala
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as HTML Code
+to: Bloğu HTML Kodu Olarak Kopyala
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Rich Text
+to: Bloğu Zengin Metin Olarak Kopyala
+
+# Menu command (blockmenu.cpp)
+en: Delete Block
+to: Bloğu Sil
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Cut
+to: Kes
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp); Button (viewer.cpp)
+en: Copy
+to: Kopyala
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Paste
+to: Yapıştır
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as Markdown
+to: Markdown Olarak Kopyala
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as HTML Code
+to: HTML Kodu Olarak Kopyala
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp); Context menu of a text field (translation.cpp)
+en: Select All
+to: Tümünü Seç
+
+# Context menu (blockmenu.cpp)
+en: Look Up
+to: Sözlükte Bul
+
+# Hint in an empty field (commands.cpp)
+en: Run a command
+to: Bir komut çalıştırın
+
+# Title of a window (commands.cpp)
+en: Keyboard Shortcuts
+to: Klavye Kısayolları
+
+# Hint in an empty field (commands.cpp)
+en: Filter commands or shortcuts
+to: Komutları veya kısayolları süzün
+
+# List of shortcuts (commands.cpp)
+en: Command
+to: Komut
+
+# List of shortcuts (commands.cpp)
+en: Shortcut
+to: Kısayol
+
+# Button (commands.cpp)
+en: Assign
+to: Ata
+
+# Button (commands.cpp)
+en: Remove
+to: Kaldır
+
+# Button (commands.cpp)
+en: Use Default
+to: Saptanmışı Kullan
+
+# Question in a dialog (commands.cpp)
+en: Shortcut in use
+to: Kısayol kullanımda
+
+# Question in a dialog (commands.cpp)
+en: %1 belongs to “%2”. Remove it there and use it here?
+to: %1 kısayolu “%2” komutuna ait. Oradan kaldırılıp burada kullanılsın mı?
+
+# Hint in an empty field (commands.cpp)
+en: Open a note by name
+to: Adıyla bir not açın
+
+# Message in place of a diagram (diagrams.cpp)
+en: This chart is longer than 50,000 characters.
+to: Bu grafik 50.000 karakterden uzun.
+
+# Message in place of a diagram (diagramsource.cpp, mermaid.cpp)
+en: Line %1 · %2
+to: Satır %1 · %2
+
+# Message in place of a diagram (diagramsource.cpp); Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Flowchart
+to: Akış Şeması
+
+# Message in place of a diagram (diagramsource.cpp)
+en: Sequence diagram
+to: Sıra diyagramı
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this is not a symbol or a connection.
+to: bu bir simge veya bağlantı değil.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this kind of symbol is not supported.
+to: bu simge türü desteklenmiyor.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this connection is not supported.
+to: bu bağlantı desteklenmiyor.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not defined.
+to: %1 tanımlanmamış.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not supported here.
+to: %1 burada desteklenmiyor.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(yes) or %1(no).
+to: %1(yes) veya %1(no) yazın.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(path1).
+to: %1(path1) yazın.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this line style is not supported.
+to: bu çizgi stili desteklenmiyor.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: connect at least two symbols with ->.
+to: en az iki simgeyi -> ile bağlayın.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: a note spans two different actors.
+to: bir not iki farklı aktörü kapsamalı.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this statement is not supported.
+to: bu ifade desteklenmiyor.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: add a line such as A->B: Hello.
+to: A->B: Hello gibi bir satır ekleyin.
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Rename…
+to: Adını Değiştir…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp)
+en: Move To…
+to: Şuraya Taşı…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Copy Path
+to: Yolu Kopyala
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Show in File Manager
+to: Dosya Yöneticisinde Göster
+
+# Menu command (documents.cpp); Context menu of a tab (tabs.cpp)
+en: Show in Sidebar
+to: Kenar Çubuğunda Göster
+
+# Menu command (documents.cpp)
+en: Reopen with Encoding…
+to: Kodlamayla Yeniden Aç…
+
+# Menu command (documents.cpp)
+en: Save with Encoding…
+to: Kodlamayla Kaydet…
+
+# Menu command (documents.cpp)
+en: Import…
+to: İçe Aktar…
+
+# Menu (documents.cpp)
+en: Convert with Pandoc
+to: Pandoc ile Dönüştür
+
+# Menu (documents.cpp)
+en: Sort Files
+to: Dosyaları Sırala
+
+# File menu, statistics or progress (documents.cpp)
+en: By Name
+to: Ada Göre
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Created
+to: Oluşturma Tarihine Göre
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Modified
+to: Değiştirme Tarihine Göre
+
+# Menu command (documents.cpp)
+en: Descending
+to: Azalan
+
+# Menu command (documents.cpp)
+en: Show Tab Bar
+to: Sekme Çubuğunu Göster
+
+# Menu command (documents.cpp)
+en: Expand Outline
+to: Anahattı Genişlet
+
+# Menu command (documents.cpp)
+en: Collapse Outline
+to: Anahattı Daralt
+
+# Menu command (documents.cpp)
+en: Outline on the Right
+to: Anahat Sağda
+
+# Error message (documents.cpp)
+en: This note is not in the folders of this window.
+to: Bu not, bu pencerenin klasörlerinde değil.
+
+# Dialog (documents.cpp); Context menu (foldertree.cpp)
+en: Rename
+to: Adını Değiştir
+
+# Dialog (documents.cpp, foldertree.cpp); Choice in the preferences (preferencewindow.cpp)
+en: Name
+to: Ad
+
+# Title of a file dialog (documents.cpp, foldertree.cpp)
+en: Move to folder
+to: Klasöre taşı
+
+# Error message (documents.cpp)
+en: This note has no file yet.
+to: Bu notun henüz bir dosyası yok.
+
+# File menu, statistics or progress (documents.cpp)
+en: In use
+to: Kullanımda
+
+# Hint in an empty field (documents.cpp)
+en: Save with encoding
+to: Kodlamayla kaydet
+
+# Hint in an empty field (documents.cpp)
+en: Reopen with encoding
+to: Kodlamayla yeniden aç
+
+# Question in a dialog (documents.cpp)
+en: Reopen document
+to: Belgeyi yeniden aç
+
+# Question in a dialog (documents.cpp)
+en: Reopen %1 and lose the changes that are not saved?
+to: %1 yeniden açılsın ve kaydedilmemiş değişiklikler kaybolsun mu?
+
+# Error message (documents.cpp)
+en: This encoding has no code for some of the characters in the note.
+to: Bu kodlamada nottaki bazı karakterlerin karşılığı yok.
+
+# Title of a file dialog (documents.cpp)
+en: Import document
+to: Belgeyi içe aktar
+
+# Title of a file dialog (documents.cpp)
+en: Documents
+to: Belgeler
+
+# File menu, statistics or progress (documents.cpp)
+en: Importing %1…
+to: %1 içe aktarılıyor…
+
+# Title of a file dialog (documents.cpp)
+en: Convert to %1
+to: %1 biçimine dönüştür
+
+# Error message (documents.cpp)
+en: Choose a different file for the conversion.
+to: Dönüştürme için farklı bir dosya seçin.
+
+# Error message (documents.cpp)
+en: The conversion could not be prepared.
+to: Dönüştürme hazırlanamadı.
+
+# File menu, statistics or progress (documents.cpp)
+en: Converting to %1…
+to: %1 biçimine dönüştürülüyor…
+
+# Error message (documents.cpp)
+en: Pandoc did not write a document.
+to: Pandoc bir belge yazmadı.
+
+# File menu, statistics or progress (documents.cpp)
+en: %n paragraph(s)
+other: %n paragraf
+
+# File menu, statistics or progress (documents.cpp)
+en: %n character(s) without spaces
+other: Boşluksuz %n karakter
+
+# File menu, statistics or progress (documents.cpp)
+en: Created %1
+to: Oluşturma: %1
+
+# File menu, statistics or progress (documents.cpp)
+en: Modified %1
+to: Değiştirme: %1
+
+# Hint in an empty field (editing.cpp)
+en: Insert an emoji
+to: Emoji ekleyin
+
+# Read aloud by screen readers (editor.cpp)
+en: Markdown editor
+to: Markdown düzenleyici
+
+# Text (editor.cpp); Context menu (foldertree.cpp); Message about changes that are not saved (session.cpp)
+en: Untitled
+to: Adsız
+
+# Kind of text encoding, as in "Western (Windows-1252)" (encodings.cpp)
+en: Western
+to: Batı Avrupa
+
+# Kind of text encoding (encodings.cpp)
+en: Central European
+to: Orta Avrupa
+
+# Kind of text encoding (encodings.cpp)
+en: Cyrillic
+to: Kiril
+
+# Kind of text encoding (encodings.cpp)
+en: Greek
+to: Yunanca
+
+# Kind of text encoding (encodings.cpp)
+en: Turkish
+to: Türkçe
+
+# Kind of text encoding (encodings.cpp)
+en: Hebrew
+to: İbranice
+
+# Kind of text encoding (encodings.cpp)
+en: Arabic
+to: Arapça
+
+# Kind of text encoding (encodings.cpp)
+en: Baltic
+to: Baltık
+
+# Kind of text encoding (encodings.cpp)
+en: South European
+to: Güney Avrupa
+
+# Kind of text encoding (encodings.cpp)
+en: Nordic
+to: İskandinav
+
+# Kind of text encoding (encodings.cpp)
+en: Simplified Chinese
+to: Basitleştirilmiş Çince
+
+# Kind of text encoding (encodings.cpp)
+en: Traditional Chinese
+to: Geleneksel Çince
+
+# Kind of text encoding (encodings.cpp)
+en: Japanese
+to: Japonca
+
+# Kind of text encoding (encodings.cpp)
+en: Korean
+to: Korece
+
+# Text encoding with a byte order mark (encodings.cpp)
+en: UTF-8 with BOM
+to: BOM ile UTF-8
+
+# Export options (exportdialog.cpp)
+en: %1 mm
+to: %1 mm
+
+# Title of a window (exportdialog.cpp)
+en: Export Options
+to: Dışa Aktarma Seçenekleri
+
+# Tab in a dialog (exportdialog.cpp)
+en: Page
+to: Sayfa
+
+# Tab in a dialog (exportdialog.cpp)
+en: Style
+to: Stil
+
+# Tab in a dialog (exportdialog.cpp)
+en: Content
+to: İçerik
+
+# Tab in a dialog (exportdialog.cpp)
+en: Header and Footer
+to: Üst ve Alt Bilgi
+
+# Choice in a list (exportdialog.cpp)
+en: Automatic
+context: paper
+to: Otomatik
+
+# Choice in a list (exportdialog.cpp)
+en: Custom
+context: paper
+to: Özel
+
+# Label of a field (exportdialog.cpp)
+en: Paper
+to: Kâğıt
+
+# Label of a field (exportdialog.cpp)
+en: Width and height
+to: Genişlik ve yükseklik
+
+# Choice in a list (exportdialog.cpp)
+en: Portrait
+to: Dikey
+
+# Choice in a list (exportdialog.cpp)
+en: Landscape
+to: Yatay
+
+# Label of a field (exportdialog.cpp)
+en: Orientation
+to: Yön
+
+# Label of a field (exportdialog.cpp)
+en: Left and right margin
+to: Sol ve sağ kenar boşluğu
+
+# Between the fields for two margins (exportdialog.cpp); Label of a field (exportdialog.cpp)
+en: and
+to: ve
+
+# Label of a field (exportdialog.cpp)
+en: Top and bottom margin
+to: Üst ve alt kenar boşluğu
+
+# Label of a field (exportdialog.cpp)
+en: For PDF files and prints. Automatic is A4 in PDF files and the paper of the printer in prints.
+to: PDF dosyaları ve baskılar için. Otomatik, PDF dosyalarında A4, baskılarda yazıcının kâğıdı demektir.
+
+# Choice in a list (exportdialog.cpp)
+en: Standard
+context: theme
+to: Standart
+
+# Choice in a list (exportdialog.cpp)
+en: Missing: %1
+to: Eksik: %1
+
+# Label of a field (exportdialog.cpp); Page of the preferences (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: Theme
+to: Tema
+
+# Check box (exportdialog.cpp)
+en: Use another font
+to: Başka bir yazı tipi kullan
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Font
+to: Yazı tipi
+
+# Export options (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: %1 px
+to: %1 px
+
+# Export options (exportdialog.cpp)
+en: From theme
+to: Temadan
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Text size
+to: Metin boyutu
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Line height
+to: Satır yüksekliği
+
+# Label of a field (exportdialog.cpp)
+en: Standard uses the colors of the editor in HTML files. Your own themes are CSS files in the export themes folder.
+to: Standart, HTML dosyalarında düzenleyicinin renklerini kullanır. Kendi temalarınız, dışa aktarma temaları klasöründeki CSS dosyalarıdır.
+
+# Label of a field (exportdialog.cpp)
+en: Title of this note
+to: Bu notun başlığı
+
+# Check box (exportdialog.cpp)
+en: Number headings
+to: Başlıkları numaralandır
+
+# Check box (exportdialog.cpp)
+en: Show front matter
+to: Front matter’ı göster
+
+# Check box (exportdialog.cpp)
+en: Add a table of contents
+to: İçindekiler tablosu ekle
+
+# Label of a field (exportdialog.cpp)
+en: Heading of the table
+to: İçindekiler başlığı
+
+# Tooltip (exportdialog.cpp)
+en: Leaves out headings below this level
+to: Bu düzeyin altındaki başlıkları dışarıda bırakır
+
+# Label of a field (exportdialog.cpp)
+en: Heading levels
+to: Başlık düzeyleri
+
+# Label of a field (exportdialog.cpp)
+en: The table of contents goes where the note has [TOC], or to its beginning.
+to: İçindekiler tablosu notta [TOC] olan yere, yoksa notun başına gelir.
+
+# Export options (exportdialog.cpp)
+en: Header
+to: Üst bilgi
+
+# Export options (exportdialog.cpp)
+en: Header left
+to: Üst bilgi solu
+
+# Export options (exportdialog.cpp)
+en: Header center
+to: Üst bilgi ortası
+
+# Export options (exportdialog.cpp)
+en: Header right
+to: Üst bilgi sağı
+
+# Export options (exportdialog.cpp)
+en: Footer
+to: Alt bilgi
+
+# Export options (exportdialog.cpp)
+en: Footer left
+to: Alt bilgi solu
+
+# Export options (exportdialog.cpp)
+en: Footer center
+to: Alt bilgi ortası
+
+# Export options (exportdialog.cpp)
+en: Footer right
+to: Alt bilgi sağı
+
+# Choice in a list (exportdialog.cpp)
+en: None
+context: header or footer
+to: Yok
+
+# Choice in a list (exportdialog.cpp)
+en: One cell
+to: Tek alan
+
+# Choice in a list (exportdialog.cpp)
+en: Three cells
+to: Üç alan
+
+# Label of a field (exportdialog.cpp)
+en: {page}, {pages}, {title} and {date} are filled in. For PDF files and prints.
+to: {page}, {pages}, {title} ve {date} otomatik doldurulur. PDF dosyaları ve baskılar için.
+
+# Error message (exportdialog.cpp)
+en: The export theme %1 cannot be read. Choose another one in File › Export › Export Options.
+to: %1 dışa aktarma teması okunamıyor. Dosya › Dışa Aktar › Dışa Aktarma Seçenekleri bölümünde başka bir tema seçin.
+
+# Error message (exportdialog.cpp)
+en: Could not open the folder %1
+to: %1 klasörü açılamadı
+
+# Export options (exporting.cpp)
+en: US Letter
+to: US Letter
+
+# Export options (exporting.cpp)
+en: US Legal
+to: US Legal
+
+# Export options (exporting.cpp)
+en: Tabloid
+to: Tabloid
+
+# Export options (exporting.cpp)
+en: Reduce the margins or choose a larger page.
+to: Kenar boşluklarını azaltın veya daha büyük bir sayfa seçin.
+
+# Error message (fileactions.cpp)
+en: Choose a name without slashes.
+to: Eğik çizgi içermeyen bir ad seçin.
+
+# Error message (fileactions.cpp)
+en: “%1” already exists there.
+to: “%1” orada zaten var.
+
+# Error message (fileactions.cpp)
+en: The folder could not be moved.
+to: Klasör taşınamadı.
+
+# Error message (fileactions.cpp)
+en: A link could not be copied.
+to: Bir bağlantı kopyalanamadı.
+
+# Error message (fileactions.cpp)
+en: The folder could not be created.
+to: Klasör oluşturulamadı.
+
+# Error message (fileactions.cpp)
+en: Choose a folder.
+to: Bir klasör seçin.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be moved into itself.
+to: Bir klasör kendi içine taşınamaz.
+
+# Error message (fileactions.cpp)
+en: “%1” does not exist anymore.
+to: “%1” artık yok.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be copied into itself.
+to: Bir klasör kendi içine kopyalanamaz.
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy
+to: %1 kopyası
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy %2
+to: %1 kopyası %2
+
+# Error message (fileactions.cpp)
+en: This could not be moved to the Trash.
+to: Çöp Sepeti’ne taşınamadı.
+
+# Read aloud by screen readers (files.cpp)
+en: Table size grid
+to: Tablo boyutu ızgarası
+
+# Text (files.cpp)
+en: All files
+to: Tüm dosyalar
+
+# Title of a file dialog (files.cpp)
+en: Open document
+to: Belge aç
+
+# Title of a file dialog (files.cpp)
+en: Add folder
+to: Klasör ekle
+
+# Title of a file dialog (files.cpp); Tooltip (files.cpp); Tooltip of a button (window.cpp)
+en: Open folder
+to: Klasör aç
+
+# Error message (files.cpp)
+en: This folder is unavailable.
+to: Bu klasör kullanılamıyor.
+
+# Text (files.cpp); Menu command (menus.cpp)
+en: Open Folder…
+to: Klasör Aç…
+
+# Text (files.cpp)
+en: %n folder(s)
+other: %n klasör
+
+# Menu command (files.cpp)
+en: Clear Menu
+to: Menüyü Temizle
+
+# Question in a dialog (files.cpp)
+en: Open external link
+to: Dış bağlantıyı aç
+
+# Question in a dialog (files.cpp)
+en: Open in the default application?\n%1
+to: Saptanmış uygulamada açılsın mı?\n%1
+
+# Error message (files.cpp)
+en: Could not open the link.
+to: Bağlantı açılamadı.
+
+# Title of a file dialog (files.cpp)
+en: Save document
+to: Belgeyi kaydet
+
+# Error message (files.cpp)
+en: This document is already open in another tab.
+to: Bu belge başka bir sekmede zaten açık.
+
+# Warning in a dialog (files.cpp)
+en: File changed
+to: Dosya değişti
+
+# Warning in a dialog (files.cpp)
+en: This file changed on disk or was moved. Overwrite it with the editor contents?
+to: Bu dosya diskte değişti veya taşındı. Üzerine düzenleyicinin içeriği yazılsın mı?
+
+# Question in a dialog (files.cpp)
+en: Change encoding
+to: Kodlamayı değiştir
+
+# Question in a dialog (files.cpp)
+en: The encoding of this file has no code for some of the characters you added. Save the file as UTF-8?
+to: Bu dosyanın kodlamasında, eklediğiniz bazı karakterlerin karşılığı yok. Dosya UTF-8 olarak kaydedilsin mi?
+
+# Error message (files.cpp)
+en: Could not encode the illustration.
+to: İllüstrasyon kodlanamadı.
+
+# Question in a dialog (files.cpp)
+en: Save sample picture
+to: Örnek görseli kaydet
+
+# Question in a dialog (files.cpp)
+en: Save the illustration beside this document as coastal-trail.png?
+to: İllüstrasyon bu belgenin yanına coastal-trail.png olarak kaydedilsin mi?
+
+# Error message (files.cpp)
+en: Could not save the illustration.
+to: İllüstrasyon kaydedilemedi.
+
+# Question in a dialog (files.cpp)
+en: Unsaved document
+to: Kaydedilmemiş belge
+
+# Question in a dialog (files.cpp)
+en: Save changes to %1?
+to: %1 üzerindeki değişiklikler kaydedilsin mi?
+
+# Progress (files.cpp)
+en: Drawing diagrams…
+to: Diyagramlar çiziliyor…
+
+# Progress (files.cpp, mediatools.cpp, pandoc.cpp); Button in dialogs (translation.cpp)
+en: Cancel
+to: Vazgeç
+
+# Text (files.cpp)
+en: Custom Style Sheet
+to: Özel Stil Sayfası
+
+# Text (files.cpp)
+en: Styled exports use your style sheet.
+to: Stilli dışa aktarmalar sizin stil sayfanızı kullanır.
+
+# Button (files.cpp)
+en: Choose Another…
+to: Başkasını Seç…
+
+# Button (files.cpp)
+en: Stop Using It
+to: Kullanmayı Bırak
+
+# Title of a file dialog (files.cpp)
+en: Choose a style sheet
+to: Stil sayfası seçin
+
+# Error message (files.cpp)
+en: Choose a style sheet of at most 256 KB.
+to: En fazla 256 KB boyutunda bir stil sayfası seçin.
+
+# Title of a file dialog (files.cpp); Menu (menus.cpp)
+en: Export
+to: Dışa Aktar
+
+# Error message (files.cpp)
+en: Choose a different file for the export.
+to: Dışa aktarma için farklı bir dosya seçin.
+
+# Error message (files.cpp)
+en: The PDF page size or margins could not be applied.
+to: PDF sayfa boyutu veya kenar boşlukları uygulanamadı.
+
+# Error message (files.cpp)
+en: The PDF could not be made.
+to: PDF oluşturulamadı.
+
+# Error message (files.cpp)
+en: The PDF could not be saved.
+to: PDF kaydedilemedi.
+
+# Error message (files.cpp)
+en: The document could not be printed.
+to: Belge yazdırılamadı.
+
+# Dialog (files.cpp)
+en: Insert link
+to: Bağlantı ekle
+
+# Dialog (files.cpp)
+en: Address or #heading
+to: Adres veya #başlık
+
+# Title of a window (files.cpp)
+en: Insert table
+to: Tablo ekle
+
+# Label of a field (files.cpp)
+en: Columns
+to: Sütunlar
+
+# Label of a field (files.cpp)
+en: Body rows
+to: Gövde satırları
+
+# Read aloud by screen readers (foldertree.cpp)
+en: Folder tree
+to: Klasör ağacı
+
+# Context menu (foldertree.cpp)
+en: New Note…
+to: Yeni Not…
+
+# Context menu (foldertree.cpp)
+en: New Note
+to: Yeni Not
+
+# Context menu (foldertree.cpp)
+en: New Folder…
+to: Yeni Klasör…
+
+# Context menu (foldertree.cpp)
+en: New Folder
+to: Yeni Klasör
+
+# Context menu (foldertree.cpp)
+en: New folder
+to: Yeni klasör
+
+# Context menu (foldertree.cpp)
+en: Move to Trash
+to: Çöp Sepeti’ne Taşı
+
+# Context menu (foldertree.cpp)
+en: Remove Folder From Window
+to: Klasörü Pencereden Kaldır
+
+# Error message (images.cpp)
+en: Choose an image folder inside the folder of the note.
+to: Notun klasörü içinde bir görsel klasörü seçin.
+
+# Error message (images.cpp)
+en: The image could not be saved beside the note.
+to: Görsel notun yanına kaydedilemedi.
+
+# Error message (images.cpp)
+en: Paste an image of at most 48 megapixels and 32 MiB.
+to: En fazla 48 megapiksel ve 32 MiB boyutunda bir görsel yapıştırın.
+
+# Error message (images.cpp)
+en: Choose an image of at most 32 MiB.
+to: En fazla 32 MiB boyutunda bir görsel seçin.
+
+# Error message (images.cpp)
+en: An image could not be saved beside the note.
+to: Bir görsel notun yanına kaydedilemedi.
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: View
+context: button at an image or diagram
+to: Göster
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Image
+to: Görseli Göster
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Diagram
+to: Diyagramı Göster
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit
+context: button at an image or diagram
+to: Düzenle
+
+# Tool or menu at an image or diagram (mediatools.cpp); Title of a window (mediatools.cpp)
+en: Edit Image
+to: Görseli Düzenle
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit Diagram
+to: Diyagramı Düzenle
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: No Alignment
+to: Hizalama Yok
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Left
+to: Sola Hizala
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Center
+to: Ortala
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Right
+to: Sağa Hizala
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Upload Image
+to: Görseli Karşıya Yükle
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove
+context: button at an image or diagram
+to: Kaldır
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Remove Image
+to: Görseli Kaldır
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove Diagram
+to: Diyagramı Kaldır
+
+# Tooltip (mediatools.cpp)
+en: Drag to resize
+to: Boyutlandırmak için sürükleyin
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the right
+to: Sağdan boyutlandır
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the left
+to: Soldan boyutlandır
+
+# Progress (mediatools.cpp)
+en: Uploading the picture…
+to: Görsel karşıya yükleniyor…
+
+# Error message (mediatools.cpp)
+en: Put the cursor on a line that holds only an image, or in a diagram.
+to: İmleci yalnızca görsel içeren bir satıra veya bir diyagramın içine getirin.
+
+# Error message (mediatools.cpp)
+en: This diagram has no picture yet.
+to: Bu diyagramın henüz bir görseli yok.
+
+# Error message (mediatools.cpp)
+en: This image is not available.
+to: Bu görsel kullanılamıyor.
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Image
+to: Görsel
+
+# Button (mediatools.cpp); Preferences (preferencewindow.cpp)
+en: Choose…
+to: Seç…
+
+# Label of a field (mediatools.cpp); Read aloud by screen readers (popups.cpp)
+en: Address
+to: Adres
+
+# Tooltip (mediatools.cpp)
+en: Read aloud, and shown when the image is missing
+to: Sesli okunur ve görsel eksikse gösterilir
+
+# Label of a field (mediatools.cpp)
+en: Alternative text
+to: Alternatif metin
+
+# Label of a field (mediatools.cpp)
+en: Title
+to: Başlık
+
+# Title of a file dialog (mediatools.cpp)
+en: Choose Image
+to: Görsel Seç
+
+# Title of a file dialog (mediatools.cpp, menus.cpp); Page of the preferences (preferencewindow.cpp)
+en: Images
+to: Görseller
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed.
+to: Bu görselin satırı değişti.
+
+# Error message (mediatools.cpp)
+en: The note is read-only now. The image is at\n%1
+to: Not artık salt okunur. Görselin adresi:\n%1
+
+# Error message (mediatools.cpp)
+en: The note links the local file.
+to: Not yerel dosyaya bağlanıyor.
+
+# Error message (mediatools.cpp)
+en: The image is stored beside the note.
+to: Görsel notun yanında saklanıyor.
+
+# Error message (mediatools.cpp)
+en: Only an image from this computer can be uploaded.
+to: Yalnızca bu bilgisayardaki bir görsel karşıya yüklenebilir.
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed. Its address is\n%1
+to: Bu görselin satırı değişti. Adresi:\n%1
+
+# Menu (menus.cpp)
+en: &File
+to: &Dosya
+
+# Menu command (menus.cpp)
+en: New
+to: Yeni
+
+# Menu command (menus.cpp)
+en: New Window
+to: Yeni Pencere
+
+# Menu command (menus.cpp)
+en: Open…
+to: Aç…
+
+# Menu command (menus.cpp)
+en: Open Quickly…
+to: Hızlı Aç…
+
+# Menu command (menus.cpp)
+en: Add Folder to Window…
+to: Pencereye Klasör Ekle…
+
+# Menu (menus.cpp)
+en: Open Recent
+to: Son Kullanılanı Aç
+
+# Menu command (menus.cpp)
+en: Clear Recent
+to: Son Kullanılanları Temizle
+
+# Menu command (menus.cpp); Button in dialogs (translation.cpp)
+en: Save
+to: Kaydet
+
+# Menu command (menus.cpp)
+en: Save As…
+to: Farklı Kaydet…
+
+# Menu command (menus.cpp)
+en: Save All
+to: Tümünü Kaydet
+
+# Menu command (menus.cpp)
+en: Auto Save
+to: Otomatik Kaydet
+
+# Menu command (menus.cpp)
+en: Auto Save Delay…
+to: Otomatik Kaydetme Gecikmesi…
+
+# Dialog (menus.cpp)
+en: Auto Save Delay
+to: Otomatik Kaydetme Gecikmesi
+
+# Dialog (menus.cpp)
+en: Seconds from the last change
+to: Son değişiklikten sonraki saniye
+
+# Text (menus.cpp)
+en: Restore Windows at Startup
+to: Başlangıçta Pencereleri Geri Yükle
+
+# Menu command (menus.cpp)
+en: Make Default for Markdown Files
+to: Markdown Dosyaları İçin Saptanmış Yap
+
+# Menu command (menus.cpp)
+en: PDF…
+to: PDF…
+
+# Menu command (menus.cpp)
+en: HTML…
+to: HTML…
+
+# Menu command (menus.cpp)
+en: HTML Without Styles…
+to: Stilsiz HTML…
+
+# Menu command (menus.cpp)
+en: Plain Text…
+to: Düz Metin…
+
+# Menu command (menus.cpp)
+en: Export Options…
+to: Dışa Aktarma Seçenekleri…
+
+# Menu command (menus.cpp)
+en: Custom Style Sheet…
+to: Özel Stil Sayfası…
+
+# Menu command (menus.cpp)
+en: Open Export Themes Folder
+to: Dışa Aktarma Temaları Klasörünü Aç
+
+# Menu command (menus.cpp)
+en: Print…
+to: Yazdır…
+
+# Menu command (menus.cpp)
+en: Preferences…
+to: Ayarlar…
+
+# Menu command (menus.cpp); Context menu of a tab (tabs.cpp); Button in dialogs (translation.cpp); Tooltip of a button (window.cpp)
+en: Close
+to: Kapat
+
+# Menu command (menus.cpp)
+en: Quit
+to: Çık
+
+# Menu (menus.cpp)
+en: &Edit
+to: Dü&zen
+
+# Menu command (menus.cpp)
+en: Undo
+to: Geri Al
+
+# Menu command (menus.cpp)
+en: Redo
+to: Yinele
+
+# Menu command (menus.cpp)
+en: Paste as Plain Text
+to: Düz Metin Olarak Yapıştır
+
+# Menu command (menus.cpp)
+en: Copy as Plain Text
+to: Düz Metin Olarak Kopyala
+
+# Menu command (menus.cpp)
+en: Select Word
+to: Sözcüğü Seç
+
+# Menu command (menus.cpp)
+en: Select Line
+to: Satırı Seç
+
+# Menu command (menus.cpp)
+en: Find…
+to: Bul…
+
+# Menu command (menus.cpp)
+en: Find and Replace…
+to: Bul ve Değiştir…
+
+# Menu command (menus.cpp)
+en: Find Next
+to: Sonrakini Bul
+
+# Menu command (menus.cpp)
+en: Find Previous
+to: Öncekini Bul
+
+# Menu command (menus.cpp)
+en: Search Files
+to: Dosyalarda Ara
+
+# Menu command (menus.cpp)
+en: Check Spelling
+to: Yazımı Denetle
+
+# Menu command (menus.cpp)
+en: Windows Line Endings
+to: Windows Satır Sonları
+
+# Menu command (menus.cpp)
+en: Insert Final New Line on Save
+to: Kaydederken Sona Yeni Satır Ekle
+
+# Menu (menus.cpp)
+en: &Paragraph
+to: &Paragraf
+
+# Menu command (menus.cpp)
+en: Decrease Heading Level
+to: Başlık Düzeyini Azalt
+
+# Menu command (menus.cpp)
+en: Increase Heading Level
+to: Başlık Düzeyini Artır
+
+# Menu (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table
+to: Tablo
+
+# Menu command (menus.cpp)
+en: Insert Table…
+to: Tablo Ekle…
+
+# Menu command (menus.cpp)
+en: Add Row Above
+to: Üste Satır Ekle
+
+# Menu command (menus.cpp)
+en: Add Row Below
+to: Alta Satır Ekle
+
+# Menu command (menus.cpp)
+en: Remove Row
+to: Satırı Kaldır
+
+# Menu command (menus.cpp)
+en: Add Column Before
+to: Öncesine Sütun Ekle
+
+# Menu command (menus.cpp)
+en: Add Column After
+to: Sonrasına Sütun Ekle
+
+# Menu command (menus.cpp)
+en: Remove Column
+to: Sütunu Kaldır
+
+# Menu command (menus.cpp)
+en: Move Row Up
+to: Satırı Yukarı Taşı
+
+# Menu command (menus.cpp)
+en: Move Row Down
+to: Satırı Aşağı Taşı
+
+# Menu command (menus.cpp)
+en: Move Column Left
+to: Sütunu Sola Taşı
+
+# Menu command (menus.cpp)
+en: Move Column Right
+to: Sütunu Sağa Taşı
+
+# Menu (menus.cpp)
+en: List
+to: Liste
+
+# Menu command (menus.cpp)
+en: Loose List Item
+to: Aralıklı Liste Öğesi
+
+# Menu command (menus.cpp)
+en: Toggle Task Status
+to: Görev Durumunu Değiştir
+
+# Menu command (menus.cpp)
+en: Indent
+to: Girintiyi Artır
+
+# Menu command (menus.cpp)
+en: Outdent
+to: Girintiyi Azalt
+
+# Menu (menus.cpp)
+en: Alert
+to: Bilgi Kutusu
+
+# Menu command (menus.cpp)
+en: Code Fences
+to: Kod Bloğu
+
+# Menu (menus.cpp)
+en: Mermaid Diagram
+to: Mermaid Diyagramı
+
+# Menu command (menus.cpp)
+en: Sequence Diagram
+to: Sıra Diyagramı
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Pie Chart
+to: Pasta Grafiği
+
+# Menu command (menus.cpp)
+en: Bar Chart
+to: Çubuk Grafik
+
+# Menu command (menus.cpp)
+en: Line Chart
+to: Çizgi Grafik
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Gantt Chart
+to: Gantt Grafiği
+
+# Menu command (menus.cpp)
+en: Mind Map
+to: Zihin Haritası
+
+# Menu command (menus.cpp)
+en: State Diagram
+to: Durum Diyagramı
+
+# Menu command (menus.cpp)
+en: Class Diagram
+to: Sınıf Diyagramı
+
+# Menu command (menus.cpp)
+en: Entity Relationship Diagram
+to: Varlık İlişki Diyagramı
+
+# Menu (menus.cpp)
+en: Other Diagram
+to: Diğer Diyagram
+
+# Menu command (menus.cpp)
+en: Flowchart (flowchart.js)
+to: Akış Şeması (flowchart.js)
+
+# Menu command (menus.cpp)
+en: Sequence (js-sequence-diagrams)
+to: Sıra (js-sequence-diagrams)
+
+# Menu command (menus.cpp)
+en: Vega-Lite Chart
+to: Vega-Lite Grafiği
+
+# Menu command (menus.cpp)
+en: Footnote
+to: Dipnot
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Front Matter
+to: Front Matter
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Horizontal Line
+to: Yatay Çizgi
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table of Contents
+to: İçindekiler Tablosu
+
+# Menu (menus.cpp)
+en: F&ormat
+to: &Biçim
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strong
+to: Kalın
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Emphasis
+to: İtalik
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Underline
+to: Altı Çizili
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strike
+to: Üstü Çizili
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Highlight
+to: Vurgu
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp); Group in the preferences (preferencewindow.cpp)
+en: Code
+to: Kod
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Inline Math
+to: Satır İçi Formül
+
+# Menu command (menus.cpp)
+en: Keyboard
+to: Klavye
+
+# Menu command (menus.cpp)
+en: Superscript
+to: Üst Simge
+
+# Menu command (menus.cpp)
+en: Subscript
+to: Alt Simge
+
+# Menu command (menus.cpp)
+en: Hyperlink…
+to: Bağlantı…
+
+# Menu command (menus.cpp)
+en: Insert Image…
+to: Görsel Ekle…
+
+# Title of a file dialog (menus.cpp)
+en: Insert image
+to: Görsel ekle
+
+# Menu command (menus.cpp)
+en: Edit Image…
+to: Görseli Düzenle…
+
+# Menu command (menus.cpp)
+en: Reload Images
+to: Görselleri Yeniden Yükle
+
+# Text (menus.cpp)
+en: Copy Images Into Image Folder
+to: Görselleri Görsel Klasörüne Kopyala
+
+# Tooltip (menus.cpp)
+en: Copies images you drop or insert. Pasted images are always stored.
+to: Bıraktığınız veya eklediğiniz görselleri kopyalar. Yapıştırılan görseller her zaman saklanır.
+
+# Menu command (menus.cpp)
+en: Image Folder…
+to: Görsel Klasörü…
+
+# Dialog (menus.cpp)
+en: Image Folder
+to: Görsel Klasörü
+
+# Dialog (menus.cpp)
+en: Folder beside the note. ${filename} stands for the name of the note.
+to: Notun yanındaki klasör. ${filename} notun adı yerine geçer.
+
+# Error message (menus.cpp); Preferences (preferencewindow.cpp)
+en: Choose a folder inside the folder of the note.
+to: Notun klasörü içinde bir klasör seçin.
+
+# Menu command (menus.cpp)
+en: Emoji…
+to: Emoji…
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Clear Format
+to: Biçimi Temizle
+
+# Menu (menus.cpp)
+en: &View
+to: &Görünüm
+
+# Menu command (menus.cpp)
+en: Command Palette…
+to: Komut Paleti…
+
+# Menu command (menus.cpp)
+en: Toggle Sidebar
+to: Kenar Çubuğunu Göster/Gizle
+
+# Menu command (menus.cpp); Read aloud by screen readers (window.cpp); Sidebar, search or word count (window.cpp)
+en: Outline
+to: Anahat
+
+# Menu command (menus.cpp); Group in the preferences (preferencewindow.cpp); Sidebar, search or word count (window.cpp)
+en: Files
+to: Dosyalar
+
+# Menu command (menus.cpp)
+en: File Tree
+to: Dosya Ağacı
+
+# Menu command (menus.cpp)
+en: Word Count
+to: Sözcük Sayısı
+
+# Menu command (menus.cpp)
+en: Always Show Word Count
+to: Sözcük Sayısını Her Zaman Göster
+
+# Menu command (menus.cpp)
+en: Reading Speed…
+to: Okuma Hızı…
+
+# Dialog (menus.cpp)
+en: Reading Speed
+to: Okuma Hızı
+
+# Dialog (menus.cpp)
+en: Words per minute
+to: Dakikadaki sözcük sayısı
+
+# Menu command (menus.cpp)
+en: Fold Section
+to: Bölümü Daralt
+
+# Menu command (menus.cpp)
+en: Fold All Sections
+to: Tüm Bölümleri Daralt
+
+# Menu command (menus.cpp)
+en: Unfold All Sections
+to: Tüm Bölümleri Genişlet
+
+# Menu command (menus.cpp)
+en: Source Code Mode
+to: Kaynak Kodu Modu
+
+# Menu command (menus.cpp)
+en: Focus Mode
+to: Odak Modu
+
+# Menu command (menus.cpp)
+en: Typewriter Mode
+to: Daktilo Modu
+
+# Menu command (menus.cpp)
+en: Read Only
+to: Salt Okunur
+
+# Menu command (menus.cpp)
+en: Zoom In
+to: Yakınlaştır
+
+# Menu command (menus.cpp)
+en: Zoom Out
+to: Uzaklaştır
+
+# Menu command (menus.cpp); Button (viewer.cpp)
+en: Actual Size
+to: Gerçek Boyut
+
+# Menu command (menus.cpp)
+en: Full Screen
+to: Tam Ekran
+
+# Menu (menus.cpp)
+en: &Help
+to: &Yardım
+
+# Menu command (menus.cpp)
+en: Example Document
+to: Örnek Belge
+
+# Menu command (menus.cpp)
+en: Keyboard Shortcuts…
+to: Klavye Kısayolları…
+
+# Menu command (menus.cpp)
+en: Writing Guide
+to: Yazma Kılavuzu
+
+# Text in a dialog (menus.cpp)
+en: Writing with Markdown
+to: Markdown ile yazmak
+
+# Text in a dialog (menus.cpp)
+en: Start a heading with # and a space. Wrap text in ** for bold or * for emphasis. Use - [ ] for a task, > for a quote and three backticks for code.\n\nClick a table cell to edit it. Use Tab and Shift+Tab to move between cells. Click a picture to edit its source. Use Command-click on a link to follow it. Choose View > Source Code Mode to see the Markdown text.\n\nFor more actions, use the Paragraph and Format menus. Open a folder to browse your notes.
+to: Başlığa # ve bir boşlukla başlayın. Metni kalın yapmak için ** arasına, italik yapmak için * arasına alın. Görev için - [ ], alıntı için >, kod için üç ters kesme işareti kullanın.\n\nDüzenlemek için bir tablo hücresini tıklayın. Hücreler arasında Tab ve Shift+Tab ile gezinin. Kaynağını düzenlemek için bir görseli tıklayın. Bir bağlantıya gitmek için Command tuşunu basılı tutarak tıklayın. Markdown metnini görmek için Görünüm > Kaynak Kodu Modu komutunu seçin.\n\nDiğer işlemler için Paragraf ve Biçim menülerini kullanın. Notlarınıza göz atmak için bir klasör açın.
+
+# Menu command (menus.cpp); Text in a dialog (menus.cpp)
+en: About Marketta
+to: Marketta Hakkında
+
+# Text in a dialog (menus.cpp)
+en: Marketta 1.0\nA local Markdown editor built with Qt 6.\nOpen source under the MIT license.
+to: Marketta 1.0\nQt 6 ile geliştirilmiş yerel bir Markdown düzenleyici.\nMIT lisansıyla açık kaynak.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the diagram syntax.
+to: Diyagramın söz dizimini denetleyin.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the mark, the encoding and the other parts of the chart.
+to: Grafiğin mark, encoding ve diğer bölümlerini denetleyin.
+
+# Message in place of a diagram (mermaid.cpp)
+en: External data and images are not loaded. Put the data in the chart.
+to: Dış veriler ve görseller yüklenmez. Verileri grafiğin içine koyun.
+
+# Message in place of a diagram (mermaid.cpp)
+en: A chart is a JSON object with a mark and an encoding.
+to: Grafik, mark ve encoding içeren bir JSON nesnesidir.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Line %1 · Check the JSON: %2.
+to: Satır %1 · JSON’u denetleyin: %2.
+
+# Message in place of a diagram (mermaid.cpp)
+en: syntax error
+to: söz dizimi hatası
+
+# Message in place of a diagram (mermaid.cpp)
+en: Cannot start the Mermaid renderer.
+to: Mermaid çizim modülü başlatılamıyor.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Unable to draw this chart. Try a simpler diagram.
+to: Bu grafik çizilemiyor. Daha basit bir diyagram deneyin.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Mermaid pictures require macOS.
+to: Mermaid görselleri macOS gerektirir.
+
+# Message in place of a diagram (mermaid.cpp)
+en: The pictures in this note are too large to preview.
+to: Bu nottaki görseller önizleme için çok büyük.
+
+# Message in place of a diagram (mermaid_mac.mm)
+en: Could not draw this chart.
+to: Bu grafik çizilemedi.
+
+# Error message (mermaid_mac.mm)
+en: Cannot open the local diagram renderer.
+to: Yerel diyagram çizim modülü açılamıyor.
+
+# Error message (mermaid_mac.mm)
+en: Unknown diagram theme.
+to: Bilinmeyen diyagram teması.
+
+# Error message (mermaid_mac.mm)
+en: Unknown kind of diagram.
+to: Bilinmeyen diyagram türü.
+
+# Error message (mermaid_mac.mm)
+en: Check the length of the diagram.
+to: Diyagramın uzunluğunu denetleyin.
+
+# Error message (mermaid_mac.mm)
+en: Could not draw this diagram.
+to: Bu diyagram çizilemedi.
+
+# Error message (mermaid_mac.mm)
+en: Use a smaller diagram without embedded images or external links.
+to: Gömülü görsel ve dış bağlantı içermeyen daha küçük bir diyagram kullanın.
+
+# Error message (mermaid_mac.mm)
+en: Could not make a picture of this diagram.
+to: Bu diyagramın görseli oluşturulamadı.
+
+# Error message (model.cpp)
+en: Choose a local text document.
+to: Yerel bir metin belgesi seçin.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 8 MiB.
+to: Bu belge 8 MiB sınırını aşıyor.
+
+# Error message (model.cpp)
+en: The file cannot be read in this encoding without losing text.
+to: Dosya bu kodlamayla metin kaybı olmadan okunamıyor.
+
+# Error message (model.cpp)
+en: This file is not a text document. Its contents have been left untouched.
+to: Bu dosya bir metin belgesi değil. İçeriğine dokunulmadı.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 250,000 line breaks.
+to: Bu belge 250.000 satır sonu sınırını aşıyor.
+
+# Kind of alert, a colored quote (model.cpp)
+en: Note
+context: alert
+to: Not
+
+# Kind of alert, a colored quote (model.cpp)
+en: Tip
+context: alert
+to: İpucu
+
+# Kind of alert, a colored quote (model.cpp)
+en: Important
+context: alert
+to: Önemli
+
+# Kind of alert, a colored quote (model.cpp)
+en: Warning
+context: alert
+to: Uyarı
+
+# Kind of alert, a colored quote (model.cpp)
+en: Caution
+context: alert
+to: Dikkat
+
+# Error message (network.cpp)
+en: The server sent the request somewhere else.
+to: Sunucu isteği başka bir yere yönlendirdi.
+
+# Error message (network.cpp)
+en: The server did not answer.
+to: Sunucu yanıt vermedi.
+
+# Error message (network.cpp)
+en: The server answered with error %1.
+to: Sunucu %1 hatasıyla yanıt verdi.
+
+# Error message (network.cpp)
+en: The server took too long to answer.
+to: Sunucunun yanıt vermesi çok uzun sürdü.
+
+# Error message (network.cpp)
+en: The picture is too large.
+to: Görsel çok büyük.
+
+# Error message (network.cpp)
+en: This build has no network support.
+to: Bu sürümde ağ desteği yok.
+
+# Error message (network.cpp)
+en: Check the server address and the length.
+to: Sunucu adresini ve uzunluğu denetleyin.
+
+# Error message (network.cpp)
+en: The server sent no picture.
+to: Sunucu görsel göndermedi.
+
+# Title of a window (openwith.cpp); Text in a dialog (openwith.cpp)
+en: Markdown files
+to: Markdown dosyaları
+
+# Text (openwith.cpp)
+en: Open Markdown files with Marketta?
+to: Markdown dosyaları Marketta ile açılsın mı?
+
+# Text (openwith.cpp)
+en: A double click on a .md file will then open it here. You can also do this later with File > Make Default for Markdown Files.
+to: Bir .md dosyasına çift tıklamak onu burada açar. Bunu daha sonra Dosya > Markdown Dosyaları İçin Saptanmış Yap ile de yapabilirsiniz.
+
+# Button (openwith.cpp)
+en: Use Marketta
+to: Marketta’yı Kullan
+
+# Button (openwith.cpp, session.cpp)
+en: Not Now
+to: Şimdi Değil
+
+# Error message (openwith.cpp)
+en: The app for Markdown files did not change. In Finder, select a .md file, choose File > Get Info, and set the app under Open with.
+to: Markdown dosyalarının uygulaması değişmedi. Finder’da bir .md dosyası seçin, Dosya > Bilgi Ver’i seçin ve uygulamayı “Birlikte aç” altında ayarlayın.
+
+# Text in a dialog (openwith.cpp)
+en: Markdown files now open with Marketta.
+to: Markdown dosyaları artık Marketta ile açılıyor.
+
+# Title of the sidebar, in capitals where the language has them (outline.cpp, window.cpp)
+en: OUTLINE
+to: ANAHAT
+
+# Tooltip of a button (outline.cpp)
+en: Close outline
+to: Anahattı kapat
+
+# Menu command (outline.cpp)
+en: Expand All
+to: Tümünü Genişlet
+
+# Menu command (outline.cpp)
+en: Collapse All
+to: Tümünü Daralt
+
+# Error message (pandoc.cpp)
+en: The converted note exceeds the limit of 8 MiB.
+to: Dönüştürülen not 8 MiB sınırını aşıyor.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not convert this document.
+to: Pandoc bu belgeyi dönüştüremedi.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not be started.
+to: Pandoc başlatılamadı.
+
+# Read aloud by screen readers (picker.cpp)
+en: Results
+to: Sonuçlar
+
+# Read aloud by screen readers (popups.cpp)
+en: Suggestions
+to: Öneriler
+
+# Tooltip in the format bar (popups.cpp)
+en: Link
+to: Bağlantı
+
+# Tooltip in the format bar (popups.cpp)
+en: Text Color
+to: Metin Rengi
+
+# Tooltip in the format bar (popups.cpp)
+en: Background Color
+to: Arka Plan Rengi
+
+# Tooltip in the format bar (popups.cpp)
+en: Red
+to: Kırmızı
+
+# Tooltip in the format bar (popups.cpp)
+en: Orange
+to: Turuncu
+
+# Tooltip in the format bar (popups.cpp)
+en: Yellow
+to: Sarı
+
+# Tooltip in the format bar (popups.cpp)
+en: Green
+to: Yeşil
+
+# Tooltip in the format bar (popups.cpp)
+en: Blue
+to: Mavi
+
+# Tooltip in the format bar (popups.cpp)
+en: Purple
+to: Mor
+
+# Tooltip in the format bar (popups.cpp)
+en: Pink
+to: Pembe
+
+# Tooltip in the format bar (popups.cpp)
+en: Gray
+to: Gri
+
+# Tooltip in the format bar (popups.cpp)
+en: No Color
+to: Renk Yok
+
+# Button (popups.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Open
+to: Aç
+
+# Button (popups.cpp)
+en: Edit
+to: Düzenle
+
+# Button (popups.cpp)
+en: Remove Link
+to: Bağlantıyı Kaldır
+
+# Tooltip (popups.cpp)
+en: Block. Click for a menu, drag to move.
+to: Blok. Menü için tıklayın, taşımak için sürükleyin.
+
+# Tooltip (popups.cpp)
+en: Table row. Click for a menu, drag to move.
+to: Tablo satırı. Menü için tıklayın, taşımak için sürükleyin.
+
+# Tooltip (popups.cpp)
+en: Table column. Click for a menu, drag to move.
+to: Tablo sütunu. Menü için tıklayın, taşımak için sürükleyin.
+
+# Read aloud by screen readers (popups.cpp)
+en: Block handle
+to: Blok tutamacı
+
+# Read aloud by screen readers (popups.cpp)
+en: Table row handle
+to: Tablo satırı tutamacı
+
+# Read aloud by screen readers (popups.cpp)
+en: Table column handle
+to: Tablo sütunu tutamacı
+
+# Preferences (preferencewindow.cpp)
+en: Use a width such as 80ch, 900px or 70%.
+to: 80ch, 900px veya 70% gibi bir genişlik kullanın.
+
+# Preferences (preferencewindow.cpp)
+en: Use an address that begins with https:// or http://.
+to: https:// veya http:// ile başlayan bir adres kullanın.
+
+# Preferences (preferencewindow.cpp)
+en: This folder does not exist.
+to: Bu klasör yok.
+
+# Preferences (preferencewindow.cpp)
+en: This is not a program. Use its full path.
+to: Bu bir program değil. Programın tam yolunu kullanın.
+
+# Title of a window (preferencewindow.cpp)
+en: Preferences
+to: Ayarlar
+
+# Hint in an empty field (preferencewindow.cpp); Read aloud by screen readers (preferencewindow.cpp)
+en: Search settings
+to: Ayarlarda ara
+
+# Read aloud by screen readers (preferencewindow.cpp)
+en: Pages
+to: Sayfalar
+
+# Preferences (preferencewindow.cpp)
+en: No setting matches your search.
+to: Aramanızla eşleşen ayar yok.
+
+# Button (preferencewindow.cpp)
+en: Restore Defaults…
+to: Saptanmışları Geri Yükle…
+
+# Question in a dialog (preferencewindow.cpp); Button in dialogs (translation.cpp)
+en: Restore Defaults
+to: Saptanmışları Geri Yükle
+
+# Question in a dialog (preferencewindow.cpp)
+en: Set everything in this window back to its default? Your theme, shortcuts and notes stay as they are.
+to: Bu penceredeki tüm ayarlar saptanmış değerlerine döndürülsün mü? Temanız, kısayollarınız ve notlarınız olduğu gibi kalır.
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a folder
+to: Klasör seçin
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a program
+to: Program seçin
+
+# Hint in an empty field (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: None
+to: Yok
+
+# Page of the preferences (preferencewindow.cpp)
+en: General
+to: Genel
+
+# Group in the preferences (preferencewindow.cpp)
+en: Saving
+to: Kaydetme
+
+# Preferences (preferencewindow.cpp)
+en: Save automatically
+to: Otomatik kaydet
+
+# Preferences (preferencewindow.cpp)
+en: Saves notes that already have a file. New notes need one save by you first.
+to: Dosyası olan notları kaydeder. Yeni notları önce bir kez sizin kaydetmeniz gerekir.
+
+# Preferences (preferencewindow.cpp)
+en: Save after
+to: Kaydetme gecikmesi
+
+# Preferences (preferencewindow.cpp)
+en: %1 s
+to: %1 sn
+
+# Preferences (preferencewindow.cpp)
+en: Time without changes before a note is saved.
+to: Not kaydedilmeden önce değişiklik olmadan geçen süre.
+
+# Group in the preferences (preferencewindow.cpp)
+en: Startup
+to: Başlangıç
+
+# Preferences (preferencewindow.cpp)
+en: At startup
+to: Başlangıçta
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Restore the last windows and tabs
+to: Son pencereleri ve sekmeleri geri yükle
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open the last folder
+to: Son klasörü aç
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open a certain folder
+to: Belirli bir klasörü aç
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Start with an empty note
+to: Boş bir notla başla
+
+# Preferences (preferencewindow.cpp)
+en: Folder
+to: Klasör
+
+# Preferences (preferencewindow.cpp)
+en: No folder
+to: Klasör yok
+
+# Group in the preferences (preferencewindow.cpp)
+en: Opening files
+to: Dosyaları açma
+
+# Preferences (preferencewindow.cpp)
+en: Open notes for
+to: Notların açılışı
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Editing
+to: Düzenlenebilir
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Reading only
+to: Salt okunur
+
+# Preferences (preferencewindow.cpp)
+en: Open files in a new window
+to: Dosyaları yeni pencerede aç
+
+# Preferences (preferencewindow.cpp)
+en: Open folders in a new window
+to: Klasörleri yeni pencerede aç
+
+# Preferences (preferencewindow.cpp)
+en: Preview files from the sidebar in one tab
+to: Kenar çubuğundaki dosyaları tek sekmede önizle
+
+# Preferences (preferencewindow.cpp)
+en: The tab stays open once you edit the note or double-click the file.
+to: Notu düzenlediğinizde veya dosyayı çift tıkladığınızda sekme açık kalır.
+
+# Preferences (preferencewindow.cpp)
+en: Show the tab bar
+to: Sekme çubuğunu göster
+
+# Group in the preferences (preferencewindow.cpp)
+en: Sidebar
+to: Kenar çubuğu
+
+# Preferences (preferencewindow.cpp)
+en: Show open files above the folders
+to: Açık dosyaları klasörlerin üstünde göster
+
+# Preferences (preferencewindow.cpp)
+en: Show the current note in the file tree
+to: Geçerli notu dosya ağacında göster
+
+# Preferences (preferencewindow.cpp)
+en: Sort files by
+to: Dosya sıralaması
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date created
+to: Oluşturma tarihi
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date changed
+to: Değiştirme tarihi
+
+# Preferences (preferencewindow.cpp)
+en: Sort in descending order
+to: Azalan düzende sırala
+
+# Preferences (preferencewindow.cpp)
+en: Hide in file tree
+to: Dosya ağacında gizle
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns, separated by commas. For example: build, *.tmp
+to: Virgülle ayrılmış adlar veya desenler. Örneğin: build, *.tmp
+
+# Label before a choice of "Left" or "Right" (preferencewindow.cpp)
+en: Outline on the
+to: Anahattın yeri
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Left
+context: side
+to: Solda
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Right
+context: side
+to: Sağda
+
+# Preferences (preferencewindow.cpp)
+en: Wrap long headings in the outline
+to: Anahattaki uzun başlıkları alt satıra kaydır
+
+# Group in the preferences (preferencewindow.cpp)
+en: Other
+to: Diğer
+
+# Preferences (preferencewindow.cpp)
+en: Reading speed
+to: Okuma hızı
+
+# Preferences (preferencewindow.cpp)
+en: %1 words per minute
+to: Dakikada %1 sözcük
+
+# Preferences (preferencewindow.cpp)
+en: System language
+to: Sistem dili
+
+# Preferences (preferencewindow.cpp)
+en: Language
+to: Dil
+
+# Preferences (preferencewindow.cpp)
+en: The window uses it when Marketta starts again.
+to: Marketta yeniden başlatıldığında pencere bu dili kullanır.
+
+# Preferences (preferencewindow.cpp)
+en: Show Pandoc import and export
+to: Pandoc ile içe ve dışa aktarmayı göster
+
+# Preferences (preferencewindow.cpp)
+en: Needs the Pandoc program on this computer.
+to: Bu bilgisayarda Pandoc programı gerekir.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Editor
+to: Düzenleyici
+
+# Group in the preferences (preferencewindow.cpp)
+en: Text
+to: Metin
+
+# Preferences (preferencewindow.cpp)
+en: Font of the theme
+to: Temanın yazı tipi
+
+# Preferences (preferencewindow.cpp)
+en: Line width
+to: Satır genişliği
+
+# Preferences (preferencewindow.cpp)
+en: Automatic
+context: line width
+to: Otomatik
+
+# Preferences (preferencewindow.cpp)
+en: For example 80ch for 80 characters, 900px or 70%.
+to: Örneğin 80 karakter için 80ch, 900px veya 70%.
+
+# Preferences (preferencewindow.cpp)
+en: Write from right to left
+to: Sağdan sola yaz
+
+# Preferences (preferencewindow.cpp)
+en: Code blocks keep their direction.
+to: Kod blokları kendi yönünü korur.
+
+# Preferences (preferencewindow.cpp)
+en: Hide the scroll bar
+to: Kaydırma çubuğunu gizle
+
+# Preferences (preferencewindow.cpp)
+en: Code font
+to: Kod yazı tipi
+
+# Preferences (preferencewindow.cpp)
+en: Usual code font
+to: Olağan kod yazı tipi
+
+# Preferences (preferencewindow.cpp)
+en: Code size
+to: Kod boyutu
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers beside code blocks
+to: Kod bloklarının yanında satır numaralarını göster
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers in source code mode
+to: Kaynak kodu modunda satır numaralarını göster
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines at the start and end of code blocks
+to: Kod bloklarının başındaki ve sonundaki boş satırları kaldır
+
+# Group in the preferences (preferencewindow.cpp)
+en: Typing
+to: Yazarken
+
+# Preferences (preferencewindow.cpp)
+en: Tab width
+to: Sekme genişliği
+
+# Preferences (preferencewindow.cpp)
+en: %1 spaces
+to: %1 boşluk
+
+# Preferences (preferencewindow.cpp)
+en: The Tab key inserts this many spaces. List items always move by two.
+to: Tab tuşu bu kadar boşluk ekler. Liste öğeleri her zaman iki boşluk kayar.
+
+# Preferences (preferencewindow.cpp)
+en: Close brackets
+to: Ayraçları otomatik kapat
+
+# Preferences (preferencewindow.cpp)
+en: Close quotes
+to: Tırnakları otomatik kapat
+
+# Preferences (preferencewindow.cpp)
+en: Close Markdown marks such as * and `
+to: * ve ` gibi Markdown işaretlerini otomatik kapat
+
+# Preferences (preferencewindow.cpp)
+en: Offer blocks to insert after typing /
+to: / yazınca eklenecek blokları öner
+
+# Preferences (preferencewindow.cpp)
+en: Show formatting buttons over selected text
+to: Seçili metnin üstünde biçim düğmelerini göster
+
+# Preferences (preferencewindow.cpp)
+en: Check related tasks together
+to: İlişkili görevleri birlikte işaretle
+
+# Preferences (preferencewindow.cpp)
+en: Encoding of new notes
+to: Yeni notların kodlaması
+
+# Preferences (preferencewindow.cpp)
+en: Detect the encoding of files
+to: Dosyaların kodlamasını algıla
+
+# Preferences (preferencewindow.cpp)
+en: Line endings of new notes
+to: Yeni notların satır sonları
+
+# Choice in the preferences (preferencewindow.cpp)
+en: LF (macOS and Linux)
+to: LF (macOS ve Linux)
+
+# Choice in the preferences (preferencewindow.cpp)
+en: CRLF (Windows)
+to: CRLF (Windows)
+
+# Preferences (preferencewindow.cpp)
+en: End of file
+to: Dosya sonu
+
+# Preferences (preferencewindow.cpp)
+en: Keep as typed
+to: Yazıldığı gibi bırak
+
+# Preferences (preferencewindow.cpp)
+en: End with one new line
+to: Tek yeni satırla bitir
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines
+to: Boş satırları kaldır
+
+# Page of the preferences (preferencewindow.cpp)
+en: Markdown
+to: Markdown
+
+# Group in the preferences (preferencewindow.cpp)
+en: Writing
+to: Yazma
+
+# Preferences (preferencewindow.cpp)
+en: Bullets
+to: Madde işaretleri
+
+# Choice in the preferences (preferencewindow.cpp)
+en: - Item
+to: - Öğe
+
+# Choice in the preferences (preferencewindow.cpp)
+en: * Item
+to: * Öğe
+
+# Choice in the preferences (preferencewindow.cpp)
+en: + Item
+to: + Öğe
+
+# Preferences (preferencewindow.cpp)
+en: Numbers
+to: Numaralar
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1. Item
+to: 1. Öğe
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1) Item
+to: 1) Öğe
+
+# Preferences (preferencewindow.cpp)
+en: Headings
+to: Başlıklar
+
+# Choice in the preferences (preferencewindow.cpp)
+en: # Heading
+to: # Başlık
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Underlined, for levels 1 and 2
+to: Altı çizili, 1. ve 2. düzey için
+
+# Preferences (preferencewindow.cpp)
+en: Front matter
+to: Front matter
+
+# Choice in the preferences (preferencewindow.cpp)
+en: YAML between ---
+to: --- arasında YAML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: TOML between +++
+to: +++ arasında TOML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between ;;;
+to: ;;; arasında JSON
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between braces
+to: Süslü ayraçlar arasında JSON
+
+# Preferences (preferencewindow.cpp)
+en: Put an empty line between new list items
+to: Yeni liste öğelerinin arasına boş satır koy
+
+# Group in the preferences (preferencewindow.cpp)
+en: Syntax
+to: Söz dizimi
+
+# Preferences (preferencewindow.cpp)
+en: Superscript x^2^ and subscript H~2~O
+to: Üst simge x^2^ ve alt simge H~2~O
+
+# Preferences (preferencewindow.cpp)
+en: Footnotes [^1]
+to: Dipnotlar [^1]
+
+# Preferences (preferencewindow.cpp)
+en: Highlight ==text==
+to: Vurgu ==metin==
+
+# Preferences (preferencewindow.cpp)
+en: Alerts > [!NOTE]
+to: Bilgi kutuları > [!NOTE]
+
+# Preferences (preferencewindow.cpp)
+en: Show HTML as formatted text
+to: HTML’yi biçimli metin olarak göster
+
+# Preferences (preferencewindow.cpp)
+en: Emphasis next to Chinese, Japanese and Korean punctuation
+to: Çince, Japonca ve Korece noktalama yanında vurgulama
+
+# Preferences (preferencewindow.cpp)
+en: Show a single line break as a space
+to: Tek satır sonunu boşluk olarak göster
+
+# Preferences (preferencewindow.cpp)
+en: The line break stays in the file.
+to: Satır sonu dosyada kalır.
+
+# Preferences (preferencewindow.cpp)
+en: Letters and Roman numerals in lists
+to: Listelerde harfler ve Romen rakamları
+
+# Preferences (preferencewindow.cpp)
+en: Changes {+added+} and [-removed-]
+to: Değişiklikler {+eklenen+} ve [-silinen-]
+
+# Preferences (preferencewindow.cpp)
+en: Quotes between >>> lines
+to: >>> satırları arasında alıntılar
+
+# Group in the preferences (preferencewindow.cpp)
+en: Math
+to: Formüller
+
+# Preferences (preferencewindow.cpp)
+en: Between dollar signs $x$
+to: Dolar işaretleri arasında $x$
+
+# Preferences (preferencewindow.cpp)
+en: As on GitHub $`x`$ and ```math
+to: GitHub’daki gibi $`x`$ ve ```math
+
+# Preferences (preferencewindow.cpp)
+en: Between \\( and \\)
+to: \\( ve \\) arasında
+
+# Preferences (preferencewindow.cpp)
+en: Escaped brackets such as \\[TODO\\] then become formulas.
+to: \\[TODO\\] gibi ters eğik çizgili ayraçlar o zaman formül olur.
+
+# Preferences (preferencewindow.cpp)
+en: Between \\\\( and \\\\)
+to: \\\\( ve \\\\) arasında
+
+# Group in the preferences (preferencewindow.cpp)
+en: Diagrams
+to: Diyagramlar
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in light themes
+to: Açık temalarda Mermaid
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in dark themes
+to: Koyu temalarda Mermaid
+
+# Preferences (preferencewindow.cpp)
+en: PlantUML server
+to: PlantUML sunucusu
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: the text of your PlantUML diagrams is sent to this server, which draws them. Leave it empty to send nothing.
+to: Gizlilik: PlantUML diyagramlarınızın metni, onları çizen bu sunucuya gönderilir. Hiçbir şey göndermemek için boş bırakın.
+
+# Preferences (preferencewindow.cpp)
+en: Follow the light and dark mode of the system
+to: Sistemin açık ve koyu modunu izle
+
+# Preferences (preferencewindow.cpp)
+en: In light mode
+to: Açık modda
+
+# Preferences (preferencewindow.cpp)
+en: In dark mode
+to: Koyu modda
+
+# Preferences (preferencewindow.cpp)
+en: When you add an image
+to: Görsel eklediğinizde
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Link to the file where it is
+to: Dosyaya bulunduğu yerde bağlan
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Copy it to the image folder
+to: Görsel klasörüne kopyala
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Upload it
+to: Karşıya yükle
+
+# Preferences (preferencewindow.cpp)
+en: Images you paste are always stored, since they have no file.
+to: Yapıştırdığınız görsellerin dosyası olmadığından her zaman saklanırlar.
+
+# Preferences (preferencewindow.cpp)
+en: Image folder
+to: Görsel klasörü
+
+# Preferences (preferencewindow.cpp)
+en: A folder beside the note. ${filename} stands for the name of the note.
+to: Notun yanındaki bir klasör. ${filename} notun adı yerine geçer.
+
+# Preferences (preferencewindow.cpp)
+en: Upload program
+to: Karşıya yükleme programı
+
+# Preferences (preferencewindow.cpp)
+en: Path of PicGo
+to: PicGo’nun yolu
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: this program sends your images to the service it is set up for. Others may be able to see them there. Marketta runs it only to upload images you add.
+to: Gizlilik: Bu program görsellerinizi ayarlandığı hizmete gönderir. Başkaları onları orada görebilir. Marketta bu programı yalnızca eklediğiniz görselleri karşıya yüklemek için çalıştırır.
+
+# Preferences (preferencewindow.cpp)
+en: Load images from the web
+to: Görselleri web’den yükle
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: opening a note then contacts the servers of its images. They learn your network address and when you read the note.
+to: Gizlilik: Bu durumda bir not açıldığında görsellerinin sunucularına bağlanılır. Sunucular ağ adresinizi ve notu ne zaman okuduğunuzu öğrenir.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Search
+to: Arama
+
+# Label of a field: files that the search skips (preferencewindow.cpp)
+en: Skip
+to: Atla
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns of files and folders, separated by commas.
+to: Virgülle ayrılmış dosya ve klasör adları veya desenleri.
+
+# Preferences (preferencewindow.cpp)
+en: Largest file
+to: En büyük dosya
+
+# Preferences (preferencewindow.cpp)
+en: %1 MB
+to: %1 MB
+
+# Preferences (preferencewindow.cpp)
+en: Search hidden files and folders
+to: Gizli dosya ve klasörlerde ara
+
+# Preferences (preferencewindow.cpp)
+en: Search files that .gitignore excludes
+to: .gitignore ile dışlanan dosyalarda ara
+
+# Preferences (preferencewindow.cpp)
+en: Follow symbolic links
+to: Sembolik bağlantıları izle
+
+# Page of the preferences (preferencewindow.cpp)
+en: Spelling
+to: Yazım denetimi
+
+# Preferences (preferencewindow.cpp)
+en: Check spelling while you type
+to: Yazarken yazımı denetle
+
+# Preferences (preferencewindow.cpp)
+en: Uses the checker and the dictionaries of macOS. Right-click a marked word for suggestions.
+to: macOS’in denetleyicisini ve sözlüklerini kullanır. Öneriler için işaretli bir sözcüğü sağ tıklayın.
+
+# Preferences (preferencewindow.cpp)
+en: Not available on this system.
+to: Bu sistemde kullanılamıyor.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Shortcuts
+to: Kısayollar
+
+# Button (preferencewindow.cpp)
+en: Edit Shortcuts…
+to: Kısayolları Düzenle…
+
+# Preferences (preferencewindow.cpp)
+en: Keyboard shortcuts
+to: Klavye kısayolları
+
+# Preferences (preferencewindow.cpp)
+en: Change the keys of any command, or give keys to a command without them.
+to: Herhangi bir komutun tuşlarını değiştirin veya tuşu olmayan bir komuta tuş atayın.
+
+# Read aloud by screen readers (searchpane.cpp); Hint in an empty field (searchpane.cpp)
+en: Search files and contents
+to: Dosya adlarında ve içeriklerde ara
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Match case
+to: Büyük/küçük harf eşleştir
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Words
+to: Sözcük
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Whole words only
+to: Yalnızca tam sözcükler
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Regex
+to: Regex
+
+# Search in files (searchpane.cpp)
+en: Regular expression
+to: Düzenli ifade
+
+# Read aloud by screen readers (searchpane.cpp)
+en: Search results
+to: Arama sonuçları
+
+# Search in files (searchpane.cpp)
+en: Invalid pattern: %1
+to: Geçersiz desen: %1
+
+# Search in files (searchpane.cpp)
+en: Searching…
+to: Aranıyor…
+
+# Number of search results. %1 is "3 files" (searchpane.cpp)
+en: %n match(es) in %1
+other: %1 içinde %n eşleşme
+
+# Goes into "5 matches in %1" (searchpane.cpp)
+en: %n file(s)
+other: %n dosya
+
+# Search in files (searchpane.cpp)
+en: Searching… %1
+to: Aranıyor… %1
+
+# Search in files (searchpane.cpp)
+en: No results
+to: Sonuç yok
+
+# Search in files (searchpane.cpp)
+en: There are more. Search for something more specific to see the rest.
+to: Daha fazlası var. Gerisini görmek için daha belirgin bir şey arayın.
+
+# Search in files (searchpane.cpp)
+en: The pattern is too complex for %n file(s).
+other: Desen %n dosya için çok karmaşık.
+
+# Search in files (searchpane.cpp)
+en: Skipped the text of %n large file(s).
+other: %n büyük dosyanın metni atlandı.
+
+# Search in files (searchpane.cpp)
+en: Could not read %n file(s).
+other: %n dosya okunamadı.
+
+# Search in files (searchpane.cpp)
+en: Skipped very long lines in %n file(s).
+other: %n dosyada çok uzun satırlar atlandı.
+
+# Last line of a list of notes (session.cpp)
+en: and %n more
+other: ve %n tane daha
+
+# Title of a window (session.cpp)
+en: Recover documents
+to: Belgeleri kurtar
+
+# Message about changes that are not saved (session.cpp)
+en: Marketta closed before these changes were saved.
+to: Marketta bu değişiklikler kaydedilmeden kapandı.
+
+# Button (session.cpp)
+en: Recover
+to: Kurtar
+
+# Button (session.cpp)
+en: Delete Changes
+to: Değişiklikleri Sil
+
+# Button (session.cpp)
+en: Reload From Disk
+to: Diskten Yeniden Yükle
+
+# Button (session.cpp)
+en: Keep My Version
+to: Benim Sürümümü Koru
+
+# Message about changes that are not saved (session.cpp)
+en: This file was moved or deleted. Save to write it again.
+to: Bu dosya taşındı veya silindi. Yeniden yazmak için kaydedin.
+
+# Message about changes that are not saved (session.cpp)
+en: Another program changed this file. Your version has changes that are not saved.
+to: Başka bir program bu dosyayı değiştirdi. Sizin sürümünüzde kaydedilmemiş değişiklikler var.
+
+# Context menu of a misspelled word (spelling.cpp)
+en: No Suggestions
+to: Öneri Yok
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Learn Spelling
+to: Yazımı Öğren
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Ignore Spelling
+to: Yazımı Yok Say
+
+# Read aloud by screen readers (tabs.cpp); Tooltip (tabs.cpp)
+en: Close tab
+to: Sekmeyi kapat
+
+# Read aloud by screen readers (tabs.cpp)
+en: Opened files
+to: Açık dosyalar
+
+# Title of the sidebar, in capitals where the language has them (tabs.cpp, window.cpp)
+en: FOLDERS
+to: KLASÖRLER
+
+# Context menu of a tab (tabs.cpp)
+en: Close Others
+to: Diğerlerini Kapat
+
+# Context menu of a tab (tabs.cpp)
+en: Close Saved
+to: Kaydedilenleri Kapat
+
+# Context menu of a tab (tabs.cpp)
+en: Close All
+to: Tümünü Kapat
+
+# Menu (tabs.cpp)
+en: &Window
+to: Pe&ncere
+
+# Menu command (tabs.cpp)
+en: Minimize
+to: Küçült
+
+# Menu command: makes the window as large as the screen (tabs.cpp)
+en: Zoom
+to: Büyüt
+
+# Menu command (tabs.cpp)
+en: Always on Top
+to: Her Zaman Üstte
+
+# Menu command (tabs.cpp)
+en: Bring All to Front
+to: Tümünü Öne Getir
+
+# Menu command (tabs.cpp)
+en: Next Tab
+to: Sonraki Sekme
+
+# Menu command (tabs.cpp)
+en: Previous Tab
+to: Önceki Sekme
+
+# Menu command (tabs.cpp)
+en: Move Tab Left
+to: Sekmeyi Sola Taşı
+
+# Menu command (tabs.cpp)
+en: Move Tab Right
+to: Sekmeyi Sağa Taşı
+
+# Menu (tabs.cpp)
+en: Switch to Tab
+to: Sekmeye Geç
+
+# Menu command (tabs.cpp)
+en: Tab %1
+to: Sekme %1
+
+# Menu command (tabs.cpp)
+en: Keep Tab Open
+to: Sekmeyi Açık Tut
+
+# Menu command (tabs.cpp)
+en: Close Other Tabs
+to: Diğer Sekmeleri Kapat
+
+# Menu command (tabs.cpp)
+en: Close Saved Tabs
+to: Kaydedilen Sekmeleri Kapat
+
+# Menu command (tabs.cpp)
+en: Close All Tabs
+to: Tüm Sekmeleri Kapat
+
+# Text (textsearch.cpp)
+en: this expression does not work with whole words
+to: bu ifade tam sözcüklerle çalışmıyor
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Alert: %1
+to: Bilgi kutusu: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Diagram: %1
+to: Diyagram: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Sequence
+to: Sıra Diyagramı
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: This footnote has no text yet.
+to: Bu dipnotun henüz metni yok.
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Go to Note
+to: Dipnota Git
+
+# Button in dialogs (translation.cpp)
+en: OK
+to: Tamam
+
+# Button in dialogs: closes a note without saving it (translation.cpp)
+en: Discard
+to: Kaydetme
+
+# Button in dialogs on macOS: closes a note without saving it (translation.cpp)
+en: Don't Save
+to: Kaydetme
+
+# Button in dialogs (translation.cpp)
+en: &Yes
+to: &Evet
+
+# Button in dialogs (translation.cpp)
+en: &No
+to: &Hayır
+
+# Context menu of a text field (translation.cpp)
+en: &Undo
+to: &Geri Al
+
+# Context menu of a text field (translation.cpp)
+en: &Redo
+to: &Yinele
+
+# Context menu of a text field (translation.cpp)
+en: Cu&t
+to: &Kes
+
+# Context menu of a text field (translation.cpp)
+en: &Copy
+to: K&opyala
+
+# Context menu of a text field (translation.cpp)
+en: &Paste
+to: Ya&pıştır
+
+# Context menu of a text field (translation.cpp)
+en: Delete
+to: Sil
+
+# Context menu of a number field (translation.cpp)
+en: &Select All
+to: &Tümünü Seç
+
+# Context menu of a number field: makes the number larger (translation.cpp)
+en: &Step up
+to: &Artır
+
+# Context menu of a number field: makes the number smaller (translation.cpp)
+en: Step &down
+to: A&zalt
+
+# Hint in the field that records a keyboard shortcut (translation.cpp)
+en: Press shortcut
+to: Kısayola basın
+
+# Tooltip of the cross on a tab (translation.cpp)
+en: Close Tab
+to: Sekmeyi Kapat
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Left
+to: Sola Kaydır
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Right
+to: Sağa Kaydır
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll here
+to: Buraya kaydır
+
+# Context menu of a scroll bar: go to the start of the text (translation.cpp)
+en: Top
+to: Başa git
+
+# Context menu of a scroll bar: go to the end of the text (translation.cpp)
+en: Bottom
+to: Sona git
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page up
+to: Sayfa yukarı
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page down
+to: Sayfa aşağı
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll up
+to: Yukarı kaydır
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll down
+to: Aşağı kaydır
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: About %1
+to: %1 Hakkında
+
+# Application menu of macOS (translation.cpp)
+en: Preferences...
+to: Ayarlar...
+
+# Application menu of macOS (translation.cpp)
+en: Services
+to: Servisler
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Hide %1
+to: %1 Uygulamasını Gizle
+
+# Application menu of macOS (translation.cpp)
+en: Hide Others
+to: Diğerlerini Gizle
+
+# Application menu of macOS (translation.cpp)
+en: Show All
+to: Tümünü Göster
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Quit %1
+to: %1 Uygulamasından Çık
+
+# Error with a file (translation.cpp)
+en: Permission denied
+to: İzin verilmedi
+
+# Error with a file (translation.cpp)
+en: Too many open files
+to: Çok fazla açık dosya var
+
+# Error with a file (translation.cpp)
+en: No such file or directory
+to: Böyle bir dosya veya klasör yok
+
+# Error with a file (translation.cpp)
+en: No space left on device
+to: Diskte yer kalmadı
+
+# Name of a key on the keyboard (translation.cpp)
+en: Ctrl
+context: key
+to: Ctrl
+
+# Name of a key on the keyboard (translation.cpp)
+en: Shift
+context: key
+to: Shift
+
+# Name of a key on the keyboard (translation.cpp)
+en: Alt
+context: key
+to: Alt
+
+# Name of a key on the keyboard (translation.cpp)
+en: Meta
+context: key
+to: Meta
+
+# Name of a key on the keyboard (translation.cpp)
+en: Space
+context: key
+to: Boşluk
+
+# Name of a key on the keyboard (translation.cpp)
+en: Tab
+context: key
+to: Tab
+
+# Name of a key on the keyboard (translation.cpp)
+en: Backspace
+context: key
+to: Backspace
+
+# Name of a key on the keyboard (translation.cpp)
+en: Return
+context: key
+to: Return
+
+# Name of a key on the keyboard (translation.cpp)
+en: Enter
+context: key
+to: Enter
+
+# Name of a key on the keyboard (translation.cpp)
+en: Del
+context: key
+to: Del
+
+# Name of a key on the keyboard (translation.cpp)
+en: Home
+context: key
+to: Home
+
+# Name of a key on the keyboard (translation.cpp)
+en: End
+context: key
+to: End
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgUp
+context: key
+to: PgUp
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgDown
+context: key
+to: PgDown
+
+# Name of a key on the keyboard (translation.cpp)
+en: Left
+context: key
+to: Sol
+
+# Name of a key on the keyboard (translation.cpp)
+en: Right
+context: key
+to: Sağ
+
+# Name of a key on the keyboard (translation.cpp)
+en: Up
+context: key
+to: Yukarı
+
+# Name of a key on the keyboard (translation.cpp)
+en: Down
+context: key
+to: Aşağı
+
+# Error message (uploader.cpp)
+en: The upload program could not be started.
+to: Karşıya yükleme programı başlatılamadı.
+
+# Error message (uploader.cpp)
+en: The upload program took too long.
+to: Karşıya yükleme programı çok uzun sürdü.
+
+# Error message (uploader.cpp)
+en: The upload program failed.
+to: Karşıya yükleme programı başarısız oldu.
+
+# Error message (uploader.cpp)
+en: The upload program printed no address.
+to: Karşıya yükleme programı adres vermedi.
+
+# Error message (uploader.cpp)
+en: Choose an upload program in the preferences first.
+to: Önce ayarlardan bir karşıya yükleme programı seçin.
+
+# Read aloud by screen readers (viewer.cpp); Title of a window (viewer.cpp)
+en: Picture
+to: Görsel
+
+# Button (viewer.cpp)
+en: Zoom out (-)
+to: Uzaklaştır (-)
+
+# Button (viewer.cpp)
+en: Zoom in (+)
+to: Yakınlaştır (+)
+
+# Button that makes the picture fit in the window (viewer.cpp)
+en: Fit
+to: Sığdır
+
+# Button (viewer.cpp)
+en: Fit in the window (0)
+to: Pencereye sığdır (0)
+
+# Button (viewer.cpp)
+en: Actual size (1)
+to: Gerçek boyut (1)
+
+# Button (viewer.cpp)
+en: Copy as an image
+to: Görsel olarak kopyala
+
+# Button (viewer.cpp)
+en: Save as PNG…
+to: PNG olarak kaydet…
+
+# Button (viewer.cpp)
+en: Save as PNG
+to: PNG olarak kaydet
+
+# Button (viewer.cpp)
+en: Save as SVG…
+to: SVG olarak kaydet…
+
+# Button (viewer.cpp)
+en: Save as SVG
+to: SVG olarak kaydet
+
+# Zoom of a picture in percent (viewer.cpp); Zoom of the page in percent (window.cpp)
+en: %1%
+to: %%1
+
+# Title of a file dialog (viewer.cpp); Warning in a dialog (viewer.cpp)
+en: Save Diagram
+to: Diyagramı Kaydet
+
+# Warning in a dialog (viewer.cpp)
+en: The picture could not be saved.
+to: Görsel kaydedilemedi.
+
+# Sidebar, search or word count (window.cpp)
+en: %n word(s)
+other: %n sözcük
+
+# Sidebar, search or word count (window.cpp)
+en: %n character(s)
+other: %n karakter
+
+# Sidebar, search or word count (window.cpp)
+en: %n line(s)
+other: %n satır
+
+# Sidebar, search or word count (window.cpp)
+en: %n minute(s)
+other: %n dakika
+
+# Tooltip (window.cpp)
+en: Document statistics
+to: Belge istatistikleri
+
+# Tooltip of a button (window.cpp)
+en: Toggle sidebar
+to: Kenar çubuğunu göster/gizle
+
+# Tooltip of a button (window.cpp)
+en: Source code mode
+to: Kaynak kodu modu
+
+# Tooltip of a button (window.cpp)
+en: Document menu
+to: Belge menüsü
+
+# Hint in an empty field (window.cpp)
+en: Search file names
+to: Dosya adlarında ara
+
+# Read aloud by screen readers (window.cpp)
+en: Open and recent files
+to: Açık ve son kullanılan dosyalar
+
+# Sidebar, search or word count (window.cpp)
+en: File tree
+to: Dosya ağacı
+
+# Sidebar, search or word count (window.cpp)
+en: Search files
+to: Dosyalarda ara
+
+# Tooltip of a button (window.cpp)
+en: New document
+to: Yeni belge
+
+# Hint in an empty field (window.cpp)
+en: Find
+to: Bul
+
+# Tooltip (window.cpp)
+en: Regular expression. Replacements can use \\1 or $1 for a group.
+to: Düzenli ifade. Değiştirme metninde bir grup için \\1 veya $1 kullanılabilir.
+
+# Tooltip of a button (window.cpp)
+en: Previous
+to: Önceki
+
+# Tooltip of a button (window.cpp)
+en: Next
+to: Sonraki
+
+# Hint in an empty field (window.cpp)
+en: Replace with
+to: Yenisiyle değiştir
+
+# Sidebar, search or word count (window.cpp)
+en: Replace All
+to: Tümünü Değiştir
+
+# Sidebar, search or word count (window.cpp)
+en: Replace
+to: Değiştir
+
+# Hint in an empty field (window.cpp)
+en: Filter files
+to: Dosyaları süz
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: OPENED FILES
+to: AÇIK DOSYALAR
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: SEARCH
+to: ARAMA
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: FILES
+to: DOSYALAR
+
+# Sidebar, search or word count (window.cpp)
+en: In Selection
+to: Seçimde
+
+# Sidebar, search or word count (window.cpp)
+en: The expression needs too much work here.
+to: Bu ifade burada çok fazla işlem gerektiriyor.
+
+# Sidebar, search or word count (window.cpp)
+en: Skipped lines over %1 characters.
+to: %1 karakterden uzun satırlar atlandı.
+
+# Sidebar, search or word count (window.cpp)
+en: Invalid
+to: Geçersiz
+
+# Sidebar, search or word count (window.cpp)
+en: Too complex
+to: Çok karmaşık
+
+# Sidebar, search or word count (window.cpp)
+en: No Results
+to: Sonuç Yok

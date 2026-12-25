@@ -1,0 +1,3296 @@
+# Marketta: ru. See README.md in this folder.
+
+# Menu (appearance.cpp)
+en: &Themes
+to: &Темы
+
+# Menu command (appearance.cpp)
+en: Follow System Theme
+to: Следовать теме системы
+
+# Menu (appearance.cpp)
+en: Light
+context: themes
+to: Светлые
+
+# Menu (appearance.cpp)
+en: Dark
+context: themes
+to: Тёмные
+
+# Menu (blockmenu.cpp)
+en: Block
+to: Блок
+
+# Menu command (blockmenu.cpp)
+en: Duplicate Block
+to: Дублировать блок
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph Before
+to: Новый абзац перед
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph After
+to: Новый абзац после
+
+# Menu command (blockmenu.cpp)
+en: Move Block Up
+to: Переместить блок вверх
+
+# Menu command (blockmenu.cpp)
+en: Move Block Down
+to: Переместить блок вниз
+
+# Menu (blockmenu.cpp)
+en: Turn Into
+to: Преобразовать в
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Paragraph
+to: Абзац
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Heading %1
+to: Заголовок %1
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Quote
+to: Цитата
+
+# Menu command (blockmenu.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Code Block
+to: Блок кода
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Math Block
+to: Блок формулы
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: HTML Block
+to: Блок HTML
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Unordered List
+to: Маркированный список
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Ordered List
+to: Нумерованный список
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Task List
+to: Список задач
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Markdown
+to: Копировать блок как Markdown
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as HTML Code
+to: Копировать блок как код HTML
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Rich Text
+to: Копировать блок с форматированием
+
+# Menu command (blockmenu.cpp)
+en: Delete Block
+to: Удалить блок
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Cut
+to: Вырезать
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp); Button (viewer.cpp)
+en: Copy
+to: Копировать
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Paste
+to: Вставить
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as Markdown
+to: Копировать как Markdown
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as HTML Code
+to: Копировать как код HTML
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp); Context menu of a text field (translation.cpp)
+en: Select All
+to: Выбрать всё
+
+# Context menu (blockmenu.cpp)
+en: Look Up
+to: Найти в словаре
+
+# Hint in an empty field (commands.cpp)
+en: Run a command
+to: Выполнить команду
+
+# Title of a window (commands.cpp)
+en: Keyboard Shortcuts
+to: Сочетания клавиш
+
+# Hint in an empty field (commands.cpp)
+en: Filter commands or shortcuts
+to: Фильтр команд или сочетаний
+
+# List of shortcuts (commands.cpp)
+en: Command
+to: Команда
+
+# List of shortcuts (commands.cpp)
+en: Shortcut
+to: Сочетание клавиш
+
+# Button (commands.cpp)
+en: Assign
+to: Назначить
+
+# Button (commands.cpp)
+en: Remove
+to: Удалить
+
+# Button (commands.cpp)
+en: Use Default
+to: По умолчанию
+
+# Question in a dialog (commands.cpp)
+en: Shortcut in use
+to: Сочетание клавиш занято
+
+# Question in a dialog (commands.cpp)
+en: %1 belongs to “%2”. Remove it there and use it here?
+to: %1 принадлежит команде «%2». Удалить его там и использовать здесь?
+
+# Hint in an empty field (commands.cpp)
+en: Open a note by name
+to: Открыть заметку по имени
+
+# Message in place of a diagram (diagrams.cpp)
+en: This chart is longer than 50,000 characters.
+to: Эта диаграмма длиннее 50 000 символов.
+
+# Message in place of a diagram (diagramsource.cpp, mermaid.cpp)
+en: Line %1 · %2
+to: Строка %1 · %2
+
+# Message in place of a diagram (diagramsource.cpp); Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Flowchart
+to: Блок-схема
+
+# Message in place of a diagram (diagramsource.cpp)
+en: Sequence diagram
+to: Диаграмма последовательности
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this is not a symbol or a connection.
+to: это не символ и не соединение.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this kind of symbol is not supported.
+to: этот вид символа не поддерживается.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this connection is not supported.
+to: это соединение не поддерживается.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not defined.
+to: %1 не определено.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not supported here.
+to: %1 здесь не поддерживается.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(yes) or %1(no).
+to: напишите %1(yes) или %1(no).
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(path1).
+to: напишите %1(path1).
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this line style is not supported.
+to: этот стиль линии не поддерживается.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: connect at least two symbols with ->.
+to: соедините хотя бы два символа с помощью ->.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: a note spans two different actors.
+to: заметка может охватывать только двух разных участников.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this statement is not supported.
+to: эта инструкция не поддерживается.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: add a line such as A->B: Hello.
+to: добавьте строку, например A->B: Hello.
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Rename…
+to: Переименовать…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp)
+en: Move To…
+to: Переместить в…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Copy Path
+to: Копировать путь
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Show in File Manager
+to: Показать в файловом менеджере
+
+# Menu command (documents.cpp); Context menu of a tab (tabs.cpp)
+en: Show in Sidebar
+to: Показать на боковой панели
+
+# Menu command (documents.cpp)
+en: Reopen with Encoding…
+to: Открыть заново в кодировке…
+
+# Menu command (documents.cpp)
+en: Save with Encoding…
+to: Сохранить в кодировке…
+
+# Menu command (documents.cpp)
+en: Import…
+to: Импортировать…
+
+# Menu (documents.cpp)
+en: Convert with Pandoc
+to: Преобразовать через Pandoc
+
+# Menu (documents.cpp)
+en: Sort Files
+to: Сортировать файлы
+
+# File menu, statistics or progress (documents.cpp)
+en: By Name
+to: По имени
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Created
+to: По дате создания
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Modified
+to: По дате изменения
+
+# Menu command (documents.cpp)
+en: Descending
+to: По убыванию
+
+# Menu command (documents.cpp)
+en: Show Tab Bar
+to: Показывать панель вкладок
+
+# Menu command (documents.cpp)
+en: Expand Outline
+to: Развернуть структуру
+
+# Menu command (documents.cpp)
+en: Collapse Outline
+to: Свернуть структуру
+
+# Menu command (documents.cpp)
+en: Outline on the Right
+to: Структура справа
+
+# Error message (documents.cpp)
+en: This note is not in the folders of this window.
+to: Этой заметки нет в папках этого окна.
+
+# Dialog (documents.cpp); Context menu (foldertree.cpp)
+en: Rename
+to: Переименовать
+
+# Dialog (documents.cpp, foldertree.cpp); Choice in the preferences (preferencewindow.cpp)
+en: Name
+to: Имя
+
+# Title of a file dialog (documents.cpp, foldertree.cpp)
+en: Move to folder
+to: Переместить в папку
+
+# Error message (documents.cpp)
+en: This note has no file yet.
+to: У этой заметки ещё нет файла.
+
+# File menu, statistics or progress (documents.cpp)
+en: In use
+to: Используется
+
+# Hint in an empty field (documents.cpp)
+en: Save with encoding
+to: Сохранить в кодировке
+
+# Hint in an empty field (documents.cpp)
+en: Reopen with encoding
+to: Открыть заново в кодировке
+
+# Question in a dialog (documents.cpp)
+en: Reopen document
+to: Повторное открытие документа
+
+# Question in a dialog (documents.cpp)
+en: Reopen %1 and lose the changes that are not saved?
+to: Открыть %1 заново и потерять несохранённые изменения?
+
+# Error message (documents.cpp)
+en: This encoding has no code for some of the characters in the note.
+to: В этой кодировке нет некоторых символов заметки.
+
+# Title of a file dialog (documents.cpp)
+en: Import document
+to: Импортировать документ
+
+# Title of a file dialog (documents.cpp)
+en: Documents
+to: Документы
+
+# File menu, statistics or progress (documents.cpp)
+en: Importing %1…
+to: Импорт %1…
+
+# Title of a file dialog (documents.cpp)
+en: Convert to %1
+to: Преобразовать в %1
+
+# Error message (documents.cpp)
+en: Choose a different file for the conversion.
+to: Выберите другой файл для преобразования.
+
+# Error message (documents.cpp)
+en: The conversion could not be prepared.
+to: Не удалось подготовить преобразование.
+
+# File menu, statistics or progress (documents.cpp)
+en: Converting to %1…
+to: Преобразование в %1…
+
+# Error message (documents.cpp)
+en: Pandoc did not write a document.
+to: Pandoc не записал документ.
+
+# File menu, statistics or progress (documents.cpp)
+en: %n paragraph(s)
+one: %n абзац
+few: %n абзаца
+many: %n абзацев
+
+# File menu, statistics or progress (documents.cpp)
+en: %n character(s) without spaces
+one: %n символ без пробелов
+few: %n символа без пробелов
+many: %n символов без пробелов
+
+# File menu, statistics or progress (documents.cpp)
+en: Created %1
+to: Создано: %1
+
+# File menu, statistics or progress (documents.cpp)
+en: Modified %1
+to: Изменено: %1
+
+# Hint in an empty field (editing.cpp)
+en: Insert an emoji
+to: Вставить эмодзи
+
+# Read aloud by screen readers (editor.cpp)
+en: Markdown editor
+to: Редактор Markdown
+
+# Text (editor.cpp); Context menu (foldertree.cpp); Message about changes that are not saved (session.cpp)
+en: Untitled
+to: Без названия
+
+# Kind of text encoding, as in "Western (Windows-1252)" (encodings.cpp)
+en: Western
+to: Западноевропейская
+
+# Kind of text encoding (encodings.cpp)
+en: Central European
+to: Центральноевропейская
+
+# Kind of text encoding (encodings.cpp)
+en: Cyrillic
+to: Кириллица
+
+# Kind of text encoding (encodings.cpp)
+en: Greek
+to: Греческая
+
+# Kind of text encoding (encodings.cpp)
+en: Turkish
+to: Турецкая
+
+# Kind of text encoding (encodings.cpp)
+en: Hebrew
+to: Иврит
+
+# Kind of text encoding (encodings.cpp)
+en: Arabic
+to: Арабская
+
+# Kind of text encoding (encodings.cpp)
+en: Baltic
+to: Балтийская
+
+# Kind of text encoding (encodings.cpp)
+en: South European
+to: Южноевропейская
+
+# Kind of text encoding (encodings.cpp)
+en: Nordic
+to: Скандинавская
+
+# Kind of text encoding (encodings.cpp)
+en: Simplified Chinese
+to: Китайская упрощённая
+
+# Kind of text encoding (encodings.cpp)
+en: Traditional Chinese
+to: Китайская традиционная
+
+# Kind of text encoding (encodings.cpp)
+en: Japanese
+to: Японская
+
+# Kind of text encoding (encodings.cpp)
+en: Korean
+to: Корейская
+
+# Text encoding with a byte order mark (encodings.cpp)
+en: UTF-8 with BOM
+to: UTF-8 с BOM
+
+# Export options (exportdialog.cpp)
+en: %1 mm
+to: %1 мм
+
+# Title of a window (exportdialog.cpp)
+en: Export Options
+to: Параметры экспорта
+
+# Tab in a dialog (exportdialog.cpp)
+en: Page
+to: Страница
+
+# Tab in a dialog (exportdialog.cpp)
+en: Style
+to: Стиль
+
+# Tab in a dialog (exportdialog.cpp)
+en: Content
+to: Содержимое
+
+# Tab in a dialog (exportdialog.cpp)
+en: Header and Footer
+to: Колонтитулы
+
+# Choice in a list (exportdialog.cpp)
+en: Automatic
+context: paper
+to: Автоматически
+
+# Choice in a list (exportdialog.cpp)
+en: Custom
+context: paper
+to: Другой размер
+
+# Label of a field (exportdialog.cpp)
+en: Paper
+to: Бумага
+
+# Label of a field (exportdialog.cpp)
+en: Width and height
+to: Ширина и высота
+
+# Choice in a list (exportdialog.cpp)
+en: Portrait
+to: Книжная
+
+# Choice in a list (exportdialog.cpp)
+en: Landscape
+to: Альбомная
+
+# Label of a field (exportdialog.cpp)
+en: Orientation
+to: Ориентация
+
+# Label of a field (exportdialog.cpp)
+en: Left and right margin
+to: Левое и правое поле
+
+# Between the fields for two margins (exportdialog.cpp); Label of a field (exportdialog.cpp)
+en: and
+to: и
+
+# Label of a field (exportdialog.cpp)
+en: Top and bottom margin
+to: Верхнее и нижнее поле
+
+# Label of a field (exportdialog.cpp)
+en: For PDF files and prints. Automatic is A4 in PDF files and the paper of the printer in prints.
+to: Для файлов PDF и печати. «Автоматически» означает A4 в файлах PDF и бумагу принтера при печати.
+
+# Choice in a list (exportdialog.cpp)
+en: Standard
+context: theme
+to: Стандартная
+
+# Choice in a list (exportdialog.cpp)
+en: Missing: %1
+to: Не найдена: %1
+
+# Label of a field (exportdialog.cpp); Page of the preferences (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: Theme
+to: Тема
+
+# Check box (exportdialog.cpp)
+en: Use another font
+to: Использовать другой шрифт
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Font
+to: Шрифт
+
+# Export options (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: %1 px
+to: %1 пкс
+
+# Export options (exportdialog.cpp)
+en: From theme
+to: Из темы
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Text size
+to: Размер текста
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Line height
+to: Высота строки
+
+# Label of a field (exportdialog.cpp)
+en: Standard uses the colors of the editor in HTML files. Your own themes are CSS files in the export themes folder.
+to: Стандартная тема использует в файлах HTML цвета редактора. Ваши собственные темы — это файлы CSS в папке тем экспорта.
+
+# Label of a field (exportdialog.cpp)
+en: Title of this note
+to: Название этой заметки
+
+# Check box (exportdialog.cpp)
+en: Number headings
+to: Нумеровать заголовки
+
+# Check box (exportdialog.cpp)
+en: Show front matter
+to: Показывать front matter
+
+# Check box (exportdialog.cpp)
+en: Add a table of contents
+to: Добавить оглавление
+
+# Label of a field (exportdialog.cpp)
+en: Heading of the table
+to: Заголовок оглавления
+
+# Tooltip (exportdialog.cpp)
+en: Leaves out headings below this level
+to: Пропускает заголовки ниже этого уровня
+
+# Label of a field (exportdialog.cpp)
+en: Heading levels
+to: Уровни заголовков
+
+# Label of a field (exportdialog.cpp)
+en: The table of contents goes where the note has [TOC], or to its beginning.
+to: Оглавление появится там, где в заметке стоит [TOC], или в её начале.
+
+# Export options (exportdialog.cpp)
+en: Header
+to: Верхний колонтитул
+
+# Export options (exportdialog.cpp)
+en: Header left
+to: Верхний колонтитул слева
+
+# Export options (exportdialog.cpp)
+en: Header center
+to: Верхний колонтитул по центру
+
+# Export options (exportdialog.cpp)
+en: Header right
+to: Верхний колонтитул справа
+
+# Export options (exportdialog.cpp)
+en: Footer
+to: Нижний колонтитул
+
+# Export options (exportdialog.cpp)
+en: Footer left
+to: Нижний колонтитул слева
+
+# Export options (exportdialog.cpp)
+en: Footer center
+to: Нижний колонтитул по центру
+
+# Export options (exportdialog.cpp)
+en: Footer right
+to: Нижний колонтитул справа
+
+# Choice in a list (exportdialog.cpp)
+en: None
+context: header or footer
+to: Нет
+
+# Choice in a list (exportdialog.cpp)
+en: One cell
+to: Одно поле
+
+# Choice in a list (exportdialog.cpp)
+en: Three cells
+to: Три поля
+
+# Label of a field (exportdialog.cpp)
+en: {page}, {pages}, {title} and {date} are filled in. For PDF files and prints.
+to: Вместо {page}, {pages}, {title} и {date} подставляются значения. Для файлов PDF и печати.
+
+# Error message (exportdialog.cpp)
+en: The export theme %1 cannot be read. Choose another one in File › Export › Export Options.
+to: Не удаётся прочитать тему экспорта %1. Выберите другую в меню «Файл» › «Экспорт» › «Параметры экспорта».
+
+# Error message (exportdialog.cpp)
+en: Could not open the folder %1
+to: Не удалось открыть папку %1
+
+# Export options (exporting.cpp)
+en: US Letter
+to: US Letter
+
+# Export options (exporting.cpp)
+en: US Legal
+to: US Legal
+
+# Export options (exporting.cpp)
+en: Tabloid
+to: Tabloid
+
+# Export options (exporting.cpp)
+en: Reduce the margins or choose a larger page.
+to: Уменьшите поля или выберите страницу побольше.
+
+# Error message (fileactions.cpp)
+en: Choose a name without slashes.
+to: Выберите имя без косых черт.
+
+# Error message (fileactions.cpp)
+en: “%1” already exists there.
+to: «%1» там уже существует.
+
+# Error message (fileactions.cpp)
+en: The folder could not be moved.
+to: Не удалось переместить папку.
+
+# Error message (fileactions.cpp)
+en: A link could not be copied.
+to: Не удалось скопировать ссылку.
+
+# Error message (fileactions.cpp)
+en: The folder could not be created.
+to: Не удалось создать папку.
+
+# Error message (fileactions.cpp)
+en: Choose a folder.
+to: Выберите папку.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be moved into itself.
+to: Папку нельзя переместить в саму себя.
+
+# Error message (fileactions.cpp)
+en: “%1” does not exist anymore.
+to: «%1» больше не существует.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be copied into itself.
+to: Папку нельзя скопировать в саму себя.
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy
+to: %1 копия
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy %2
+to: %1 копия %2
+
+# Error message (fileactions.cpp)
+en: This could not be moved to the Trash.
+to: Не удалось переместить в Корзину.
+
+# Read aloud by screen readers (files.cpp)
+en: Table size grid
+to: Сетка размера таблицы
+
+# Text (files.cpp)
+en: All files
+to: Все файлы
+
+# Title of a file dialog (files.cpp)
+en: Open document
+to: Открыть документ
+
+# Title of a file dialog (files.cpp)
+en: Add folder
+to: Добавить папку
+
+# Title of a file dialog (files.cpp); Tooltip (files.cpp); Tooltip of a button (window.cpp)
+en: Open folder
+to: Открыть папку
+
+# Error message (files.cpp)
+en: This folder is unavailable.
+to: Эта папка недоступна.
+
+# Text (files.cpp); Menu command (menus.cpp)
+en: Open Folder…
+to: Открыть папку…
+
+# Text (files.cpp)
+en: %n folder(s)
+one: %n папка
+few: %n папки
+many: %n папок
+
+# Menu command (files.cpp)
+en: Clear Menu
+to: Очистить меню
+
+# Question in a dialog (files.cpp)
+en: Open external link
+to: Открытие внешней ссылки
+
+# Question in a dialog (files.cpp)
+en: Open in the default application?\n%1
+to: Открыть в приложении по умолчанию?\n%1
+
+# Error message (files.cpp)
+en: Could not open the link.
+to: Не удалось открыть ссылку.
+
+# Title of a file dialog (files.cpp)
+en: Save document
+to: Сохранить документ
+
+# Error message (files.cpp)
+en: This document is already open in another tab.
+to: Этот документ уже открыт в другой вкладке.
+
+# Warning in a dialog (files.cpp)
+en: File changed
+to: Файл изменён
+
+# Warning in a dialog (files.cpp)
+en: This file changed on disk or was moved. Overwrite it with the editor contents?
+to: Этот файл изменён на диске или перемещён. Заменить его содержимым редактора?
+
+# Question in a dialog (files.cpp)
+en: Change encoding
+to: Изменение кодировки
+
+# Question in a dialog (files.cpp)
+en: The encoding of this file has no code for some of the characters you added. Save the file as UTF-8?
+to: В кодировке этого файла нет некоторых добавленных вами символов. Сохранить файл в UTF-8?
+
+# Error message (files.cpp)
+en: Could not encode the illustration.
+to: Не удалось закодировать иллюстрацию.
+
+# Question in a dialog (files.cpp)
+en: Save sample picture
+to: Сохранение примера изображения
+
+# Question in a dialog (files.cpp)
+en: Save the illustration beside this document as coastal-trail.png?
+to: Сохранить иллюстрацию рядом с этим документом как coastal-trail.png?
+
+# Error message (files.cpp)
+en: Could not save the illustration.
+to: Не удалось сохранить иллюстрацию.
+
+# Question in a dialog (files.cpp)
+en: Unsaved document
+to: Несохранённый документ
+
+# Question in a dialog (files.cpp)
+en: Save changes to %1?
+to: Сохранить изменения в %1?
+
+# Progress (files.cpp)
+en: Drawing diagrams…
+to: Рисование диаграмм…
+
+# Progress (files.cpp, mediatools.cpp, pandoc.cpp); Button in dialogs (translation.cpp)
+en: Cancel
+to: Отмена
+
+# Text (files.cpp)
+en: Custom Style Sheet
+to: Своя таблица стилей
+
+# Text (files.cpp)
+en: Styled exports use your style sheet.
+to: Экспорт со стилями использует вашу таблицу стилей.
+
+# Button (files.cpp)
+en: Choose Another…
+to: Выбрать другую…
+
+# Button (files.cpp)
+en: Stop Using It
+to: Не использовать
+
+# Title of a file dialog (files.cpp)
+en: Choose a style sheet
+to: Выберите таблицу стилей
+
+# Error message (files.cpp)
+en: Choose a style sheet of at most 256 KB.
+to: Выберите таблицу стилей размером не более 256 КБ.
+
+# Title of a file dialog (files.cpp); Menu (menus.cpp)
+en: Export
+to: Экспорт
+
+# Error message (files.cpp)
+en: Choose a different file for the export.
+to: Выберите другой файл для экспорта.
+
+# Error message (files.cpp)
+en: The PDF page size or margins could not be applied.
+to: Не удалось применить размер страницы или поля PDF.
+
+# Error message (files.cpp)
+en: The PDF could not be made.
+to: Не удалось создать PDF.
+
+# Error message (files.cpp)
+en: The PDF could not be saved.
+to: Не удалось сохранить PDF.
+
+# Error message (files.cpp)
+en: The document could not be printed.
+to: Не удалось напечатать документ.
+
+# Dialog (files.cpp)
+en: Insert link
+to: Вставить ссылку
+
+# Dialog (files.cpp)
+en: Address or #heading
+to: Адрес или #заголовок
+
+# Title of a window (files.cpp)
+en: Insert table
+to: Вставить таблицу
+
+# Label of a field (files.cpp)
+en: Columns
+to: Столбцы
+
+# Label of a field (files.cpp)
+en: Body rows
+to: Строки без заголовка
+
+# Read aloud by screen readers (foldertree.cpp)
+en: Folder tree
+to: Дерево папок
+
+# Context menu (foldertree.cpp)
+en: New Note…
+to: Новая заметка…
+
+# Context menu (foldertree.cpp)
+en: New Note
+to: Новая заметка
+
+# Context menu (foldertree.cpp)
+en: New Folder…
+to: Новая папка…
+
+# Context menu (foldertree.cpp)
+en: New Folder
+to: Новая папка
+
+# Context menu (foldertree.cpp)
+en: New folder
+to: Новая папка
+
+# Context menu (foldertree.cpp)
+en: Move to Trash
+to: Переместить в Корзину
+
+# Context menu (foldertree.cpp)
+en: Remove Folder From Window
+to: Убрать папку из окна
+
+# Error message (images.cpp)
+en: Choose an image folder inside the folder of the note.
+to: Выберите папку изображений внутри папки заметки.
+
+# Error message (images.cpp)
+en: The image could not be saved beside the note.
+to: Не удалось сохранить изображение рядом с заметкой.
+
+# Error message (images.cpp)
+en: Paste an image of at most 48 megapixels and 32 MiB.
+to: Вставьте изображение размером не более 48 мегапикселей и 32 МиБ.
+
+# Error message (images.cpp)
+en: Choose an image of at most 32 MiB.
+to: Выберите изображение размером не более 32 МиБ.
+
+# Error message (images.cpp)
+en: An image could not be saved beside the note.
+to: Не удалось сохранить одно из изображений рядом с заметкой.
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: View
+context: button at an image or diagram
+to: Просмотр
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Image
+to: Просмотреть изображение
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Diagram
+to: Просмотреть диаграмму
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit
+context: button at an image or diagram
+to: Изменить
+
+# Tool or menu at an image or diagram (mediatools.cpp); Title of a window (mediatools.cpp)
+en: Edit Image
+to: Изменить изображение
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit Diagram
+to: Изменить диаграмму
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: No Alignment
+to: Без выравнивания
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Left
+to: По левому краю
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Center
+to: По центру
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Right
+to: По правому краю
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Upload Image
+to: Загрузить изображение на сервер
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove
+context: button at an image or diagram
+to: Удалить
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Remove Image
+to: Удалить изображение
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove Diagram
+to: Удалить диаграмму
+
+# Tooltip (mediatools.cpp)
+en: Drag to resize
+to: Потяните, чтобы изменить размер
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the right
+to: Изменить размер справа
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the left
+to: Изменить размер слева
+
+# Progress (mediatools.cpp)
+en: Uploading the picture…
+to: Загрузка изображения на сервер…
+
+# Error message (mediatools.cpp)
+en: Put the cursor on a line that holds only an image, or in a diagram.
+to: Поставьте курсор в строку, где есть только изображение, или в диаграмму.
+
+# Error message (mediatools.cpp)
+en: This diagram has no picture yet.
+to: У этой диаграммы ещё нет изображения.
+
+# Error message (mediatools.cpp)
+en: This image is not available.
+to: Это изображение недоступно.
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Image
+to: Изображение
+
+# Button (mediatools.cpp); Preferences (preferencewindow.cpp)
+en: Choose…
+to: Выбрать…
+
+# Label of a field (mediatools.cpp); Read aloud by screen readers (popups.cpp)
+en: Address
+to: Адрес
+
+# Tooltip (mediatools.cpp)
+en: Read aloud, and shown when the image is missing
+to: Читается вслух и показывается, если изображения нет
+
+# Label of a field (mediatools.cpp)
+en: Alternative text
+to: Альтернативный текст
+
+# Label of a field (mediatools.cpp)
+en: Title
+to: Название
+
+# Title of a file dialog (mediatools.cpp)
+en: Choose Image
+to: Выберите изображение
+
+# Title of a file dialog (mediatools.cpp, menus.cpp); Page of the preferences (preferencewindow.cpp)
+en: Images
+to: Изображения
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed.
+to: Строка с этим изображением изменилась.
+
+# Error message (mediatools.cpp)
+en: The note is read-only now. The image is at\n%1
+to: Заметка теперь только для чтения. Адрес изображения:\n%1
+
+# Error message (mediatools.cpp)
+en: The note links the local file.
+to: Заметка ссылается на локальный файл.
+
+# Error message (mediatools.cpp)
+en: The image is stored beside the note.
+to: Изображение сохранено рядом с заметкой.
+
+# Error message (mediatools.cpp)
+en: Only an image from this computer can be uploaded.
+to: Загрузить на сервер можно только изображение с этого компьютера.
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed. Its address is\n%1
+to: Строка с этим изображением изменилась. Его адрес:\n%1
+
+# Menu (menus.cpp)
+en: &File
+to: &Файл
+
+# Menu command (menus.cpp)
+en: New
+to: Создать
+
+# Menu command (menus.cpp)
+en: New Window
+to: Новое окно
+
+# Menu command (menus.cpp)
+en: Open…
+to: Открыть…
+
+# Menu command (menus.cpp)
+en: Open Quickly…
+to: Быстро открыть…
+
+# Menu command (menus.cpp)
+en: Add Folder to Window…
+to: Добавить папку в окно…
+
+# Menu (menus.cpp)
+en: Open Recent
+to: Открыть недавние
+
+# Menu command (menus.cpp)
+en: Clear Recent
+to: Очистить недавние
+
+# Menu command (menus.cpp); Button in dialogs (translation.cpp)
+en: Save
+to: Сохранить
+
+# Menu command (menus.cpp)
+en: Save As…
+to: Сохранить как…
+
+# Menu command (menus.cpp)
+en: Save All
+to: Сохранить все
+
+# Menu command (menus.cpp)
+en: Auto Save
+to: Автосохранение
+
+# Menu command (menus.cpp)
+en: Auto Save Delay…
+to: Задержка автосохранения…
+
+# Dialog (menus.cpp)
+en: Auto Save Delay
+to: Задержка автосохранения
+
+# Dialog (menus.cpp)
+en: Seconds from the last change
+to: Секунды после последнего изменения
+
+# Text (menus.cpp)
+en: Restore Windows at Startup
+to: Восстанавливать окна при запуске
+
+# Menu command (menus.cpp)
+en: Make Default for Markdown Files
+to: Использовать по умолчанию для файлов Markdown
+
+# Menu command (menus.cpp)
+en: PDF…
+to: PDF…
+
+# Menu command (menus.cpp)
+en: HTML…
+to: HTML…
+
+# Menu command (menus.cpp)
+en: HTML Without Styles…
+to: HTML без стилей…
+
+# Menu command (menus.cpp)
+en: Plain Text…
+to: Простой текст…
+
+# Menu command (menus.cpp)
+en: Export Options…
+to: Параметры экспорта…
+
+# Menu command (menus.cpp)
+en: Custom Style Sheet…
+to: Своя таблица стилей…
+
+# Menu command (menus.cpp)
+en: Open Export Themes Folder
+to: Открыть папку тем экспорта
+
+# Menu command (menus.cpp)
+en: Print…
+to: Напечатать…
+
+# Menu command (menus.cpp)
+en: Preferences…
+to: Настройки…
+
+# Menu command (menus.cpp); Context menu of a tab (tabs.cpp); Button in dialogs (translation.cpp); Tooltip of a button (window.cpp)
+en: Close
+to: Закрыть
+
+# Menu command (menus.cpp)
+en: Quit
+to: Завершить
+
+# Menu (menus.cpp)
+en: &Edit
+to: &Правка
+
+# Menu command (menus.cpp)
+en: Undo
+to: Отменить
+
+# Menu command (menus.cpp)
+en: Redo
+to: Повторить
+
+# Menu command (menus.cpp)
+en: Paste as Plain Text
+to: Вставить как простой текст
+
+# Menu command (menus.cpp)
+en: Copy as Plain Text
+to: Копировать как простой текст
+
+# Menu command (menus.cpp)
+en: Select Word
+to: Выбрать слово
+
+# Menu command (menus.cpp)
+en: Select Line
+to: Выбрать строку
+
+# Menu command (menus.cpp)
+en: Find…
+to: Найти…
+
+# Menu command (menus.cpp)
+en: Find and Replace…
+to: Найти и заменить…
+
+# Menu command (menus.cpp)
+en: Find Next
+to: Найти далее
+
+# Menu command (menus.cpp)
+en: Find Previous
+to: Найти ранее
+
+# Menu command (menus.cpp)
+en: Search Files
+to: Поиск в файлах
+
+# Menu command (menus.cpp)
+en: Check Spelling
+to: Проверять правописание
+
+# Menu command (menus.cpp)
+en: Windows Line Endings
+to: Концы строк Windows
+
+# Menu command (menus.cpp)
+en: Insert Final New Line on Save
+to: Добавлять новую строку в конец при сохранении
+
+# Menu (menus.cpp)
+en: &Paragraph
+to: &Абзац
+
+# Menu command (menus.cpp)
+en: Decrease Heading Level
+to: Уменьшить уровень заголовка
+
+# Menu command (menus.cpp)
+en: Increase Heading Level
+to: Увеличить уровень заголовка
+
+# Menu (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table
+to: Таблица
+
+# Menu command (menus.cpp)
+en: Insert Table…
+to: Вставить таблицу…
+
+# Menu command (menus.cpp)
+en: Add Row Above
+to: Добавить строку выше
+
+# Menu command (menus.cpp)
+en: Add Row Below
+to: Добавить строку ниже
+
+# Menu command (menus.cpp)
+en: Remove Row
+to: Удалить строку
+
+# Menu command (menus.cpp)
+en: Add Column Before
+to: Добавить столбец перед
+
+# Menu command (menus.cpp)
+en: Add Column After
+to: Добавить столбец после
+
+# Menu command (menus.cpp)
+en: Remove Column
+to: Удалить столбец
+
+# Menu command (menus.cpp)
+en: Move Row Up
+to: Переместить строку вверх
+
+# Menu command (menus.cpp)
+en: Move Row Down
+to: Переместить строку вниз
+
+# Menu command (menus.cpp)
+en: Move Column Left
+to: Переместить столбец влево
+
+# Menu command (menus.cpp)
+en: Move Column Right
+to: Переместить столбец вправо
+
+# Menu (menus.cpp)
+en: List
+to: Список
+
+# Menu command (menus.cpp)
+en: Loose List Item
+to: Пункт списка с интервалом
+
+# Menu command (menus.cpp)
+en: Toggle Task Status
+to: Переключить состояние задачи
+
+# Menu command (menus.cpp)
+en: Indent
+to: Увеличить отступ
+
+# Menu command (menus.cpp)
+en: Outdent
+to: Уменьшить отступ
+
+# Menu (menus.cpp)
+en: Alert
+to: Выноска
+
+# Menu command (menus.cpp)
+en: Code Fences
+to: Блок кода
+
+# Menu (menus.cpp)
+en: Mermaid Diagram
+to: Диаграмма Mermaid
+
+# Menu command (menus.cpp)
+en: Sequence Diagram
+to: Диаграмма последовательности
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Pie Chart
+to: Круговая диаграмма
+
+# Menu command (menus.cpp)
+en: Bar Chart
+to: Столбчатая диаграмма
+
+# Menu command (menus.cpp)
+en: Line Chart
+to: Линейный график
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Gantt Chart
+to: Диаграмма Ганта
+
+# Menu command (menus.cpp)
+en: Mind Map
+to: Интеллект-карта
+
+# Menu command (menus.cpp)
+en: State Diagram
+to: Диаграмма состояний
+
+# Menu command (menus.cpp)
+en: Class Diagram
+to: Диаграмма классов
+
+# Menu command (menus.cpp)
+en: Entity Relationship Diagram
+to: Диаграмма «сущность — связь»
+
+# Menu (menus.cpp)
+en: Other Diagram
+to: Другая диаграмма
+
+# Menu command (menus.cpp)
+en: Flowchart (flowchart.js)
+to: Блок-схема (flowchart.js)
+
+# Menu command (menus.cpp)
+en: Sequence (js-sequence-diagrams)
+to: Последовательность (js-sequence-diagrams)
+
+# Menu command (menus.cpp)
+en: Vega-Lite Chart
+to: Диаграмма Vega-Lite
+
+# Menu command (menus.cpp)
+en: Footnote
+to: Сноска
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Front Matter
+to: Front matter
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Horizontal Line
+to: Горизонтальная линия
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table of Contents
+to: Оглавление
+
+# Menu (menus.cpp)
+en: F&ormat
+to: Фо&рмат
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strong
+to: Жирный
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Emphasis
+to: Курсив
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Underline
+to: Подчёркнутый
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strike
+to: Зачёркнутый
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Highlight
+to: Выделение цветом
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp); Group in the preferences (preferencewindow.cpp)
+en: Code
+to: Код
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Inline Math
+to: Формула в тексте
+
+# Menu command (menus.cpp)
+en: Keyboard
+to: Клавиатура
+
+# Menu command (menus.cpp)
+en: Superscript
+to: Верхний индекс
+
+# Menu command (menus.cpp)
+en: Subscript
+to: Нижний индекс
+
+# Menu command (menus.cpp)
+en: Hyperlink…
+to: Ссылка…
+
+# Menu command (menus.cpp)
+en: Insert Image…
+to: Вставить изображение…
+
+# Title of a file dialog (menus.cpp)
+en: Insert image
+to: Вставить изображение
+
+# Menu command (menus.cpp)
+en: Edit Image…
+to: Изменить изображение…
+
+# Menu command (menus.cpp)
+en: Reload Images
+to: Перезагрузить изображения
+
+# Text (menus.cpp)
+en: Copy Images Into Image Folder
+to: Копировать изображения в папку изображений
+
+# Tooltip (menus.cpp)
+en: Copies images you drop or insert. Pasted images are always stored.
+to: Копирует изображения, которые вы перетаскиваете или вставляете из файла. Изображения из буфера обмена сохраняются всегда.
+
+# Menu command (menus.cpp)
+en: Image Folder…
+to: Папка изображений…
+
+# Dialog (menus.cpp)
+en: Image Folder
+to: Папка изображений
+
+# Dialog (menus.cpp)
+en: Folder beside the note. ${filename} stands for the name of the note.
+to: Папка рядом с заметкой. ${filename} означает имя заметки.
+
+# Error message (menus.cpp); Preferences (preferencewindow.cpp)
+en: Choose a folder inside the folder of the note.
+to: Выберите папку внутри папки заметки.
+
+# Menu command (menus.cpp)
+en: Emoji…
+to: Эмодзи…
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Clear Format
+to: Очистить формат
+
+# Menu (menus.cpp)
+en: &View
+to: &Вид
+
+# Menu command (menus.cpp)
+en: Command Palette…
+to: Палитра команд…
+
+# Menu command (menus.cpp)
+en: Toggle Sidebar
+to: Показать/скрыть боковую панель
+
+# Menu command (menus.cpp); Read aloud by screen readers (window.cpp); Sidebar, search or word count (window.cpp)
+en: Outline
+to: Структура
+
+# Menu command (menus.cpp); Group in the preferences (preferencewindow.cpp); Sidebar, search or word count (window.cpp)
+en: Files
+to: Файлы
+
+# Menu command (menus.cpp)
+en: File Tree
+to: Дерево файлов
+
+# Menu command (menus.cpp)
+en: Word Count
+to: Количество слов
+
+# Menu command (menus.cpp)
+en: Always Show Word Count
+to: Всегда показывать количество слов
+
+# Menu command (menus.cpp)
+en: Reading Speed…
+to: Скорость чтения…
+
+# Dialog (menus.cpp)
+en: Reading Speed
+to: Скорость чтения
+
+# Dialog (menus.cpp)
+en: Words per minute
+to: Слов в минуту
+
+# Menu command (menus.cpp)
+en: Fold Section
+to: Свернуть раздел
+
+# Menu command (menus.cpp)
+en: Fold All Sections
+to: Свернуть все разделы
+
+# Menu command (menus.cpp)
+en: Unfold All Sections
+to: Развернуть все разделы
+
+# Menu command (menus.cpp)
+en: Source Code Mode
+to: Режим исходного кода
+
+# Menu command (menus.cpp)
+en: Focus Mode
+to: Режим фокусировки
+
+# Menu command (menus.cpp)
+en: Typewriter Mode
+to: Режим пишущей машинки
+
+# Menu command (menus.cpp)
+en: Read Only
+to: Только чтение
+
+# Menu command (menus.cpp)
+en: Zoom In
+to: Увеличить
+
+# Menu command (menus.cpp)
+en: Zoom Out
+to: Уменьшить
+
+# Menu command (menus.cpp); Button (viewer.cpp)
+en: Actual Size
+to: Фактический размер
+
+# Menu command (menus.cpp)
+en: Full Screen
+to: Полный экран
+
+# Menu (menus.cpp)
+en: &Help
+to: &Справка
+
+# Menu command (menus.cpp)
+en: Example Document
+to: Пример документа
+
+# Menu command (menus.cpp)
+en: Keyboard Shortcuts…
+to: Сочетания клавиш…
+
+# Menu command (menus.cpp)
+en: Writing Guide
+to: Руководство по Markdown
+
+# Text in a dialog (menus.cpp)
+en: Writing with Markdown
+to: Как писать в Markdown
+
+# Text in a dialog (menus.cpp)
+en: Start a heading with # and a space. Wrap text in ** for bold or * for emphasis. Use - [ ] for a task, > for a quote and three backticks for code.\n\nClick a table cell to edit it. Use Tab and Shift+Tab to move between cells. Click a picture to edit its source. Use Command-click on a link to follow it. Choose View > Source Code Mode to see the Markdown text.\n\nFor more actions, use the Paragraph and Format menus. Open a folder to browse your notes.
+to: Начните заголовок с # и пробела. Заключите текст в **, чтобы сделать его жирным, или в *, чтобы выделить курсивом. Используйте - [ ] для задачи, > для цитаты и три обратных апострофа для кода.\n\nНажмите ячейку таблицы, чтобы изменить её. Переходите между ячейками клавишами Tab и Shift+Tab. Нажмите изображение, чтобы изменить его исходный текст. Чтобы перейти по ссылке, нажмите её, удерживая Command. Выберите «Вид» > «Режим исходного кода», чтобы увидеть текст Markdown.\n\nДругие команды находятся в меню «Абзац» и «Формат». Откройте папку, чтобы просматривать свои заметки.
+
+# Menu command (menus.cpp); Text in a dialog (menus.cpp)
+en: About Marketta
+to: О приложении Marketta
+
+# Text in a dialog (menus.cpp)
+en: Marketta 1.0\nA local Markdown editor built with Qt 6.\nOpen source under the MIT license.
+to: Marketta 1.0\nЛокальный редактор Markdown на основе Qt 6.\nОткрытый исходный код под лицензией MIT.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the diagram syntax.
+to: Проверьте синтаксис диаграммы.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the mark, the encoding and the other parts of the chart.
+to: Проверьте mark, encoding и другие части диаграммы.
+
+# Message in place of a diagram (mermaid.cpp)
+en: External data and images are not loaded. Put the data in the chart.
+to: Внешние данные и изображения не загружаются. Поместите данные в диаграмму.
+
+# Message in place of a diagram (mermaid.cpp)
+en: A chart is a JSON object with a mark and an encoding.
+to: Диаграмма — это объект JSON с полями mark и encoding.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Line %1 · Check the JSON: %2.
+to: Строка %1 · Проверьте JSON: %2.
+
+# Message in place of a diagram (mermaid.cpp)
+en: syntax error
+to: синтаксическая ошибка
+
+# Message in place of a diagram (mermaid.cpp)
+en: Cannot start the Mermaid renderer.
+to: Не удаётся запустить модуль отрисовки Mermaid.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Unable to draw this chart. Try a simpler diagram.
+to: Не удаётся нарисовать эту диаграмму. Попробуйте диаграмму попроще.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Mermaid pictures require macOS.
+to: Для изображений Mermaid нужна macOS.
+
+# Message in place of a diagram (mermaid.cpp)
+en: The pictures in this note are too large to preview.
+to: Изображения в этой заметке слишком велики для просмотра.
+
+# Message in place of a diagram (mermaid_mac.mm)
+en: Could not draw this chart.
+to: Не удалось нарисовать эту диаграмму.
+
+# Error message (mermaid_mac.mm)
+en: Cannot open the local diagram renderer.
+to: Не удаётся открыть локальный модуль отрисовки диаграмм.
+
+# Error message (mermaid_mac.mm)
+en: Unknown diagram theme.
+to: Неизвестная тема диаграммы.
+
+# Error message (mermaid_mac.mm)
+en: Unknown kind of diagram.
+to: Неизвестный вид диаграммы.
+
+# Error message (mermaid_mac.mm)
+en: Check the length of the diagram.
+to: Проверьте длину диаграммы.
+
+# Error message (mermaid_mac.mm)
+en: Could not draw this diagram.
+to: Не удалось нарисовать эту диаграмму.
+
+# Error message (mermaid_mac.mm)
+en: Use a smaller diagram without embedded images or external links.
+to: Используйте диаграмму поменьше, без встроенных изображений и внешних ссылок.
+
+# Error message (mermaid_mac.mm)
+en: Could not make a picture of this diagram.
+to: Не удалось создать изображение этой диаграммы.
+
+# Error message (model.cpp)
+en: Choose a local text document.
+to: Выберите локальный текстовый документ.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 8 MiB.
+to: Этот документ превышает предел в 8 МиБ.
+
+# Error message (model.cpp)
+en: The file cannot be read in this encoding without losing text.
+to: Файл нельзя прочитать в этой кодировке без потери текста.
+
+# Error message (model.cpp)
+en: This file is not a text document. Its contents have been left untouched.
+to: Этот файл не является текстовым документом. Его содержимое не изменено.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 250,000 line breaks.
+to: Этот документ превышает предел в 250 000 переносов строк.
+
+# Kind of alert, a colored quote (model.cpp)
+en: Note
+context: alert
+to: Примечание
+
+# Kind of alert, a colored quote (model.cpp)
+en: Tip
+context: alert
+to: Совет
+
+# Kind of alert, a colored quote (model.cpp)
+en: Important
+context: alert
+to: Важно
+
+# Kind of alert, a colored quote (model.cpp)
+en: Warning
+context: alert
+to: Предупреждение
+
+# Kind of alert, a colored quote (model.cpp)
+en: Caution
+context: alert
+to: Осторожно
+
+# Error message (network.cpp)
+en: The server sent the request somewhere else.
+to: Сервер перенаправил запрос в другое место.
+
+# Error message (network.cpp)
+en: The server did not answer.
+to: Сервер не ответил.
+
+# Error message (network.cpp)
+en: The server answered with error %1.
+to: Сервер ответил ошибкой %1.
+
+# Error message (network.cpp)
+en: The server took too long to answer.
+to: Сервер слишком долго не отвечал.
+
+# Error message (network.cpp)
+en: The picture is too large.
+to: Изображение слишком велико.
+
+# Error message (network.cpp)
+en: This build has no network support.
+to: Эта сборка не поддерживает сеть.
+
+# Error message (network.cpp)
+en: Check the server address and the length.
+to: Проверьте адрес сервера и длину.
+
+# Error message (network.cpp)
+en: The server sent no picture.
+to: Сервер не прислал изображение.
+
+# Title of a window (openwith.cpp); Text in a dialog (openwith.cpp)
+en: Markdown files
+to: Файлы Markdown
+
+# Text (openwith.cpp)
+en: Open Markdown files with Marketta?
+to: Открывать файлы Markdown в Marketta?
+
+# Text (openwith.cpp)
+en: A double click on a .md file will then open it here. You can also do this later with File > Make Default for Markdown Files.
+to: Двойной щелчок по файлу .md будет открывать его здесь. Это можно сделать и позже: Файл > Использовать по умолчанию для файлов Markdown.
+
+# Button (openwith.cpp)
+en: Use Marketta
+to: Использовать Marketta
+
+# Button (openwith.cpp, session.cpp)
+en: Not Now
+to: Не сейчас
+
+# Error message (openwith.cpp)
+en: The app for Markdown files did not change. In Finder, select a .md file, choose File > Get Info, and set the app under Open with.
+to: Программа для файлов Markdown не изменилась. В Finder выберите файл .md, затем Файл > Свойства и укажите программу в разделе «Открывать в приложении».
+
+# Text in a dialog (openwith.cpp)
+en: Markdown files now open with Marketta.
+to: Файлы Markdown теперь открываются в Marketta.
+
+# Title of the sidebar, in capitals where the language has them (outline.cpp, window.cpp)
+en: OUTLINE
+to: СТРУКТУРА
+
+# Tooltip of a button (outline.cpp)
+en: Close outline
+to: Закрыть структуру
+
+# Menu command (outline.cpp)
+en: Expand All
+to: Развернуть всё
+
+# Menu command (outline.cpp)
+en: Collapse All
+to: Свернуть всё
+
+# Error message (pandoc.cpp)
+en: The converted note exceeds the limit of 8 MiB.
+to: Преобразованная заметка превышает предел в 8 МиБ.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not convert this document.
+to: Pandoc не смог преобразовать этот документ.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not be started.
+to: Не удалось запустить Pandoc.
+
+# Read aloud by screen readers (picker.cpp)
+en: Results
+to: Результаты
+
+# Read aloud by screen readers (popups.cpp)
+en: Suggestions
+to: Варианты
+
+# Tooltip in the format bar (popups.cpp)
+en: Link
+to: Ссылка
+
+# Tooltip in the format bar (popups.cpp)
+en: Text Color
+to: Цвет текста
+
+# Tooltip in the format bar (popups.cpp)
+en: Background Color
+to: Цвет фона
+
+# Tooltip in the format bar (popups.cpp)
+en: Red
+to: Красный
+
+# Tooltip in the format bar (popups.cpp)
+en: Orange
+to: Оранжевый
+
+# Tooltip in the format bar (popups.cpp)
+en: Yellow
+to: Жёлтый
+
+# Tooltip in the format bar (popups.cpp)
+en: Green
+to: Зелёный
+
+# Tooltip in the format bar (popups.cpp)
+en: Blue
+to: Синий
+
+# Tooltip in the format bar (popups.cpp)
+en: Purple
+to: Фиолетовый
+
+# Tooltip in the format bar (popups.cpp)
+en: Pink
+to: Розовый
+
+# Tooltip in the format bar (popups.cpp)
+en: Gray
+to: Серый
+
+# Tooltip in the format bar (popups.cpp)
+en: No Color
+to: Без цвета
+
+# Button (popups.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Open
+to: Открыть
+
+# Button (popups.cpp)
+en: Edit
+to: Изменить
+
+# Button (popups.cpp)
+en: Remove Link
+to: Удалить ссылку
+
+# Tooltip (popups.cpp)
+en: Block. Click for a menu, drag to move.
+to: Блок. Нажмите, чтобы открыть меню, потяните, чтобы переместить.
+
+# Tooltip (popups.cpp)
+en: Table row. Click for a menu, drag to move.
+to: Строка таблицы. Нажмите, чтобы открыть меню, потяните, чтобы переместить.
+
+# Tooltip (popups.cpp)
+en: Table column. Click for a menu, drag to move.
+to: Столбец таблицы. Нажмите, чтобы открыть меню, потяните, чтобы переместить.
+
+# Read aloud by screen readers (popups.cpp)
+en: Block handle
+to: Маркер блока
+
+# Read aloud by screen readers (popups.cpp)
+en: Table row handle
+to: Маркер строки таблицы
+
+# Read aloud by screen readers (popups.cpp)
+en: Table column handle
+to: Маркер столбца таблицы
+
+# Preferences (preferencewindow.cpp)
+en: Use a width such as 80ch, 900px or 70%.
+to: Укажите ширину, например 80ch, 900px или 70%.
+
+# Preferences (preferencewindow.cpp)
+en: Use an address that begins with https:// or http://.
+to: Укажите адрес, который начинается с https:// или http://.
+
+# Preferences (preferencewindow.cpp)
+en: This folder does not exist.
+to: Эта папка не существует.
+
+# Preferences (preferencewindow.cpp)
+en: This is not a program. Use its full path.
+to: Это не программа. Укажите полный путь к ней.
+
+# Title of a window (preferencewindow.cpp)
+en: Preferences
+to: Настройки
+
+# Hint in an empty field (preferencewindow.cpp); Read aloud by screen readers (preferencewindow.cpp)
+en: Search settings
+to: Поиск настроек
+
+# Read aloud by screen readers (preferencewindow.cpp)
+en: Pages
+to: Страницы
+
+# Preferences (preferencewindow.cpp)
+en: No setting matches your search.
+to: Нет настроек, подходящих под запрос.
+
+# Button (preferencewindow.cpp)
+en: Restore Defaults…
+to: Восстановить исходные…
+
+# Question in a dialog (preferencewindow.cpp); Button in dialogs (translation.cpp)
+en: Restore Defaults
+to: Восстановить исходные
+
+# Question in a dialog (preferencewindow.cpp)
+en: Set everything in this window back to its default? Your theme, shortcuts and notes stay as they are.
+to: Вернуть всем настройкам в этом окне исходные значения? Тема, сочетания клавиш и заметки останутся без изменений.
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a folder
+to: Выберите папку
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a program
+to: Выберите программу
+
+# Hint in an empty field (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: None
+to: Нет
+
+# Page of the preferences (preferencewindow.cpp)
+en: General
+to: Основные
+
+# Group in the preferences (preferencewindow.cpp)
+en: Saving
+to: Сохранение
+
+# Preferences (preferencewindow.cpp)
+en: Save automatically
+to: Сохранять автоматически
+
+# Preferences (preferencewindow.cpp)
+en: Saves notes that already have a file. New notes need one save by you first.
+to: Сохраняет заметки, у которых уже есть файл. Новую заметку нужно сначала один раз сохранить самостоятельно.
+
+# Preferences (preferencewindow.cpp)
+en: Save after
+to: Сохранять через
+
+# Preferences (preferencewindow.cpp)
+en: %1 s
+to: %1 с
+
+# Preferences (preferencewindow.cpp)
+en: Time without changes before a note is saved.
+to: Время без изменений, после которого заметка сохраняется.
+
+# Group in the preferences (preferencewindow.cpp)
+en: Startup
+to: Запуск
+
+# Preferences (preferencewindow.cpp)
+en: At startup
+to: При запуске
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Restore the last windows and tabs
+to: Восстановить последние окна и вкладки
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open the last folder
+to: Открыть последнюю папку
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open a certain folder
+to: Открыть определённую папку
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Start with an empty note
+to: Начать с пустой заметки
+
+# Preferences (preferencewindow.cpp)
+en: Folder
+to: Папка
+
+# Preferences (preferencewindow.cpp)
+en: No folder
+to: Нет папки
+
+# Group in the preferences (preferencewindow.cpp)
+en: Opening files
+to: Открытие файлов
+
+# Preferences (preferencewindow.cpp)
+en: Open notes for
+to: Открывать заметки
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Editing
+to: Для редактирования
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Reading only
+to: Только для чтения
+
+# Preferences (preferencewindow.cpp)
+en: Open files in a new window
+to: Открывать файлы в новом окне
+
+# Preferences (preferencewindow.cpp)
+en: Open folders in a new window
+to: Открывать папки в новом окне
+
+# Preferences (preferencewindow.cpp)
+en: Preview files from the sidebar in one tab
+to: Просматривать файлы с боковой панели в одной вкладке
+
+# Preferences (preferencewindow.cpp)
+en: The tab stays open once you edit the note or double-click the file.
+to: Вкладка останется открытой, если изменить заметку или дважды нажать файл.
+
+# Preferences (preferencewindow.cpp)
+en: Show the tab bar
+to: Показывать панель вкладок
+
+# Group in the preferences (preferencewindow.cpp)
+en: Sidebar
+to: Боковая панель
+
+# Preferences (preferencewindow.cpp)
+en: Show open files above the folders
+to: Показывать открытые файлы над папками
+
+# Preferences (preferencewindow.cpp)
+en: Show the current note in the file tree
+to: Показывать текущую заметку в дереве файлов
+
+# Preferences (preferencewindow.cpp)
+en: Sort files by
+to: Порядок файлов
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date created
+to: Дата создания
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date changed
+to: Дата изменения
+
+# Preferences (preferencewindow.cpp)
+en: Sort in descending order
+to: Сортировать по убыванию
+
+# Preferences (preferencewindow.cpp)
+en: Hide in file tree
+to: Скрывать в дереве файлов
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns, separated by commas. For example: build, *.tmp
+to: Имена или шаблоны через запятую. Например: build, *.tmp
+
+# Label before a choice of "Left" or "Right" (preferencewindow.cpp)
+en: Outline on the
+to: Расположение структуры
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Left
+context: side
+to: Слева
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Right
+context: side
+to: Справа
+
+# Preferences (preferencewindow.cpp)
+en: Wrap long headings in the outline
+to: Переносить длинные заголовки в структуре
+
+# Group in the preferences (preferencewindow.cpp)
+en: Other
+to: Другое
+
+# Preferences (preferencewindow.cpp)
+en: Reading speed
+to: Скорость чтения
+
+# Preferences (preferencewindow.cpp)
+en: %1 words per minute
+to: %1 слов в минуту
+
+# Preferences (preferencewindow.cpp)
+en: System language
+to: Язык системы
+
+# Preferences (preferencewindow.cpp)
+en: Language
+to: Язык
+
+# Preferences (preferencewindow.cpp)
+en: The window uses it when Marketta starts again.
+to: Язык окна изменится после перезапуска Marketta.
+
+# Preferences (preferencewindow.cpp)
+en: Show Pandoc import and export
+to: Показывать импорт и экспорт Pandoc
+
+# Preferences (preferencewindow.cpp)
+en: Needs the Pandoc program on this computer.
+to: Нужна программа Pandoc на этом компьютере.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Editor
+to: Редактор
+
+# Group in the preferences (preferencewindow.cpp)
+en: Text
+to: Текст
+
+# Preferences (preferencewindow.cpp)
+en: Font of the theme
+to: Шрифт темы
+
+# Preferences (preferencewindow.cpp)
+en: Line width
+to: Ширина строки
+
+# Preferences (preferencewindow.cpp)
+en: Automatic
+context: line width
+to: Автоматически
+
+# Preferences (preferencewindow.cpp)
+en: For example 80ch for 80 characters, 900px or 70%.
+to: Например, 80ch для 80 символов, 900px или 70%.
+
+# Preferences (preferencewindow.cpp)
+en: Write from right to left
+to: Писать справа налево
+
+# Preferences (preferencewindow.cpp)
+en: Code blocks keep their direction.
+to: Блоки кода сохраняют своё направление.
+
+# Preferences (preferencewindow.cpp)
+en: Hide the scroll bar
+to: Скрывать полосу прокрутки
+
+# Preferences (preferencewindow.cpp)
+en: Code font
+to: Шрифт кода
+
+# Preferences (preferencewindow.cpp)
+en: Usual code font
+to: Обычный шрифт кода
+
+# Preferences (preferencewindow.cpp)
+en: Code size
+to: Размер кода
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers beside code blocks
+to: Показывать номера строк рядом с блоками кода
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers in source code mode
+to: Показывать номера строк в режиме исходного кода
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines at the start and end of code blocks
+to: Удалять пустые строки в начале и конце блоков кода
+
+# Group in the preferences (preferencewindow.cpp)
+en: Typing
+to: Ввод
+
+# Preferences (preferencewindow.cpp)
+en: Tab width
+to: Ширина табуляции
+
+# Preferences (preferencewindow.cpp)
+en: %1 spaces
+to: Пробелы: %1
+
+# Preferences (preferencewindow.cpp)
+en: The Tab key inserts this many spaces. List items always move by two.
+to: Столько пробелов вставляет клавиша Tab. Пункты списков всегда сдвигаются на два.
+
+# Preferences (preferencewindow.cpp)
+en: Close brackets
+to: Закрывать скобки
+
+# Preferences (preferencewindow.cpp)
+en: Close quotes
+to: Закрывать кавычки
+
+# Preferences (preferencewindow.cpp)
+en: Close Markdown marks such as * and `
+to: Закрывать знаки Markdown, такие как * и `
+
+# Preferences (preferencewindow.cpp)
+en: Offer blocks to insert after typing /
+to: Предлагать блоки для вставки после ввода /
+
+# Preferences (preferencewindow.cpp)
+en: Show formatting buttons over selected text
+to: Показывать кнопки форматирования над выбранным текстом
+
+# Preferences (preferencewindow.cpp)
+en: Check related tasks together
+to: Отмечать связанные задачи вместе
+
+# Preferences (preferencewindow.cpp)
+en: Encoding of new notes
+to: Кодировка новых заметок
+
+# Preferences (preferencewindow.cpp)
+en: Detect the encoding of files
+to: Определять кодировку файлов
+
+# Preferences (preferencewindow.cpp)
+en: Line endings of new notes
+to: Концы строк новых заметок
+
+# Choice in the preferences (preferencewindow.cpp)
+en: LF (macOS and Linux)
+to: LF (macOS и Linux)
+
+# Choice in the preferences (preferencewindow.cpp)
+en: CRLF (Windows)
+to: CRLF (Windows)
+
+# Preferences (preferencewindow.cpp)
+en: End of file
+to: Конец файла
+
+# Preferences (preferencewindow.cpp)
+en: Keep as typed
+to: Оставлять как есть
+
+# Preferences (preferencewindow.cpp)
+en: End with one new line
+to: Завершать одной новой строкой
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines
+to: Удалять пустые строки
+
+# Page of the preferences (preferencewindow.cpp)
+en: Markdown
+to: Markdown
+
+# Group in the preferences (preferencewindow.cpp)
+en: Writing
+to: Написание текста
+
+# Preferences (preferencewindow.cpp)
+en: Bullets
+to: Маркеры
+
+# Choice in the preferences (preferencewindow.cpp)
+en: - Item
+to: - Пункт
+
+# Choice in the preferences (preferencewindow.cpp)
+en: * Item
+to: * Пункт
+
+# Choice in the preferences (preferencewindow.cpp)
+en: + Item
+to: + Пункт
+
+# Preferences (preferencewindow.cpp)
+en: Numbers
+to: Номера
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1. Item
+to: 1. Пункт
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1) Item
+to: 1) Пункт
+
+# Preferences (preferencewindow.cpp)
+en: Headings
+to: Заголовки
+
+# Choice in the preferences (preferencewindow.cpp)
+en: # Heading
+to: # Заголовок
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Underlined, for levels 1 and 2
+to: Подчёркнутые, для уровней 1 и 2
+
+# Preferences (preferencewindow.cpp)
+en: Front matter
+to: Front matter
+
+# Choice in the preferences (preferencewindow.cpp)
+en: YAML between ---
+to: YAML между ---
+
+# Choice in the preferences (preferencewindow.cpp)
+en: TOML between +++
+to: TOML между +++
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between ;;;
+to: JSON между ;;;
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between braces
+to: JSON в фигурных скобках
+
+# Preferences (preferencewindow.cpp)
+en: Put an empty line between new list items
+to: Вставлять пустую строку между новыми пунктами списка
+
+# Group in the preferences (preferencewindow.cpp)
+en: Syntax
+to: Синтаксис
+
+# Preferences (preferencewindow.cpp)
+en: Superscript x^2^ and subscript H~2~O
+to: Верхний индекс x^2^ и нижний индекс H~2~O
+
+# Preferences (preferencewindow.cpp)
+en: Footnotes [^1]
+to: Сноски [^1]
+
+# Preferences (preferencewindow.cpp)
+en: Highlight ==text==
+to: Выделение цветом ==текст==
+
+# Preferences (preferencewindow.cpp)
+en: Alerts > [!NOTE]
+to: Выноски > [!NOTE]
+
+# Preferences (preferencewindow.cpp)
+en: Show HTML as formatted text
+to: Показывать HTML как форматированный текст
+
+# Preferences (preferencewindow.cpp)
+en: Emphasis next to Chinese, Japanese and Korean punctuation
+to: Выделение рядом с китайской, японской и корейской пунктуацией
+
+# Preferences (preferencewindow.cpp)
+en: Show a single line break as a space
+to: Показывать одиночный перенос строки как пробел
+
+# Preferences (preferencewindow.cpp)
+en: The line break stays in the file.
+to: Перенос строки остаётся в файле.
+
+# Preferences (preferencewindow.cpp)
+en: Letters and Roman numerals in lists
+to: Буквы и римские цифры в списках
+
+# Preferences (preferencewindow.cpp)
+en: Changes {+added+} and [-removed-]
+to: Изменения {+добавлено+} и [-удалено-]
+
+# Preferences (preferencewindow.cpp)
+en: Quotes between >>> lines
+to: Цитаты между строками >>>
+
+# Group in the preferences (preferencewindow.cpp)
+en: Math
+to: Формулы
+
+# Preferences (preferencewindow.cpp)
+en: Between dollar signs $x$
+to: Между знаками доллара $x$
+
+# Preferences (preferencewindow.cpp)
+en: As on GitHub $`x`$ and ```math
+to: Как на GitHub $`x`$ и ```math
+
+# Preferences (preferencewindow.cpp)
+en: Between \\( and \\)
+to: Между \\( и \\)
+
+# Preferences (preferencewindow.cpp)
+en: Escaped brackets such as \\[TODO\\] then become formulas.
+to: Экранированные скобки, такие как \\[TODO\\], тогда становятся формулами.
+
+# Preferences (preferencewindow.cpp)
+en: Between \\\\( and \\\\)
+to: Между \\\\( и \\\\)
+
+# Group in the preferences (preferencewindow.cpp)
+en: Diagrams
+to: Диаграммы
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in light themes
+to: Mermaid в светлых темах
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in dark themes
+to: Mermaid в тёмных темах
+
+# Preferences (preferencewindow.cpp)
+en: PlantUML server
+to: Сервер PlantUML
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: the text of your PlantUML diagrams is sent to this server, which draws them. Leave it empty to send nothing.
+to: Конфиденциальность: текст ваших диаграмм PlantUML отправляется на этот сервер, который их рисует. Оставьте поле пустым, чтобы ничего не отправлять.
+
+# Preferences (preferencewindow.cpp)
+en: Follow the light and dark mode of the system
+to: Следовать светлому и тёмному режиму системы
+
+# Preferences (preferencewindow.cpp)
+en: In light mode
+to: В светлом режиме
+
+# Preferences (preferencewindow.cpp)
+en: In dark mode
+to: В тёмном режиме
+
+# Preferences (preferencewindow.cpp)
+en: When you add an image
+to: При добавлении изображения
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Link to the file where it is
+to: Ссылаться на файл там, где он есть
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Copy it to the image folder
+to: Копировать в папку изображений
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Upload it
+to: Загружать на сервер
+
+# Preferences (preferencewindow.cpp)
+en: Images you paste are always stored, since they have no file.
+to: Изображения из буфера обмена сохраняются всегда, так как у них нет файла.
+
+# Preferences (preferencewindow.cpp)
+en: Image folder
+to: Папка изображений
+
+# Preferences (preferencewindow.cpp)
+en: A folder beside the note. ${filename} stands for the name of the note.
+to: Папка рядом с заметкой. ${filename} означает имя заметки.
+
+# Preferences (preferencewindow.cpp)
+en: Upload program
+to: Программа загрузки
+
+# Preferences (preferencewindow.cpp)
+en: Path of PicGo
+to: Путь к PicGo
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: this program sends your images to the service it is set up for. Others may be able to see them there. Marketta runs it only to upload images you add.
+to: Конфиденциальность: эта программа отправляет ваши изображения в службу, для которой она настроена. Там их могут увидеть другие. Marketta запускает её только для загрузки добавленных вами изображений.
+
+# Preferences (preferencewindow.cpp)
+en: Load images from the web
+to: Загружать изображения из интернета
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: opening a note then contacts the servers of its images. They learn your network address and when you read the note.
+to: Конфиденциальность: тогда при открытии заметки происходит обращение к серверам её изображений. Они узнают ваш сетевой адрес и время чтения заметки.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Search
+to: Поиск
+
+# Label of a field: files that the search skips (preferencewindow.cpp)
+en: Skip
+to: Пропускать
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns of files and folders, separated by commas.
+to: Имена или шаблоны файлов и папок через запятую.
+
+# Preferences (preferencewindow.cpp)
+en: Largest file
+to: Наибольший файл
+
+# Preferences (preferencewindow.cpp)
+en: %1 MB
+to: %1 МБ
+
+# Preferences (preferencewindow.cpp)
+en: Search hidden files and folders
+to: Искать в скрытых файлах и папках
+
+# Preferences (preferencewindow.cpp)
+en: Search files that .gitignore excludes
+to: Искать в файлах, исключённых в .gitignore
+
+# Preferences (preferencewindow.cpp)
+en: Follow symbolic links
+to: Переходить по символическим ссылкам
+
+# Page of the preferences (preferencewindow.cpp)
+en: Spelling
+to: Правописание
+
+# Preferences (preferencewindow.cpp)
+en: Check spelling while you type
+to: Проверять правописание при вводе
+
+# Preferences (preferencewindow.cpp)
+en: Uses the checker and the dictionaries of macOS. Right-click a marked word for suggestions.
+to: Использует проверку и словари macOS. Нажмите отмеченное слово правой кнопкой, чтобы увидеть варианты.
+
+# Preferences (preferencewindow.cpp)
+en: Not available on this system.
+to: Недоступно в этой системе.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Shortcuts
+to: Клавиши
+
+# Button (preferencewindow.cpp)
+en: Edit Shortcuts…
+to: Изменить сочетания…
+
+# Preferences (preferencewindow.cpp)
+en: Keyboard shortcuts
+to: Сочетания клавиш
+
+# Preferences (preferencewindow.cpp)
+en: Change the keys of any command, or give keys to a command without them.
+to: Измените клавиши любой команды или назначьте их команде, у которой их нет.
+
+# Read aloud by screen readers (searchpane.cpp); Hint in an empty field (searchpane.cpp)
+en: Search files and contents
+to: Поиск по именам и тексту файлов
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Match case
+to: Учитывать регистр
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Words
+to: Слова
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Whole words only
+to: Только слова целиком
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Regex
+to: Regex
+
+# Search in files (searchpane.cpp)
+en: Regular expression
+to: Регулярное выражение
+
+# Read aloud by screen readers (searchpane.cpp)
+en: Search results
+to: Результаты поиска
+
+# Search in files (searchpane.cpp)
+en: Invalid pattern: %1
+to: Неверный шаблон: %1
+
+# Search in files (searchpane.cpp)
+en: Searching…
+to: Поиск…
+
+# Number of search results. %1 is "3 files" (searchpane.cpp)
+en: %n match(es) in %1
+one: %n совпадение в %1
+few: %n совпадения в %1
+many: %n совпадений в %1
+
+# Goes into "5 matches in %1" (searchpane.cpp)
+en: %n file(s)
+one: %n файле
+few: %n файлах
+many: %n файлах
+
+# Search in files (searchpane.cpp)
+en: Searching… %1
+to: Поиск… %1
+
+# Search in files (searchpane.cpp)
+en: No results
+to: Нет результатов
+
+# Search in files (searchpane.cpp)
+en: There are more. Search for something more specific to see the rest.
+to: Есть и другие. Уточните запрос, чтобы увидеть остальные.
+
+# Search in files (searchpane.cpp)
+en: The pattern is too complex for %n file(s).
+one: Шаблон слишком сложен для %n файла.
+few: Шаблон слишком сложен для %n файлов.
+many: Шаблон слишком сложен для %n файлов.
+
+# Search in files (searchpane.cpp)
+en: Skipped the text of %n large file(s).
+one: Пропущен текст %n большого файла.
+few: Пропущен текст %n больших файлов.
+many: Пропущен текст %n больших файлов.
+
+# Search in files (searchpane.cpp)
+en: Could not read %n file(s).
+one: Не удалось прочитать %n файл.
+few: Не удалось прочитать %n файла.
+many: Не удалось прочитать %n файлов.
+
+# Search in files (searchpane.cpp)
+en: Skipped very long lines in %n file(s).
+one: Пропущены очень длинные строки в %n файле.
+few: Пропущены очень длинные строки в %n файлах.
+many: Пропущены очень длинные строки в %n файлах.
+
+# Last line of a list of notes (session.cpp)
+en: and %n more
+one: и ещё %n
+few: и ещё %n
+many: и ещё %n
+
+# Title of a window (session.cpp)
+en: Recover documents
+to: Восстановление документов
+
+# Message about changes that are not saved (session.cpp)
+en: Marketta closed before these changes were saved.
+to: Приложение Marketta закрылось до того, как эти изменения были сохранены.
+
+# Button (session.cpp)
+en: Recover
+to: Восстановить
+
+# Button (session.cpp)
+en: Delete Changes
+to: Удалить изменения
+
+# Button (session.cpp)
+en: Reload From Disk
+to: Перезагрузить с диска
+
+# Button (session.cpp)
+en: Keep My Version
+to: Оставить мою версию
+
+# Message about changes that are not saved (session.cpp)
+en: This file was moved or deleted. Save to write it again.
+to: Этот файл перемещён или удалён. Сохраните, чтобы записать его снова.
+
+# Message about changes that are not saved (session.cpp)
+en: Another program changed this file. Your version has changes that are not saved.
+to: Другая программа изменила этот файл. В вашей версии есть несохранённые изменения.
+
+# Context menu of a misspelled word (spelling.cpp)
+en: No Suggestions
+to: Нет вариантов
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Learn Spelling
+to: Запомнить написание
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Ignore Spelling
+to: Игнорировать написание
+
+# Read aloud by screen readers (tabs.cpp); Tooltip (tabs.cpp)
+en: Close tab
+to: Закрыть вкладку
+
+# Read aloud by screen readers (tabs.cpp)
+en: Opened files
+to: Открытые файлы
+
+# Title of the sidebar, in capitals where the language has them (tabs.cpp, window.cpp)
+en: FOLDERS
+to: ПАПКИ
+
+# Context menu of a tab (tabs.cpp)
+en: Close Others
+to: Закрыть остальные
+
+# Context menu of a tab (tabs.cpp)
+en: Close Saved
+to: Закрыть сохранённые
+
+# Context menu of a tab (tabs.cpp)
+en: Close All
+to: Закрыть все
+
+# Menu (tabs.cpp)
+en: &Window
+to: &Окно
+
+# Menu command (tabs.cpp)
+en: Minimize
+to: Свернуть
+
+# Menu command: makes the window as large as the screen (tabs.cpp)
+en: Zoom
+to: Развернуть
+
+# Menu command (tabs.cpp)
+en: Always on Top
+to: Поверх других окон
+
+# Menu command (tabs.cpp)
+en: Bring All to Front
+to: Все окна на передний план
+
+# Menu command (tabs.cpp)
+en: Next Tab
+to: Следующая вкладка
+
+# Menu command (tabs.cpp)
+en: Previous Tab
+to: Предыдущая вкладка
+
+# Menu command (tabs.cpp)
+en: Move Tab Left
+to: Переместить вкладку влево
+
+# Menu command (tabs.cpp)
+en: Move Tab Right
+to: Переместить вкладку вправо
+
+# Menu (tabs.cpp)
+en: Switch to Tab
+to: Перейти к вкладке
+
+# Menu command (tabs.cpp)
+en: Tab %1
+to: Вкладка %1
+
+# Menu command (tabs.cpp)
+en: Keep Tab Open
+to: Оставить вкладку открытой
+
+# Menu command (tabs.cpp)
+en: Close Other Tabs
+to: Закрыть остальные вкладки
+
+# Menu command (tabs.cpp)
+en: Close Saved Tabs
+to: Закрыть сохранённые вкладки
+
+# Menu command (tabs.cpp)
+en: Close All Tabs
+to: Закрыть все вкладки
+
+# Text (textsearch.cpp)
+en: this expression does not work with whole words
+to: это выражение не работает с целыми словами
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Alert: %1
+to: Выноска: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Diagram: %1
+to: Диаграмма: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Sequence
+to: Последовательность
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: This footnote has no text yet.
+to: У этой сноски ещё нет текста.
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Go to Note
+to: Перейти к сноске
+
+# Button in dialogs (translation.cpp)
+en: OK
+to: ОК
+
+# Button in dialogs: closes a note without saving it (translation.cpp)
+en: Discard
+to: Не сохранять
+
+# Button in dialogs on macOS: closes a note without saving it (translation.cpp)
+en: Don't Save
+to: Не сохранять
+
+# Button in dialogs (translation.cpp)
+en: &Yes
+to: &Да
+
+# Button in dialogs (translation.cpp)
+en: &No
+to: &Нет
+
+# Context menu of a text field (translation.cpp)
+en: &Undo
+to: &Отменить
+
+# Context menu of a text field (translation.cpp)
+en: &Redo
+to: По&вторить
+
+# Context menu of a text field (translation.cpp)
+en: Cu&t
+to: В&ырезать
+
+# Context menu of a text field (translation.cpp)
+en: &Copy
+to: &Копировать
+
+# Context menu of a text field (translation.cpp)
+en: &Paste
+to: Вст&авить
+
+# Context menu of a text field (translation.cpp)
+en: Delete
+to: Удалить
+
+# Context menu of a number field (translation.cpp)
+en: &Select All
+to: Выбрать в&сё
+
+# Context menu of a number field: makes the number larger (translation.cpp)
+en: &Step up
+to: &Увеличить
+
+# Context menu of a number field: makes the number smaller (translation.cpp)
+en: Step &down
+to: У&меньшить
+
+# Hint in the field that records a keyboard shortcut (translation.cpp)
+en: Press shortcut
+to: Нажмите клавиши
+
+# Tooltip of the cross on a tab (translation.cpp)
+en: Close Tab
+to: Закрыть вкладку
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Left
+to: Прокрутить влево
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Right
+to: Прокрутить вправо
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll here
+to: Прокрутить сюда
+
+# Context menu of a scroll bar: go to the start of the text (translation.cpp)
+en: Top
+to: В начало
+
+# Context menu of a scroll bar: go to the end of the text (translation.cpp)
+en: Bottom
+to: В конец
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page up
+to: На страницу вверх
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page down
+to: На страницу вниз
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll up
+to: Прокрутить вверх
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll down
+to: Прокрутить вниз
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: About %1
+to: О приложении %1
+
+# Application menu of macOS (translation.cpp)
+en: Preferences...
+to: Настройки...
+
+# Application menu of macOS (translation.cpp)
+en: Services
+to: Службы
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Hide %1
+to: Скрыть %1
+
+# Application menu of macOS (translation.cpp)
+en: Hide Others
+to: Скрыть остальные
+
+# Application menu of macOS (translation.cpp)
+en: Show All
+to: Показать все
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Quit %1
+to: Завершить %1
+
+# Error with a file (translation.cpp)
+en: Permission denied
+to: Нет прав доступа
+
+# Error with a file (translation.cpp)
+en: Too many open files
+to: Слишком много открытых файлов
+
+# Error with a file (translation.cpp)
+en: No such file or directory
+to: Нет такого файла или папки
+
+# Error with a file (translation.cpp)
+en: No space left on device
+to: На диске нет места
+
+# Name of a key on the keyboard (translation.cpp)
+en: Ctrl
+context: key
+to: Ctrl
+
+# Name of a key on the keyboard (translation.cpp)
+en: Shift
+context: key
+to: Shift
+
+# Name of a key on the keyboard (translation.cpp)
+en: Alt
+context: key
+to: Alt
+
+# Name of a key on the keyboard (translation.cpp)
+en: Meta
+context: key
+to: Meta
+
+# Name of a key on the keyboard (translation.cpp)
+en: Space
+context: key
+to: Пробел
+
+# Name of a key on the keyboard (translation.cpp)
+en: Tab
+context: key
+to: Tab
+
+# Name of a key on the keyboard (translation.cpp)
+en: Backspace
+context: key
+to: Backspace
+
+# Name of a key on the keyboard (translation.cpp)
+en: Return
+context: key
+to: Return
+
+# Name of a key on the keyboard (translation.cpp)
+en: Enter
+context: key
+to: Enter
+
+# Name of a key on the keyboard (translation.cpp)
+en: Del
+context: key
+to: Del
+
+# Name of a key on the keyboard (translation.cpp)
+en: Home
+context: key
+to: Home
+
+# Name of a key on the keyboard (translation.cpp)
+en: End
+context: key
+to: End
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgUp
+context: key
+to: PgUp
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgDown
+context: key
+to: PgDown
+
+# Name of a key on the keyboard (translation.cpp)
+en: Left
+context: key
+to: Влево
+
+# Name of a key on the keyboard (translation.cpp)
+en: Right
+context: key
+to: Вправо
+
+# Name of a key on the keyboard (translation.cpp)
+en: Up
+context: key
+to: Вверх
+
+# Name of a key on the keyboard (translation.cpp)
+en: Down
+context: key
+to: Вниз
+
+# Error message (uploader.cpp)
+en: The upload program could not be started.
+to: Не удалось запустить программу загрузки.
+
+# Error message (uploader.cpp)
+en: The upload program took too long.
+to: Программа загрузки работала слишком долго.
+
+# Error message (uploader.cpp)
+en: The upload program failed.
+to: Программа загрузки завершилась с ошибкой.
+
+# Error message (uploader.cpp)
+en: The upload program printed no address.
+to: Программа загрузки не вывела адрес.
+
+# Error message (uploader.cpp)
+en: Choose an upload program in the preferences first.
+to: Сначала выберите программу загрузки в настройках.
+
+# Read aloud by screen readers (viewer.cpp); Title of a window (viewer.cpp)
+en: Picture
+to: Изображение
+
+# Button (viewer.cpp)
+en: Zoom out (-)
+to: Уменьшить (-)
+
+# Button (viewer.cpp)
+en: Zoom in (+)
+to: Увеличить (+)
+
+# Button that makes the picture fit in the window (viewer.cpp)
+en: Fit
+to: Вписать
+
+# Button (viewer.cpp)
+en: Fit in the window (0)
+to: Вписать в окно (0)
+
+# Button (viewer.cpp)
+en: Actual size (1)
+to: Фактический размер (1)
+
+# Button (viewer.cpp)
+en: Copy as an image
+to: Копировать как изображение
+
+# Button (viewer.cpp)
+en: Save as PNG…
+to: Сохранить как PNG…
+
+# Button (viewer.cpp)
+en: Save as PNG
+to: Сохранить как PNG
+
+# Button (viewer.cpp)
+en: Save as SVG…
+to: Сохранить как SVG…
+
+# Button (viewer.cpp)
+en: Save as SVG
+to: Сохранить как SVG
+
+# Zoom of a picture in percent (viewer.cpp); Zoom of the page in percent (window.cpp)
+en: %1%
+to: %1%
+
+# Title of a file dialog (viewer.cpp); Warning in a dialog (viewer.cpp)
+en: Save Diagram
+to: Сохранить диаграмму
+
+# Warning in a dialog (viewer.cpp)
+en: The picture could not be saved.
+to: Не удалось сохранить изображение.
+
+# Sidebar, search or word count (window.cpp)
+en: %n word(s)
+one: %n слово
+few: %n слова
+many: %n слов
+
+# Sidebar, search or word count (window.cpp)
+en: %n character(s)
+one: %n символ
+few: %n символа
+many: %n символов
+
+# Sidebar, search or word count (window.cpp)
+en: %n line(s)
+one: %n строка
+few: %n строки
+many: %n строк
+
+# Sidebar, search or word count (window.cpp)
+en: %n minute(s)
+one: %n минута
+few: %n минуты
+many: %n минут
+
+# Tooltip (window.cpp)
+en: Document statistics
+to: Статистика документа
+
+# Tooltip of a button (window.cpp)
+en: Toggle sidebar
+to: Показать/скрыть боковую панель
+
+# Tooltip of a button (window.cpp)
+en: Source code mode
+to: Режим исходного кода
+
+# Tooltip of a button (window.cpp)
+en: Document menu
+to: Меню документа
+
+# Hint in an empty field (window.cpp)
+en: Search file names
+to: Поиск по именам файлов
+
+# Read aloud by screen readers (window.cpp)
+en: Open and recent files
+to: Открытые и недавние файлы
+
+# Sidebar, search or word count (window.cpp)
+en: File tree
+to: Дерево файлов
+
+# Sidebar, search or word count (window.cpp)
+en: Search files
+to: Поиск в файлах
+
+# Tooltip of a button (window.cpp)
+en: New document
+to: Новый документ
+
+# Hint in an empty field (window.cpp)
+en: Find
+to: Найти
+
+# Tooltip (window.cpp)
+en: Regular expression. Replacements can use \\1 or $1 for a group.
+to: Регулярное выражение. При замене можно использовать \\1 или $1 для группы.
+
+# Tooltip of a button (window.cpp)
+en: Previous
+to: Предыдущее
+
+# Tooltip of a button (window.cpp)
+en: Next
+to: Следующее
+
+# Hint in an empty field (window.cpp)
+en: Replace with
+to: Заменить на
+
+# Sidebar, search or word count (window.cpp)
+en: Replace All
+to: Заменить все
+
+# Sidebar, search or word count (window.cpp)
+en: Replace
+to: Заменить
+
+# Hint in an empty field (window.cpp)
+en: Filter files
+to: Фильтр файлов
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: OPENED FILES
+to: ОТКРЫТЫЕ ФАЙЛЫ
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: SEARCH
+to: ПОИСК
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: FILES
+to: ФАЙЛЫ
+
+# Sidebar, search or word count (window.cpp)
+en: In Selection
+to: В выбранном
+
+# Sidebar, search or word count (window.cpp)
+en: The expression needs too much work here.
+to: Это выражение требует здесь слишком много вычислений.
+
+# Sidebar, search or word count (window.cpp)
+en: Skipped lines over %1 characters.
+to: Пропущены строки длиннее %1 символов.
+
+# Sidebar, search or word count (window.cpp)
+en: Invalid
+to: Ошибка
+
+# Sidebar, search or word count (window.cpp)
+en: Too complex
+to: Слишком сложно
+
+# Sidebar, search or word count (window.cpp)
+en: No Results
+to: Не найдено

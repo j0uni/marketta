@@ -1,0 +1,9 @@
+Checks: >
+  -*,
+  clang-analyzer-core.*,
+  bugprone-use-after-move,
+  bugprone-dangling-handle,
+  bugprone-suspicious-string-compare,
+  bugprone-narrowing-conversions,
+  performance-for-range-copy
+WarningsAsErrors: '*'

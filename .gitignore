@@ -1,0 +1,15 @@
+# CMake builds and local presets
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeUserPresets.json
+/compile_commands.json
+/.cache/
+
+# Editor and OS files
+/.idea/
+/.qtcreator/
+/.vscode/
+*.user
+.DS_Store
+Thumbs.db

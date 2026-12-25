@@ -1,0 +1,3268 @@
+# Marketta: ja. See README.md in this folder.
+
+# Menu (appearance.cpp)
+en: &Themes
+to: テーマ(&T)
+
+# Menu command (appearance.cpp)
+en: Follow System Theme
+to: システムのテーマに合わせる
+
+# Menu (appearance.cpp)
+en: Light
+context: themes
+to: ライト
+
+# Menu (appearance.cpp)
+en: Dark
+context: themes
+to: ダーク
+
+# Menu (blockmenu.cpp)
+en: Block
+to: ブロック
+
+# Menu command (blockmenu.cpp)
+en: Duplicate Block
+to: ブロックを複製
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph Before
+to: 前に段落を追加
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph After
+to: 後に段落を追加
+
+# Menu command (blockmenu.cpp)
+en: Move Block Up
+to: ブロックを上に移動
+
+# Menu command (blockmenu.cpp)
+en: Move Block Down
+to: ブロックを下に移動
+
+# Menu (blockmenu.cpp)
+en: Turn Into
+to: ブロックの種類を変更
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Paragraph
+to: 段落
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Heading %1
+to: 見出し%1
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Quote
+to: 引用
+
+# Menu command (blockmenu.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Code Block
+to: コードブロック
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Math Block
+to: 数式ブロック
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: HTML Block
+to: HTMLブロック
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Unordered List
+to: 箇条書きリスト
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Ordered List
+to: 番号付きリスト
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Task List
+to: タスクリスト
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Markdown
+to: ブロックをMarkdownとしてコピー
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as HTML Code
+to: ブロックをHTMLコードとしてコピー
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Rich Text
+to: ブロックをリッチテキストとしてコピー
+
+# Menu command (blockmenu.cpp)
+en: Delete Block
+to: ブロックを削除
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Cut
+to: カット
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp); Button (viewer.cpp)
+en: Copy
+to: コピー
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Paste
+to: ペースト
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as Markdown
+to: Markdownとしてコピー
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as HTML Code
+to: HTMLコードとしてコピー
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp); Context menu of a text field (translation.cpp)
+en: Select All
+to: すべてを選択
+
+# Context menu (blockmenu.cpp)
+en: Look Up
+to: 調べる
+
+# Hint in an empty field (commands.cpp)
+en: Run a command
+to: コマンドを実行
+
+# Title of a window (commands.cpp)
+en: Keyboard Shortcuts
+to: キーボードショートカット
+
+# Hint in an empty field (commands.cpp)
+en: Filter commands or shortcuts
+to: コマンドやショートカットを絞り込む
+
+# List of shortcuts (commands.cpp)
+en: Command
+to: コマンド
+
+# List of shortcuts (commands.cpp)
+en: Shortcut
+to: ショートカット
+
+# Button (commands.cpp)
+en: Assign
+to: 割り当て
+
+# Button (commands.cpp)
+en: Remove
+to: 解除
+
+# Button (commands.cpp)
+en: Use Default
+to: デフォルトを使用
+
+# Question in a dialog (commands.cpp)
+en: Shortcut in use
+to: 使用中のショートカット
+
+# Question in a dialog (commands.cpp)
+en: %1 belongs to “%2”. Remove it there and use it here?
+to: %1は「%2」に割り当てられています。そちらを解除して、ここで使いますか？
+
+# Hint in an empty field (commands.cpp)
+en: Open a note by name
+to: 名前でノートを開く
+
+# Message in place of a diagram (diagrams.cpp)
+en: This chart is longer than 50,000 characters.
+to: この図は50,000文字を超えています。
+
+# Message in place of a diagram (diagramsource.cpp, mermaid.cpp)
+en: Line %1 · %2
+to: %1行目 · %2
+
+# Message in place of a diagram (diagramsource.cpp); Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Flowchart
+to: フローチャート
+
+# Message in place of a diagram (diagramsource.cpp)
+en: Sequence diagram
+to: シーケンス図
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this is not a symbol or a connection.
+to: これは記号でも接続でもありません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this kind of symbol is not supported.
+to: この種類の記号には対応していません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this connection is not supported.
+to: この接続には対応していません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not defined.
+to: %1が定義されていません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not supported here.
+to: ここでは%1を使えません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(yes) or %1(no).
+to: %1(yes)または%1(no)と書いてください。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(path1).
+to: %1(path1)と書いてください。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this line style is not supported.
+to: この線のスタイルには対応していません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: connect at least two symbols with ->.
+to: 2つ以上の記号を->でつないでください。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: a note spans two different actors.
+to: 注釈が別々の2つのアクターにまたがっています。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this statement is not supported.
+to: この文には対応していません。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: add a line such as A->B: Hello.
+to: A->B: Helloのような行を追加してください。
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Rename…
+to: 名称変更…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp)
+en: Move To…
+to: 移動…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Copy Path
+to: パスをコピー
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Show in File Manager
+to: ファイルマネージャで表示
+
+# Menu command (documents.cpp); Context menu of a tab (tabs.cpp)
+en: Show in Sidebar
+to: サイドバーに表示
+
+# Menu command (documents.cpp)
+en: Reopen with Encoding…
+to: エンコーディングを指定して開き直す…
+
+# Menu command (documents.cpp)
+en: Save with Encoding…
+to: エンコーディングを指定して保存…
+
+# Menu command (documents.cpp)
+en: Import…
+to: 読み込む…
+
+# Menu (documents.cpp)
+en: Convert with Pandoc
+to: Pandocで変換
+
+# Menu (documents.cpp)
+en: Sort Files
+to: ファイルの並べ替え
+
+# File menu, statistics or progress (documents.cpp)
+en: By Name
+to: 名前順
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Created
+to: 作成日順
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Modified
+to: 変更日順
+
+# Menu command (documents.cpp)
+en: Descending
+to: 降順
+
+# Menu command (documents.cpp)
+en: Show Tab Bar
+to: タブバーを表示
+
+# Menu command (documents.cpp)
+en: Expand Outline
+to: アウトラインを展開
+
+# Menu command (documents.cpp)
+en: Collapse Outline
+to: アウトラインを折りたたむ
+
+# Menu command (documents.cpp)
+en: Outline on the Right
+to: アウトラインを右側に表示
+
+# Error message (documents.cpp)
+en: This note is not in the folders of this window.
+to: このノートは、このウインドウのフォルダ内にありません。
+
+# Dialog (documents.cpp); Context menu (foldertree.cpp)
+en: Rename
+to: 名称変更
+
+# Dialog (documents.cpp, foldertree.cpp); Choice in the preferences (preferencewindow.cpp)
+en: Name
+to: 名前
+
+# Title of a file dialog (documents.cpp, foldertree.cpp)
+en: Move to folder
+to: 移動先のフォルダ
+
+# Error message (documents.cpp)
+en: This note has no file yet.
+to: このノートにはまだファイルがありません。
+
+# File menu, statistics or progress (documents.cpp)
+en: In use
+to: 使用中
+
+# Hint in an empty field (documents.cpp)
+en: Save with encoding
+to: エンコーディングを指定して保存
+
+# Hint in an empty field (documents.cpp)
+en: Reopen with encoding
+to: エンコーディングを指定して開き直す
+
+# Question in a dialog (documents.cpp)
+en: Reopen document
+to: 書類を開き直す
+
+# Question in a dialog (documents.cpp)
+en: Reopen %1 and lose the changes that are not saved?
+to: %1を開き直しますか？保存していない変更は失われます。
+
+# Error message (documents.cpp)
+en: This encoding has no code for some of the characters in the note.
+to: ノートに、このエンコーディングでは表せない文字があります。
+
+# Title of a file dialog (documents.cpp)
+en: Import document
+to: 書類を読み込む
+
+# Title of a file dialog (documents.cpp)
+en: Documents
+to: 書類
+
+# File menu, statistics or progress (documents.cpp)
+en: Importing %1…
+to: %1を読み込み中…
+
+# Title of a file dialog (documents.cpp)
+en: Convert to %1
+to: %1に変換
+
+# Error message (documents.cpp)
+en: Choose a different file for the conversion.
+to: 変換先には別のファイルを選択してください。
+
+# Error message (documents.cpp)
+en: The conversion could not be prepared.
+to: 変換を準備できませんでした。
+
+# File menu, statistics or progress (documents.cpp)
+en: Converting to %1…
+to: %1に変換中…
+
+# Error message (documents.cpp)
+en: Pandoc did not write a document.
+to: Pandocが書類を書き出しませんでした。
+
+# File menu, statistics or progress (documents.cpp)
+en: %n paragraph(s)
+other: %n段落
+
+# File menu, statistics or progress (documents.cpp)
+en: %n character(s) without spaces
+other: %n文字（スペースを除く）
+
+# File menu, statistics or progress (documents.cpp)
+en: Created %1
+to: 作成日：%1
+
+# File menu, statistics or progress (documents.cpp)
+en: Modified %1
+to: 変更日：%1
+
+# Hint in an empty field (editing.cpp)
+en: Insert an emoji
+to: 絵文字を挿入
+
+# Read aloud by screen readers (editor.cpp)
+en: Markdown editor
+to: Markdownエディタ
+
+# Text (editor.cpp); Context menu (foldertree.cpp); Message about changes that are not saved (session.cpp)
+en: Untitled
+to: 名称未設定
+
+# Kind of text encoding, as in "Western (Windows-1252)" (encodings.cpp)
+en: Western
+to: 西ヨーロッパ言語
+
+# Kind of text encoding (encodings.cpp)
+en: Central European
+to: 中央ヨーロッパ言語
+
+# Kind of text encoding (encodings.cpp)
+en: Cyrillic
+to: キリル文字
+
+# Kind of text encoding (encodings.cpp)
+en: Greek
+to: ギリシャ語
+
+# Kind of text encoding (encodings.cpp)
+en: Turkish
+to: トルコ語
+
+# Kind of text encoding (encodings.cpp)
+en: Hebrew
+to: ヘブライ語
+
+# Kind of text encoding (encodings.cpp)
+en: Arabic
+to: アラビア語
+
+# Kind of text encoding (encodings.cpp)
+en: Baltic
+to: バルト言語
+
+# Kind of text encoding (encodings.cpp)
+en: South European
+to: 南ヨーロッパ言語
+
+# Kind of text encoding (encodings.cpp)
+en: Nordic
+to: 北欧言語
+
+# Kind of text encoding (encodings.cpp)
+en: Simplified Chinese
+to: 簡体字中国語
+
+# Kind of text encoding (encodings.cpp)
+en: Traditional Chinese
+to: 繁体字中国語
+
+# Kind of text encoding (encodings.cpp)
+en: Japanese
+to: 日本語
+
+# Kind of text encoding (encodings.cpp)
+en: Korean
+to: 韓国語
+
+# Text encoding with a byte order mark (encodings.cpp)
+en: UTF-8 with BOM
+to: UTF-8（BOM付き）
+
+# Export options (exportdialog.cpp)
+en: %1 mm
+to: %1 mm
+
+# Title of a window (exportdialog.cpp)
+en: Export Options
+to: 書き出しオプション
+
+# Tab in a dialog (exportdialog.cpp)
+en: Page
+to: ページ
+
+# Tab in a dialog (exportdialog.cpp)
+en: Style
+to: スタイル
+
+# Tab in a dialog (exportdialog.cpp)
+en: Content
+to: 内容
+
+# Tab in a dialog (exportdialog.cpp)
+en: Header and Footer
+to: ヘッダとフッタ
+
+# Choice in a list (exportdialog.cpp)
+en: Automatic
+context: paper
+to: 自動
+
+# Choice in a list (exportdialog.cpp)
+en: Custom
+context: paper
+to: カスタム
+
+# Label of a field (exportdialog.cpp)
+en: Paper
+to: 用紙
+
+# Label of a field (exportdialog.cpp)
+en: Width and height
+to: 幅と高さ
+
+# Choice in a list (exportdialog.cpp)
+en: Portrait
+to: 縦
+
+# Choice in a list (exportdialog.cpp)
+en: Landscape
+to: 横
+
+# Label of a field (exportdialog.cpp)
+en: Orientation
+to: 方向
+
+# Label of a field (exportdialog.cpp)
+en: Left and right margin
+to: 左右の余白
+
+# Between the fields for two margins (exportdialog.cpp); Label of a field (exportdialog.cpp)
+en: and
+to: と
+
+# Label of a field (exportdialog.cpp)
+en: Top and bottom margin
+to: 上下の余白
+
+# Label of a field (exportdialog.cpp)
+en: For PDF files and prints. Automatic is A4 in PDF files and the paper of the printer in prints.
+to: PDFファイルとプリントに使います。「自動」では、PDFファイルはA4、プリントはプリンタの用紙になります。
+
+# Choice in a list (exportdialog.cpp)
+en: Standard
+context: theme
+to: 標準
+
+# Choice in a list (exportdialog.cpp)
+en: Missing: %1
+to: 見つかりません：%1
+
+# Label of a field (exportdialog.cpp); Page of the preferences (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: Theme
+to: テーマ
+
+# Check box (exportdialog.cpp)
+en: Use another font
+to: 別のフォントを使う
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Font
+to: フォント
+
+# Export options (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: %1 px
+to: %1 px
+
+# Export options (exportdialog.cpp)
+en: From theme
+to: テーマに従う
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Text size
+to: 文字サイズ
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Line height
+to: 行の高さ
+
+# Label of a field (exportdialog.cpp)
+en: Standard uses the colors of the editor in HTML files. Your own themes are CSS files in the export themes folder.
+to: 「標準」では、HTMLファイルにエディタの色を使います。独自のテーマは、書き出しテーマフォルダに入れたCSSファイルです。
+
+# Label of a field (exportdialog.cpp)
+en: Title of this note
+to: このノートのタイトル
+
+# Check box (exportdialog.cpp)
+en: Number headings
+to: 見出しに番号を付ける
+
+# Check box (exportdialog.cpp)
+en: Show front matter
+to: フロントマターを表示
+
+# Check box (exportdialog.cpp)
+en: Add a table of contents
+to: 目次を追加
+
+# Label of a field (exportdialog.cpp)
+en: Heading of the table
+to: 目次の見出し
+
+# Tooltip (exportdialog.cpp)
+en: Leaves out headings below this level
+to: このレベルより下の見出しを省きます
+
+# Label of a field (exportdialog.cpp)
+en: Heading levels
+to: 見出しのレベル
+
+# Label of a field (exportdialog.cpp)
+en: The table of contents goes where the note has [TOC], or to its beginning.
+to: 目次は、ノートの[TOC]の位置に入ります。なければ先頭に入ります。
+
+# Export options (exportdialog.cpp)
+en: Header
+to: ヘッダ
+
+# Export options (exportdialog.cpp)
+en: Header left
+to: ヘッダ左
+
+# Export options (exportdialog.cpp)
+en: Header center
+to: ヘッダ中央
+
+# Export options (exportdialog.cpp)
+en: Header right
+to: ヘッダ右
+
+# Export options (exportdialog.cpp)
+en: Footer
+to: フッタ
+
+# Export options (exportdialog.cpp)
+en: Footer left
+to: フッタ左
+
+# Export options (exportdialog.cpp)
+en: Footer center
+to: フッタ中央
+
+# Export options (exportdialog.cpp)
+en: Footer right
+to: フッタ右
+
+# Choice in a list (exportdialog.cpp)
+en: None
+context: header or footer
+to: なし
+
+# Choice in a list (exportdialog.cpp)
+en: One cell
+to: 1つの欄
+
+# Choice in a list (exportdialog.cpp)
+en: Three cells
+to: 3つの欄
+
+# Label of a field (exportdialog.cpp)
+en: {page}, {pages}, {title} and {date} are filled in. For PDF files and prints.
+to: {page}、{pages}、{title}、{date}には実際の値が入ります。PDFファイルとプリントに使います。
+
+# Error message (exportdialog.cpp)
+en: The export theme %1 cannot be read. Choose another one in File › Export › Export Options.
+to: 書き出しテーマ%1を読み込めません。「ファイル」›「書き出す」›「書き出しオプション」で別のテーマを選択してください。
+
+# Error message (exportdialog.cpp)
+en: Could not open the folder %1
+to: フォルダ%1を開けませんでした
+
+# Export options (exporting.cpp)
+en: US Letter
+to: USレター
+
+# Export options (exporting.cpp)
+en: US Legal
+to: USリーガル
+
+# Export options (exporting.cpp)
+en: Tabloid
+to: タブロイド
+
+# Export options (exporting.cpp)
+en: Reduce the margins or choose a larger page.
+to: 余白を減らすか、大きい用紙を選択してください。
+
+# Error message (fileactions.cpp)
+en: Choose a name without slashes.
+to: スラッシュを含まない名前にしてください。
+
+# Error message (fileactions.cpp)
+en: “%1” already exists there.
+to: 「%1」はすでにそこにあります。
+
+# Error message (fileactions.cpp)
+en: The folder could not be moved.
+to: フォルダを移動できませんでした。
+
+# Error message (fileactions.cpp)
+en: A link could not be copied.
+to: リンクをコピーできませんでした。
+
+# Error message (fileactions.cpp)
+en: The folder could not be created.
+to: フォルダを作成できませんでした。
+
+# Error message (fileactions.cpp)
+en: Choose a folder.
+to: フォルダを選択してください。
+
+# Error message (fileactions.cpp)
+en: A folder cannot be moved into itself.
+to: フォルダをそのフォルダ自身の中に移動することはできません。
+
+# Error message (fileactions.cpp)
+en: “%1” does not exist anymore.
+to: 「%1」はもう存在しません。
+
+# Error message (fileactions.cpp)
+en: A folder cannot be copied into itself.
+to: フォルダをそのフォルダ自身の中にコピーすることはできません。
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy
+to: %1のコピー
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy %2
+to: %1のコピー %2
+
+# Error message (fileactions.cpp)
+en: This could not be moved to the Trash.
+to: この項目をゴミ箱に入れられませんでした。
+
+# Read aloud by screen readers (files.cpp)
+en: Table size grid
+to: 表のサイズを選ぶマス目
+
+# Text (files.cpp)
+en: All files
+to: すべてのファイル
+
+# Title of a file dialog (files.cpp)
+en: Open document
+to: 書類を開く
+
+# Title of a file dialog (files.cpp)
+en: Add folder
+to: フォルダを追加
+
+# Title of a file dialog (files.cpp); Tooltip (files.cpp); Tooltip of a button (window.cpp)
+en: Open folder
+to: フォルダを開く
+
+# Error message (files.cpp)
+en: This folder is unavailable.
+to: このフォルダは利用できません。
+
+# Text (files.cpp); Menu command (menus.cpp)
+en: Open Folder…
+to: フォルダを開く…
+
+# Text (files.cpp)
+en: %n folder(s)
+other: %n個のフォルダ
+
+# Menu command (files.cpp)
+en: Clear Menu
+to: メニューを消去
+
+# Question in a dialog (files.cpp)
+en: Open external link
+to: 外部リンクを開く
+
+# Question in a dialog (files.cpp)
+en: Open in the default application?\n%1
+to: デフォルトのアプリケーションで開きますか？\n%1
+
+# Error message (files.cpp)
+en: Could not open the link.
+to: リンクを開けませんでした。
+
+# Title of a file dialog (files.cpp)
+en: Save document
+to: 書類を保存
+
+# Error message (files.cpp)
+en: This document is already open in another tab.
+to: この書類はすでに別のタブで開いています。
+
+# Warning in a dialog (files.cpp)
+en: File changed
+to: ファイルの変更
+
+# Warning in a dialog (files.cpp)
+en: This file changed on disk or was moved. Overwrite it with the editor contents?
+to: このファイルはディスク上で変更または移動されました。エディタの内容で上書きしますか？
+
+# Question in a dialog (files.cpp)
+en: Change encoding
+to: エンコーディングを変更
+
+# Question in a dialog (files.cpp)
+en: The encoding of this file has no code for some of the characters you added. Save the file as UTF-8?
+to: 追加した文字の中に、このファイルのエンコーディングでは表せないものがあります。ファイルをUTF-8で保存しますか？
+
+# Error message (files.cpp)
+en: Could not encode the illustration.
+to: イラストをエンコードできませんでした。
+
+# Question in a dialog (files.cpp)
+en: Save sample picture
+to: サンプル画像を保存
+
+# Question in a dialog (files.cpp)
+en: Save the illustration beside this document as coastal-trail.png?
+to: イラストをcoastal-trail.pngとしてこの書類と同じ場所に保存しますか？
+
+# Error message (files.cpp)
+en: Could not save the illustration.
+to: イラストを保存できませんでした。
+
+# Question in a dialog (files.cpp)
+en: Unsaved document
+to: 保存していない書類
+
+# Question in a dialog (files.cpp)
+en: Save changes to %1?
+to: %1への変更を保存しますか？
+
+# Progress (files.cpp)
+en: Drawing diagrams…
+to: 図を描画中…
+
+# Progress (files.cpp, mediatools.cpp, pandoc.cpp); Button in dialogs (translation.cpp)
+en: Cancel
+to: キャンセル
+
+# Text (files.cpp)
+en: Custom Style Sheet
+to: カスタムスタイルシート
+
+# Text (files.cpp)
+en: Styled exports use your style sheet.
+to: スタイル付きの書き出しに、指定したスタイルシートを使っています。
+
+# Button (files.cpp)
+en: Choose Another…
+to: 別のものを選択…
+
+# Button (files.cpp)
+en: Stop Using It
+to: 使用をやめる
+
+# Title of a file dialog (files.cpp)
+en: Choose a style sheet
+to: スタイルシートを選択
+
+# Error message (files.cpp)
+en: Choose a style sheet of at most 256 KB.
+to: 256 KB以下のスタイルシートを選択してください。
+
+# Title of a file dialog (files.cpp); Menu (menus.cpp)
+en: Export
+to: 書き出す
+
+# Error message (files.cpp)
+en: Choose a different file for the export.
+to: 書き出し先には別のファイルを選択してください。
+
+# Error message (files.cpp)
+en: The PDF page size or margins could not be applied.
+to: PDFのページサイズまたは余白を適用できませんでした。
+
+# Error message (files.cpp)
+en: The PDF could not be made.
+to: PDFを作成できませんでした。
+
+# Error message (files.cpp)
+en: The PDF could not be saved.
+to: PDFを保存できませんでした。
+
+# Error message (files.cpp)
+en: The document could not be printed.
+to: 書類をプリントできませんでした。
+
+# Dialog (files.cpp)
+en: Insert link
+to: リンクを挿入
+
+# Dialog (files.cpp)
+en: Address or #heading
+to: アドレスまたは#見出し
+
+# Title of a window (files.cpp)
+en: Insert table
+to: 表を挿入
+
+# Label of a field (files.cpp)
+en: Columns
+to: 列数
+
+# Label of a field (files.cpp)
+en: Body rows
+to: 本文の行数
+
+# Read aloud by screen readers (foldertree.cpp)
+en: Folder tree
+to: フォルダツリー
+
+# Context menu (foldertree.cpp)
+en: New Note…
+to: 新規ノート…
+
+# Context menu (foldertree.cpp)
+en: New Note
+to: 新規ノート
+
+# Context menu (foldertree.cpp)
+en: New Folder…
+to: 新規フォルダ…
+
+# Context menu (foldertree.cpp)
+en: New Folder
+to: 新規フォルダ
+
+# Context menu (foldertree.cpp)
+en: New folder
+to: 新規フォルダ
+
+# Context menu (foldertree.cpp)
+en: Move to Trash
+to: ゴミ箱に入れる
+
+# Context menu (foldertree.cpp)
+en: Remove Folder From Window
+to: フォルダをウインドウから外す
+
+# Error message (images.cpp)
+en: Choose an image folder inside the folder of the note.
+to: ノートのフォルダ内にある画像フォルダを選択してください。
+
+# Error message (images.cpp)
+en: The image could not be saved beside the note.
+to: 画像をノートと同じ場所に保存できませんでした。
+
+# Error message (images.cpp)
+en: Paste an image of at most 48 megapixels and 32 MiB.
+to: ペーストできる画像は48メガピクセル、32 MiBまでです。
+
+# Error message (images.cpp)
+en: Choose an image of at most 32 MiB.
+to: 32 MiB以下の画像を選択してください。
+
+# Error message (images.cpp)
+en: An image could not be saved beside the note.
+to: 画像をノートと同じ場所に保存できませんでした。
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: View
+context: button at an image or diagram
+to: 表示
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Image
+to: 画像を表示
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Diagram
+to: 図を表示
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit
+context: button at an image or diagram
+to: 編集
+
+# Tool or menu at an image or diagram (mediatools.cpp); Title of a window (mediatools.cpp)
+en: Edit Image
+to: 画像を編集
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit Diagram
+to: 図を編集
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: No Alignment
+to: 配置なし
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Left
+to: 左揃え
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Center
+to: 中央揃え
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Right
+to: 右揃え
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Upload Image
+to: 画像をアップロード
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove
+context: button at an image or diagram
+to: 削除
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Remove Image
+to: 画像を削除
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove Diagram
+to: 図を削除
+
+# Tooltip (mediatools.cpp)
+en: Drag to resize
+to: ドラッグしてサイズを変更
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the right
+to: 右側からサイズを変更
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the left
+to: 左側からサイズを変更
+
+# Progress (mediatools.cpp)
+en: Uploading the picture…
+to: 画像をアップロード中…
+
+# Error message (mediatools.cpp)
+en: Put the cursor on a line that holds only an image, or in a diagram.
+to: 画像だけの行か図の中にカーソルを置いてください。
+
+# Error message (mediatools.cpp)
+en: This diagram has no picture yet.
+to: この図にはまだ画像がありません。
+
+# Error message (mediatools.cpp)
+en: This image is not available.
+to: この画像は利用できません。
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Image
+to: 画像
+
+# Button (mediatools.cpp); Preferences (preferencewindow.cpp)
+en: Choose…
+to: 選択…
+
+# Label of a field (mediatools.cpp); Read aloud by screen readers (popups.cpp)
+en: Address
+to: アドレス
+
+# Tooltip (mediatools.cpp)
+en: Read aloud, and shown when the image is missing
+to: 読み上げに使われ、画像がないときに表示されます
+
+# Label of a field (mediatools.cpp)
+en: Alternative text
+to: 代替テキスト
+
+# Label of a field (mediatools.cpp)
+en: Title
+to: タイトル
+
+# Title of a file dialog (mediatools.cpp)
+en: Choose Image
+to: 画像を選択
+
+# Title of a file dialog (mediatools.cpp, menus.cpp); Page of the preferences (preferencewindow.cpp)
+en: Images
+to: 画像
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed.
+to: この画像の行が変更されました。
+
+# Error message (mediatools.cpp)
+en: The note is read-only now. The image is at\n%1
+to: ノートは読み取り専用になっています。画像の場所：\n%1
+
+# Error message (mediatools.cpp)
+en: The note links the local file.
+to: ノートはローカルファイルにリンクしています。
+
+# Error message (mediatools.cpp)
+en: The image is stored beside the note.
+to: 画像はノートと同じ場所に保存されています。
+
+# Error message (mediatools.cpp)
+en: Only an image from this computer can be uploaded.
+to: アップロードできるのは、このコンピュータにある画像だけです。
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed. Its address is\n%1
+to: この画像の行が変更されました。画像のアドレス：\n%1
+
+# Menu (menus.cpp)
+en: &File
+to: ファイル(&F)
+
+# Menu command (menus.cpp)
+en: New
+to: 新規
+
+# Menu command (menus.cpp)
+en: New Window
+to: 新規ウインドウ
+
+# Menu command (menus.cpp)
+en: Open…
+to: 開く…
+
+# Menu command (menus.cpp)
+en: Open Quickly…
+to: すばやく開く…
+
+# Menu command (menus.cpp)
+en: Add Folder to Window…
+to: フォルダをウインドウに追加…
+
+# Menu (menus.cpp)
+en: Open Recent
+to: 最近使った項目を開く
+
+# Menu command (menus.cpp)
+en: Clear Recent
+to: 最近使った項目を消去
+
+# Menu command (menus.cpp); Button in dialogs (translation.cpp)
+en: Save
+to: 保存
+
+# Menu command (menus.cpp)
+en: Save As…
+to: 別名で保存…
+
+# Menu command (menus.cpp)
+en: Save All
+to: すべてを保存
+
+# Menu command (menus.cpp)
+en: Auto Save
+to: 自動保存
+
+# Menu command (menus.cpp)
+en: Auto Save Delay…
+to: 自動保存までの時間…
+
+# Dialog (menus.cpp)
+en: Auto Save Delay
+to: 自動保存までの時間
+
+# Dialog (menus.cpp)
+en: Seconds from the last change
+to: 最後の変更からの秒数
+
+# Text (menus.cpp)
+en: Restore Windows at Startup
+to: 起動時にウインドウを復元
+
+# Menu command (menus.cpp)
+en: Make Default for Markdown Files
+to: Markdownファイルのデフォルトにする
+
+# Menu command (menus.cpp)
+en: PDF…
+to: PDF…
+
+# Menu command (menus.cpp)
+en: HTML…
+to: HTML…
+
+# Menu command (menus.cpp)
+en: HTML Without Styles…
+to: HTML（スタイルなし）…
+
+# Menu command (menus.cpp)
+en: Plain Text…
+to: プレーンテキスト…
+
+# Menu command (menus.cpp)
+en: Export Options…
+to: 書き出しオプション…
+
+# Menu command (menus.cpp)
+en: Custom Style Sheet…
+to: カスタムスタイルシート…
+
+# Menu command (menus.cpp)
+en: Open Export Themes Folder
+to: 書き出しテーマフォルダを開く
+
+# Menu command (menus.cpp)
+en: Print…
+to: プリント…
+
+# Menu command (menus.cpp)
+en: Preferences…
+to: 設定…
+
+# Menu command (menus.cpp); Context menu of a tab (tabs.cpp); Button in dialogs (translation.cpp); Tooltip of a button (window.cpp)
+en: Close
+to: 閉じる
+
+# Menu command (menus.cpp)
+en: Quit
+to: 終了
+
+# Menu (menus.cpp)
+en: &Edit
+to: 編集(&E)
+
+# Menu command (menus.cpp)
+en: Undo
+to: 取り消す
+
+# Menu command (menus.cpp)
+en: Redo
+to: やり直す
+
+# Menu command (menus.cpp)
+en: Paste as Plain Text
+to: プレーンテキストとしてペースト
+
+# Menu command (menus.cpp)
+en: Copy as Plain Text
+to: プレーンテキストとしてコピー
+
+# Menu command (menus.cpp)
+en: Select Word
+to: 単語を選択
+
+# Menu command (menus.cpp)
+en: Select Line
+to: 行を選択
+
+# Menu command (menus.cpp)
+en: Find…
+to: 検索…
+
+# Menu command (menus.cpp)
+en: Find and Replace…
+to: 検索と置換…
+
+# Menu command (menus.cpp)
+en: Find Next
+to: 次を検索
+
+# Menu command (menus.cpp)
+en: Find Previous
+to: 前を検索
+
+# Menu command (menus.cpp)
+en: Search Files
+to: ファイルを検索
+
+# Menu command (menus.cpp)
+en: Check Spelling
+to: スペルチェック
+
+# Menu command (menus.cpp)
+en: Windows Line Endings
+to: Windowsの改行コード
+
+# Menu command (menus.cpp)
+en: Insert Final New Line on Save
+to: 保存時に末尾に改行を挿入
+
+# Menu (menus.cpp)
+en: &Paragraph
+to: 段落(&P)
+
+# Menu command (menus.cpp)
+en: Decrease Heading Level
+to: 見出しのレベルを下げる
+
+# Menu command (menus.cpp)
+en: Increase Heading Level
+to: 見出しのレベルを上げる
+
+# Menu (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table
+to: 表
+
+# Menu command (menus.cpp)
+en: Insert Table…
+to: 表を挿入…
+
+# Menu command (menus.cpp)
+en: Add Row Above
+to: 上に行を追加
+
+# Menu command (menus.cpp)
+en: Add Row Below
+to: 下に行を追加
+
+# Menu command (menus.cpp)
+en: Remove Row
+to: 行を削除
+
+# Menu command (menus.cpp)
+en: Add Column Before
+to: 前に列を追加
+
+# Menu command (menus.cpp)
+en: Add Column After
+to: 後に列を追加
+
+# Menu command (menus.cpp)
+en: Remove Column
+to: 列を削除
+
+# Menu command (menus.cpp)
+en: Move Row Up
+to: 行を上に移動
+
+# Menu command (menus.cpp)
+en: Move Row Down
+to: 行を下に移動
+
+# Menu command (menus.cpp)
+en: Move Column Left
+to: 列を左に移動
+
+# Menu command (menus.cpp)
+en: Move Column Right
+to: 列を右に移動
+
+# Menu (menus.cpp)
+en: List
+to: リスト
+
+# Menu command (menus.cpp)
+en: Loose List Item
+to: 間隔を空けたリスト項目
+
+# Menu command (menus.cpp)
+en: Toggle Task Status
+to: タスクの完了を切り替える
+
+# Menu command (menus.cpp)
+en: Indent
+to: インデント
+
+# Menu command (menus.cpp)
+en: Outdent
+to: インデントを戻す
+
+# Menu (menus.cpp)
+en: Alert
+to: コールアウト
+
+# Menu command (menus.cpp)
+en: Code Fences
+to: コードフェンス
+
+# Menu (menus.cpp)
+en: Mermaid Diagram
+to: Mermaidの図
+
+# Menu command (menus.cpp)
+en: Sequence Diagram
+to: シーケンス図
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Pie Chart
+to: 円グラフ
+
+# Menu command (menus.cpp)
+en: Bar Chart
+to: 棒グラフ
+
+# Menu command (menus.cpp)
+en: Line Chart
+to: 折れ線グラフ
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Gantt Chart
+to: ガントチャート
+
+# Menu command (menus.cpp)
+en: Mind Map
+to: マインドマップ
+
+# Menu command (menus.cpp)
+en: State Diagram
+to: 状態遷移図
+
+# Menu command (menus.cpp)
+en: Class Diagram
+to: クラス図
+
+# Menu command (menus.cpp)
+en: Entity Relationship Diagram
+to: ER図
+
+# Menu (menus.cpp)
+en: Other Diagram
+to: その他の図
+
+# Menu command (menus.cpp)
+en: Flowchart (flowchart.js)
+to: フローチャート（flowchart.js）
+
+# Menu command (menus.cpp)
+en: Sequence (js-sequence-diagrams)
+to: シーケンス（js-sequence-diagrams）
+
+# Menu command (menus.cpp)
+en: Vega-Lite Chart
+to: Vega-Liteのグラフ
+
+# Menu command (menus.cpp)
+en: Footnote
+to: 脚注
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Front Matter
+to: フロントマター
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Horizontal Line
+to: 水平線
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table of Contents
+to: 目次
+
+# Menu (menus.cpp)
+en: F&ormat
+to: 書式(&O)
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strong
+to: 太字
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Emphasis
+to: 斜体
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Underline
+to: 下線
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strike
+to: 取り消し線
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Highlight
+to: ハイライト
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp); Group in the preferences (preferencewindow.cpp)
+en: Code
+to: コード
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Inline Math
+to: インライン数式
+
+# Menu command (menus.cpp)
+en: Keyboard
+to: キーボード
+
+# Menu command (menus.cpp)
+en: Superscript
+to: 上付き文字
+
+# Menu command (menus.cpp)
+en: Subscript
+to: 下付き文字
+
+# Menu command (menus.cpp)
+en: Hyperlink…
+to: ハイパーリンク…
+
+# Menu command (menus.cpp)
+en: Insert Image…
+to: 画像を挿入…
+
+# Title of a file dialog (menus.cpp)
+en: Insert image
+to: 画像を挿入
+
+# Menu command (menus.cpp)
+en: Edit Image…
+to: 画像を編集…
+
+# Menu command (menus.cpp)
+en: Reload Images
+to: 画像を再読み込み
+
+# Text (menus.cpp)
+en: Copy Images Into Image Folder
+to: 画像を画像フォルダにコピー
+
+# Tooltip (menus.cpp)
+en: Copies images you drop or insert. Pasted images are always stored.
+to: ドロップまたは挿入した画像をコピーします。ペーストした画像は常に保存されます。
+
+# Menu command (menus.cpp)
+en: Image Folder…
+to: 画像フォルダ…
+
+# Dialog (menus.cpp)
+en: Image Folder
+to: 画像フォルダ
+
+# Dialog (menus.cpp)
+en: Folder beside the note. ${filename} stands for the name of the note.
+to: ノートと同じ場所にあるフォルダ。${filename}はノートの名前を表します。
+
+# Error message (menus.cpp); Preferences (preferencewindow.cpp)
+en: Choose a folder inside the folder of the note.
+to: ノートのフォルダ内にあるフォルダを選択してください。
+
+# Menu command (menus.cpp)
+en: Emoji…
+to: 絵文字…
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Clear Format
+to: 書式をクリア
+
+# Menu (menus.cpp)
+en: &View
+to: 表示(&V)
+
+# Menu command (menus.cpp)
+en: Command Palette…
+to: コマンドパレット…
+
+# Menu command (menus.cpp)
+en: Toggle Sidebar
+to: サイドバーの表示を切り替える
+
+# Menu command (menus.cpp); Read aloud by screen readers (window.cpp); Sidebar, search or word count (window.cpp)
+en: Outline
+to: アウトライン
+
+# Menu command (menus.cpp); Group in the preferences (preferencewindow.cpp); Sidebar, search or word count (window.cpp)
+en: Files
+to: ファイル
+
+# Menu command (menus.cpp)
+en: File Tree
+to: ファイルツリー
+
+# Menu command (menus.cpp)
+en: Word Count
+to: 文字カウント
+
+# Menu command (menus.cpp)
+en: Always Show Word Count
+to: 文字カウントを常に表示
+
+# Menu command (menus.cpp)
+en: Reading Speed…
+to: 読む速さ…
+
+# Dialog (menus.cpp)
+en: Reading Speed
+to: 読む速さ
+
+# Dialog (menus.cpp)
+en: Words per minute
+to: 1分あたりの単語数
+
+# Menu command (menus.cpp)
+en: Fold Section
+to: セクションを折りたたむ
+
+# Menu command (menus.cpp)
+en: Fold All Sections
+to: すべてのセクションを折りたたむ
+
+# Menu command (menus.cpp)
+en: Unfold All Sections
+to: すべてのセクションを展開
+
+# Menu command (menus.cpp)
+en: Source Code Mode
+to: ソースコードモード
+
+# Menu command (menus.cpp)
+en: Focus Mode
+to: フォーカスモード
+
+# Menu command (menus.cpp)
+en: Typewriter Mode
+to: タイプライターモード
+
+# Menu command (menus.cpp)
+en: Read Only
+to: 読み取り専用
+
+# Menu command (menus.cpp)
+en: Zoom In
+to: 拡大
+
+# Menu command (menus.cpp)
+en: Zoom Out
+to: 縮小
+
+# Menu command (menus.cpp); Button (viewer.cpp)
+en: Actual Size
+to: 実際のサイズ
+
+# Menu command (menus.cpp)
+en: Full Screen
+to: フルスクリーン
+
+# Menu (menus.cpp)
+en: &Help
+to: ヘルプ(&H)
+
+# Menu command (menus.cpp)
+en: Example Document
+to: サンプル書類
+
+# Menu command (menus.cpp)
+en: Keyboard Shortcuts…
+to: キーボードショートカット…
+
+# Menu command (menus.cpp)
+en: Writing Guide
+to: 書き方ガイド
+
+# Text in a dialog (menus.cpp)
+en: Writing with Markdown
+to: Markdownでの書き方
+
+# Text in a dialog (menus.cpp)
+en: Start a heading with # and a space. Wrap text in ** for bold or * for emphasis. Use - [ ] for a task, > for a quote and three backticks for code.\n\nClick a table cell to edit it. Use Tab and Shift+Tab to move between cells. Click a picture to edit its source. Use Command-click on a link to follow it. Choose View > Source Code Mode to see the Markdown text.\n\nFor more actions, use the Paragraph and Format menus. Open a folder to browse your notes.
+to: 見出しは#とスペースで始めます。太字は**で、斜体は*で囲みます。タスクには- [ ]、引用には>、コードにはバッククォート3つを使います。\n\n表のセルはクリックすると編集できます。TabとShift+Tabでセルを移動します。画像をクリックするとソースを編集できます。リンクを開くには、Commandキーを押しながらクリックします。Markdownのテキストを見るには、「表示」>「ソースコードモード」を選びます。\n\nそのほかの操作は「段落」と「書式」メニューにあります。フォルダを開くと、ノートを一覧できます。
+
+# Menu command (menus.cpp); Text in a dialog (menus.cpp)
+en: About Marketta
+to: Markettaについて
+
+# Text in a dialog (menus.cpp)
+en: Marketta 1.0\nA local Markdown editor built with Qt 6.\nOpen source under the MIT license.
+to: Marketta 1.0\nQt 6で作られたローカルのMarkdownエディタ。\nMITライセンスのオープンソースです。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the diagram syntax.
+to: 図の構文を確認してください。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the mark, the encoding and the other parts of the chart.
+to: グラフのmark、encoding、そのほかの部分を確認してください。
+
+# Message in place of a diagram (mermaid.cpp)
+en: External data and images are not loaded. Put the data in the chart.
+to: 外部のデータと画像は読み込まれません。データはグラフの中に入れてください。
+
+# Message in place of a diagram (mermaid.cpp)
+en: A chart is a JSON object with a mark and an encoding.
+to: グラフは、markとencodingを持つJSONオブジェクトです。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Line %1 · Check the JSON: %2.
+to: %1行目 · JSONを確認してください：%2。
+
+# Message in place of a diagram (mermaid.cpp)
+en: syntax error
+to: 構文エラー
+
+# Message in place of a diagram (mermaid.cpp)
+en: Cannot start the Mermaid renderer.
+to: Mermaidの描画機能を起動できません。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Unable to draw this chart. Try a simpler diagram.
+to: この図を描画できません。もっと簡単な図にしてください。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Mermaid pictures require macOS.
+to: Mermaidの画像にはmacOSが必要です。
+
+# Message in place of a diagram (mermaid.cpp)
+en: The pictures in this note are too large to preview.
+to: このノートの画像は大きすぎてプレビューできません。
+
+# Message in place of a diagram (mermaid_mac.mm)
+en: Could not draw this chart.
+to: この図を描画できませんでした。
+
+# Error message (mermaid_mac.mm)
+en: Cannot open the local diagram renderer.
+to: ローカルの図の描画機能を開けません。
+
+# Error message (mermaid_mac.mm)
+en: Unknown diagram theme.
+to: 不明な図のテーマです。
+
+# Error message (mermaid_mac.mm)
+en: Unknown kind of diagram.
+to: 不明な種類の図です。
+
+# Error message (mermaid_mac.mm)
+en: Check the length of the diagram.
+to: 図の長さを確認してください。
+
+# Error message (mermaid_mac.mm)
+en: Could not draw this diagram.
+to: この図を描画できませんでした。
+
+# Error message (mermaid_mac.mm)
+en: Use a smaller diagram without embedded images or external links.
+to: 埋め込み画像や外部リンクのない、もっと小さい図にしてください。
+
+# Error message (mermaid_mac.mm)
+en: Could not make a picture of this diagram.
+to: この図の画像を作成できませんでした。
+
+# Error message (model.cpp)
+en: Choose a local text document.
+to: このコンピュータにあるテキスト書類を選択してください。
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 8 MiB.
+to: この書類は上限の8 MiBを超えています。
+
+# Error message (model.cpp)
+en: The file cannot be read in this encoding without losing text.
+to: このエンコーディングでは、テキストの一部が失われるためファイルを読み込めません。
+
+# Error message (model.cpp)
+en: This file is not a text document. Its contents have been left untouched.
+to: このファイルはテキスト書類ではありません。内容は変更していません。
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 250,000 line breaks.
+to: この書類は改行の上限250,000個を超えています。
+
+# Kind of alert, a colored quote (model.cpp)
+en: Note
+context: alert
+to: メモ
+
+# Kind of alert, a colored quote (model.cpp)
+en: Tip
+context: alert
+to: ヒント
+
+# Kind of alert, a colored quote (model.cpp)
+en: Important
+context: alert
+to: 重要
+
+# Kind of alert, a colored quote (model.cpp)
+en: Warning
+context: alert
+to: 警告
+
+# Kind of alert, a colored quote (model.cpp)
+en: Caution
+context: alert
+to: 注意
+
+# Error message (network.cpp)
+en: The server sent the request somewhere else.
+to: サーバがリクエストを別の場所に転送しました。
+
+# Error message (network.cpp)
+en: The server did not answer.
+to: サーバが応答しませんでした。
+
+# Error message (network.cpp)
+en: The server answered with error %1.
+to: サーバがエラー%1を返しました。
+
+# Error message (network.cpp)
+en: The server took too long to answer.
+to: サーバの応答に時間がかかりすぎました。
+
+# Error message (network.cpp)
+en: The picture is too large.
+to: 画像が大きすぎます。
+
+# Error message (network.cpp)
+en: This build has no network support.
+to: このビルドはネットワークに対応していません。
+
+# Error message (network.cpp)
+en: Check the server address and the length.
+to: サーバのアドレスと図の長さを確認してください。
+
+# Error message (network.cpp)
+en: The server sent no picture.
+to: サーバから画像が送られてきませんでした。
+
+# Title of a window (openwith.cpp); Text in a dialog (openwith.cpp)
+en: Markdown files
+to: Markdownファイル
+
+# Text (openwith.cpp)
+en: Open Markdown files with Marketta?
+to: MarkdownファイルをMarkettaで開きますか？
+
+# Text (openwith.cpp)
+en: A double click on a .md file will then open it here. You can also do this later with File > Make Default for Markdown Files.
+to: .mdファイルをダブルクリックすると、ここで開くようになります。あとで「ファイル > Markdownファイルのデフォルトにする」でも設定できます。
+
+# Button (openwith.cpp)
+en: Use Marketta
+to: Markettaを使用
+
+# Button (openwith.cpp, session.cpp)
+en: Not Now
+to: 今はしない
+
+# Error message (openwith.cpp)
+en: The app for Markdown files did not change. In Finder, select a .md file, choose File > Get Info, and set the app under Open with.
+to: Markdownファイルを開くアプリは変更されませんでした。Finderで.mdファイルを選択し、「ファイル > 情報を見る」の「このアプリケーションで開く」で設定してください。
+
+# Text in a dialog (openwith.cpp)
+en: Markdown files now open with Marketta.
+to: MarkdownファイルはMarkettaで開くようになりました。
+
+# Title of the sidebar, in capitals where the language has them (outline.cpp, window.cpp)
+en: OUTLINE
+to: アウトライン
+
+# Tooltip of a button (outline.cpp)
+en: Close outline
+to: アウトラインを閉じる
+
+# Menu command (outline.cpp)
+en: Expand All
+to: すべてを展開
+
+# Menu command (outline.cpp)
+en: Collapse All
+to: すべてを折りたたむ
+
+# Error message (pandoc.cpp)
+en: The converted note exceeds the limit of 8 MiB.
+to: 変換したノートは上限の8 MiBを超えています。
+
+# Error message (pandoc.cpp)
+en: Pandoc could not convert this document.
+to: Pandocでこの書類を変換できませんでした。
+
+# Error message (pandoc.cpp)
+en: Pandoc could not be started.
+to: Pandocを起動できませんでした。
+
+# Read aloud by screen readers (picker.cpp)
+en: Results
+to: 結果
+
+# Read aloud by screen readers (popups.cpp)
+en: Suggestions
+to: 候補
+
+# Tooltip in the format bar (popups.cpp)
+en: Link
+to: リンク
+
+# Tooltip in the format bar (popups.cpp)
+en: Text Color
+to: 文字の色
+
+# Tooltip in the format bar (popups.cpp)
+en: Background Color
+to: 背景の色
+
+# Tooltip in the format bar (popups.cpp)
+en: Red
+to: 赤
+
+# Tooltip in the format bar (popups.cpp)
+en: Orange
+to: オレンジ
+
+# Tooltip in the format bar (popups.cpp)
+en: Yellow
+to: 黄
+
+# Tooltip in the format bar (popups.cpp)
+en: Green
+to: 緑
+
+# Tooltip in the format bar (popups.cpp)
+en: Blue
+to: 青
+
+# Tooltip in the format bar (popups.cpp)
+en: Purple
+to: 紫
+
+# Tooltip in the format bar (popups.cpp)
+en: Pink
+to: ピンク
+
+# Tooltip in the format bar (popups.cpp)
+en: Gray
+to: グレー
+
+# Tooltip in the format bar (popups.cpp)
+en: No Color
+to: 色なし
+
+# Button (popups.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Open
+to: 開く
+
+# Button (popups.cpp)
+en: Edit
+to: 編集
+
+# Button (popups.cpp)
+en: Remove Link
+to: リンクを削除
+
+# Tooltip (popups.cpp)
+en: Block. Click for a menu, drag to move.
+to: ブロック。クリックでメニュー、ドラッグで移動。
+
+# Tooltip (popups.cpp)
+en: Table row. Click for a menu, drag to move.
+to: 表の行。クリックでメニュー、ドラッグで移動。
+
+# Tooltip (popups.cpp)
+en: Table column. Click for a menu, drag to move.
+to: 表の列。クリックでメニュー、ドラッグで移動。
+
+# Read aloud by screen readers (popups.cpp)
+en: Block handle
+to: ブロックのハンドル
+
+# Read aloud by screen readers (popups.cpp)
+en: Table row handle
+to: 表の行のハンドル
+
+# Read aloud by screen readers (popups.cpp)
+en: Table column handle
+to: 表の列のハンドル
+
+# Preferences (preferencewindow.cpp)
+en: Use a width such as 80ch, 900px or 70%.
+to: 80ch、900px、70%のような幅を入力してください。
+
+# Preferences (preferencewindow.cpp)
+en: Use an address that begins with https:// or http://.
+to: https://またはhttp://で始まるアドレスを入力してください。
+
+# Preferences (preferencewindow.cpp)
+en: This folder does not exist.
+to: このフォルダは存在しません。
+
+# Preferences (preferencewindow.cpp)
+en: This is not a program. Use its full path.
+to: これはプログラムではありません。フルパスを入力してください。
+
+# Title of a window (preferencewindow.cpp)
+en: Preferences
+to: 設定
+
+# Hint in an empty field (preferencewindow.cpp); Read aloud by screen readers (preferencewindow.cpp)
+en: Search settings
+to: 設定を検索
+
+# Read aloud by screen readers (preferencewindow.cpp)
+en: Pages
+to: ページ
+
+# Preferences (preferencewindow.cpp)
+en: No setting matches your search.
+to: 検索に一致する設定はありません。
+
+# Button (preferencewindow.cpp)
+en: Restore Defaults…
+to: デフォルトに戻す…
+
+# Question in a dialog (preferencewindow.cpp); Button in dialogs (translation.cpp)
+en: Restore Defaults
+to: デフォルトに戻す
+
+# Question in a dialog (preferencewindow.cpp)
+en: Set everything in this window back to its default? Your theme, shortcuts and notes stay as they are.
+to: このウインドウのすべての設定をデフォルトに戻しますか？テーマ、ショートカット、ノートはそのまま残ります。
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a folder
+to: フォルダを選択
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a program
+to: プログラムを選択
+
+# Hint in an empty field (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: None
+to: なし
+
+# Page of the preferences (preferencewindow.cpp)
+en: General
+to: 一般
+
+# Group in the preferences (preferencewindow.cpp)
+en: Saving
+to: 保存
+
+# Preferences (preferencewindow.cpp)
+en: Save automatically
+to: 自動的に保存
+
+# Preferences (preferencewindow.cpp)
+en: Saves notes that already have a file. New notes need one save by you first.
+to: すでにファイルがあるノートを保存します。新しいノートは、最初に一度自分で保存する必要があります。
+
+# Preferences (preferencewindow.cpp)
+en: Save after
+to: 保存までの時間
+
+# Preferences (preferencewindow.cpp)
+en: %1 s
+to: %1秒
+
+# Preferences (preferencewindow.cpp)
+en: Time without changes before a note is saved.
+to: 最後の変更からノートを保存するまでの時間です。
+
+# Group in the preferences (preferencewindow.cpp)
+en: Startup
+to: 起動
+
+# Preferences (preferencewindow.cpp)
+en: At startup
+to: 起動時の動作
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Restore the last windows and tabs
+to: 前回のウインドウとタブを復元
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open the last folder
+to: 前回のフォルダを開く
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open a certain folder
+to: 指定したフォルダを開く
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Start with an empty note
+to: 空のノートで始める
+
+# Preferences (preferencewindow.cpp)
+en: Folder
+to: フォルダ
+
+# Preferences (preferencewindow.cpp)
+en: No folder
+to: フォルダなし
+
+# Group in the preferences (preferencewindow.cpp)
+en: Opening files
+to: ファイルを開くとき
+
+# Preferences (preferencewindow.cpp)
+en: Open notes for
+to: ノートを開くモード
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Editing
+to: 編集
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Reading only
+to: 読み取り専用
+
+# Preferences (preferencewindow.cpp)
+en: Open files in a new window
+to: ファイルを新規ウインドウで開く
+
+# Preferences (preferencewindow.cpp)
+en: Open folders in a new window
+to: フォルダを新規ウインドウで開く
+
+# Preferences (preferencewindow.cpp)
+en: Preview files from the sidebar in one tab
+to: サイドバーのファイルを1つのタブでプレビュー
+
+# Preferences (preferencewindow.cpp)
+en: The tab stays open once you edit the note or double-click the file.
+to: ノートを編集するかファイルをダブルクリックすると、タブは開いたままになります。
+
+# Preferences (preferencewindow.cpp)
+en: Show the tab bar
+to: タブバーを表示
+
+# Group in the preferences (preferencewindow.cpp)
+en: Sidebar
+to: サイドバー
+
+# Preferences (preferencewindow.cpp)
+en: Show open files above the folders
+to: 開いているファイルをフォルダの上に表示
+
+# Preferences (preferencewindow.cpp)
+en: Show the current note in the file tree
+to: 現在のノートをファイルツリーに表示
+
+# Preferences (preferencewindow.cpp)
+en: Sort files by
+to: ファイルの並べ替え
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date created
+to: 作成日
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date changed
+to: 変更日
+
+# Preferences (preferencewindow.cpp)
+en: Sort in descending order
+to: 降順で並べ替える
+
+# Preferences (preferencewindow.cpp)
+en: Hide in file tree
+to: ファイルツリーで隠す項目
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns, separated by commas. For example: build, *.tmp
+to: 名前またはパターンをカンマで区切ります。例：build, *.tmp
+
+# Label before a choice of "Left" or "Right" (preferencewindow.cpp)
+en: Outline on the
+to: アウトラインの位置
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Left
+context: side
+to: 左
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Right
+context: side
+to: 右
+
+# Preferences (preferencewindow.cpp)
+en: Wrap long headings in the outline
+to: アウトラインの長い見出しを折り返す
+
+# Group in the preferences (preferencewindow.cpp)
+en: Other
+to: その他
+
+# Preferences (preferencewindow.cpp)
+en: Reading speed
+to: 読む速さ
+
+# Preferences (preferencewindow.cpp)
+en: %1 words per minute
+to: 1分あたり%1語
+
+# Preferences (preferencewindow.cpp)
+en: System language
+to: システムの言語
+
+# Preferences (preferencewindow.cpp)
+en: Language
+to: 言語
+
+# Preferences (preferencewindow.cpp)
+en: The window uses it when Marketta starts again.
+to: 次にMarkettaを起動したときに反映されます。
+
+# Preferences (preferencewindow.cpp)
+en: Show Pandoc import and export
+to: Pandocの読み込みと書き出しを表示
+
+# Preferences (preferencewindow.cpp)
+en: Needs the Pandoc program on this computer.
+to: このコンピュータにPandocが必要です。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Editor
+to: エディタ
+
+# Group in the preferences (preferencewindow.cpp)
+en: Text
+to: テキスト
+
+# Preferences (preferencewindow.cpp)
+en: Font of the theme
+to: テーマのフォント
+
+# Preferences (preferencewindow.cpp)
+en: Line width
+to: 行の幅
+
+# Preferences (preferencewindow.cpp)
+en: Automatic
+context: line width
+to: 自動
+
+# Preferences (preferencewindow.cpp)
+en: For example 80ch for 80 characters, 900px or 70%.
+to: 例：80文字なら80ch、または900pxや70%。
+
+# Preferences (preferencewindow.cpp)
+en: Write from right to left
+to: 右から左に書く
+
+# Preferences (preferencewindow.cpp)
+en: Code blocks keep their direction.
+to: コードブロックの方向は変わりません。
+
+# Preferences (preferencewindow.cpp)
+en: Hide the scroll bar
+to: スクロールバーを隠す
+
+# Preferences (preferencewindow.cpp)
+en: Code font
+to: コードのフォント
+
+# Preferences (preferencewindow.cpp)
+en: Usual code font
+to: 標準のコードフォント
+
+# Preferences (preferencewindow.cpp)
+en: Code size
+to: コードのサイズ
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers beside code blocks
+to: コードブロックに行番号を表示
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers in source code mode
+to: ソースコードモードで行番号を表示
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines at the start and end of code blocks
+to: コードブロックの先頭と末尾の空行を削除
+
+# Group in the preferences (preferencewindow.cpp)
+en: Typing
+to: 入力
+
+# Preferences (preferencewindow.cpp)
+en: Tab width
+to: タブの幅
+
+# Preferences (preferencewindow.cpp)
+en: %1 spaces
+to: スペース%1個
+
+# Preferences (preferencewindow.cpp)
+en: The Tab key inserts this many spaces. List items always move by two.
+to: Tabキーで挿入するスペースの数です。リスト項目は常に2つずつ動きます。
+
+# Preferences (preferencewindow.cpp)
+en: Close brackets
+to: 括弧を自動で閉じる
+
+# Preferences (preferencewindow.cpp)
+en: Close quotes
+to: 引用符を自動で閉じる
+
+# Preferences (preferencewindow.cpp)
+en: Close Markdown marks such as * and `
+to: *や`などのMarkdown記号を自動で閉じる
+
+# Preferences (preferencewindow.cpp)
+en: Offer blocks to insert after typing /
+to: /の入力後に挿入できるブロックを表示
+
+# Preferences (preferencewindow.cpp)
+en: Show formatting buttons over selected text
+to: 選択したテキストの上に書式ボタンを表示
+
+# Preferences (preferencewindow.cpp)
+en: Check related tasks together
+to: 関連するタスクも一緒にチェック
+
+# Preferences (preferencewindow.cpp)
+en: Encoding of new notes
+to: 新規ノートのエンコーディング
+
+# Preferences (preferencewindow.cpp)
+en: Detect the encoding of files
+to: ファイルのエンコーディングを検出
+
+# Preferences (preferencewindow.cpp)
+en: Line endings of new notes
+to: 新規ノートの改行コード
+
+# Choice in the preferences (preferencewindow.cpp)
+en: LF (macOS and Linux)
+to: LF（macOSとLinux）
+
+# Choice in the preferences (preferencewindow.cpp)
+en: CRLF (Windows)
+to: CRLF（Windows）
+
+# Preferences (preferencewindow.cpp)
+en: End of file
+to: ファイルの末尾
+
+# Preferences (preferencewindow.cpp)
+en: Keep as typed
+to: 入力したまま
+
+# Preferences (preferencewindow.cpp)
+en: End with one new line
+to: 改行1つで終える
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines
+to: 空行を削除
+
+# Page of the preferences (preferencewindow.cpp)
+en: Markdown
+to: Markdown
+
+# Group in the preferences (preferencewindow.cpp)
+en: Writing
+to: 記法
+
+# Preferences (preferencewindow.cpp)
+en: Bullets
+to: 箇条書き
+
+# Choice in the preferences (preferencewindow.cpp)
+en: - Item
+to: - 項目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: * Item
+to: * 項目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: + Item
+to: + 項目
+
+# Preferences (preferencewindow.cpp)
+en: Numbers
+to: 番号
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1. Item
+to: 1. 項目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1) Item
+to: 1) 項目
+
+# Preferences (preferencewindow.cpp)
+en: Headings
+to: 見出し
+
+# Choice in the preferences (preferencewindow.cpp)
+en: # Heading
+to: # 見出し
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Underlined, for levels 1 and 2
+to: 下線形式（レベル1と2）
+
+# Preferences (preferencewindow.cpp)
+en: Front matter
+to: フロントマター
+
+# Choice in the preferences (preferencewindow.cpp)
+en: YAML between ---
+to: ---で囲んだYAML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: TOML between +++
+to: +++で囲んだTOML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between ;;;
+to: ;;;で囲んだJSON
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between braces
+to: 波括弧で囲んだJSON
+
+# Preferences (preferencewindow.cpp)
+en: Put an empty line between new list items
+to: 新しいリスト項目の間に空行を入れる
+
+# Group in the preferences (preferencewindow.cpp)
+en: Syntax
+to: 構文
+
+# Preferences (preferencewindow.cpp)
+en: Superscript x^2^ and subscript H~2~O
+to: 上付き文字 x^2^と下付き文字 H~2~O
+
+# Preferences (preferencewindow.cpp)
+en: Footnotes [^1]
+to: 脚注 [^1]
+
+# Preferences (preferencewindow.cpp)
+en: Highlight ==text==
+to: ハイライト ==テキスト==
+
+# Preferences (preferencewindow.cpp)
+en: Alerts > [!NOTE]
+to: コールアウト > [!NOTE]
+
+# Preferences (preferencewindow.cpp)
+en: Show HTML as formatted text
+to: HTMLを書式付きテキストとして表示
+
+# Preferences (preferencewindow.cpp)
+en: Emphasis next to Chinese, Japanese and Korean punctuation
+to: 日中韓の句読点に隣接する強調
+
+# Preferences (preferencewindow.cpp)
+en: Show a single line break as a space
+to: 1つだけの改行をスペースとして表示
+
+# Preferences (preferencewindow.cpp)
+en: The line break stays in the file.
+to: 改行はファイルに残ります。
+
+# Preferences (preferencewindow.cpp)
+en: Letters and Roman numerals in lists
+to: リストの英字とローマ数字
+
+# Preferences (preferencewindow.cpp)
+en: Changes {+added+} and [-removed-]
+to: 変更 {+追加+}と[-削除-]
+
+# Preferences (preferencewindow.cpp)
+en: Quotes between >>> lines
+to: >>>の行で囲んだ引用
+
+# Group in the preferences (preferencewindow.cpp)
+en: Math
+to: 数式
+
+# Preferences (preferencewindow.cpp)
+en: Between dollar signs $x$
+to: ドル記号で囲む $x$
+
+# Preferences (preferencewindow.cpp)
+en: As on GitHub $`x`$ and ```math
+to: GitHubと同じ $`x`$と```math
+
+# Preferences (preferencewindow.cpp)
+en: Between \\( and \\)
+to: \\(と\\)で囲む
+
+# Preferences (preferencewindow.cpp)
+en: Escaped brackets such as \\[TODO\\] then become formulas.
+to: この場合、\\[TODO\\]のようにエスケープした括弧も数式になります。
+
+# Preferences (preferencewindow.cpp)
+en: Between \\\\( and \\\\)
+to: \\\\(と\\\\)で囲む
+
+# Group in the preferences (preferencewindow.cpp)
+en: Diagrams
+to: 図
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in light themes
+to: ライトテーマでのMermaid
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in dark themes
+to: ダークテーマでのMermaid
+
+# Preferences (preferencewindow.cpp)
+en: PlantUML server
+to: PlantUMLサーバ
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: the text of your PlantUML diagrams is sent to this server, which draws them. Leave it empty to send nothing.
+to: プライバシー：PlantUMLの図のテキストは、図を描画するこのサーバに送信されます。何も送信しない場合は空欄にしてください。
+
+# Preferences (preferencewindow.cpp)
+en: Follow the light and dark mode of the system
+to: システムのライト/ダークモードに合わせる
+
+# Preferences (preferencewindow.cpp)
+en: In light mode
+to: ライトモードのとき
+
+# Preferences (preferencewindow.cpp)
+en: In dark mode
+to: ダークモードのとき
+
+# Preferences (preferencewindow.cpp)
+en: When you add an image
+to: 画像を追加するとき
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Link to the file where it is
+to: 元の場所のファイルにリンク
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Copy it to the image folder
+to: 画像フォルダにコピー
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Upload it
+to: アップロード
+
+# Preferences (preferencewindow.cpp)
+en: Images you paste are always stored, since they have no file.
+to: ペーストした画像はファイルがないため、常に保存されます。
+
+# Preferences (preferencewindow.cpp)
+en: Image folder
+to: 画像フォルダ
+
+# Preferences (preferencewindow.cpp)
+en: A folder beside the note. ${filename} stands for the name of the note.
+to: ノートと同じ場所にあるフォルダ。${filename}はノートの名前を表します。
+
+# Preferences (preferencewindow.cpp)
+en: Upload program
+to: アップロードプログラム
+
+# Preferences (preferencewindow.cpp)
+en: Path of PicGo
+to: PicGoのパス
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: this program sends your images to the service it is set up for. Others may be able to see them there. Marketta runs it only to upload images you add.
+to: プライバシー：このプログラムは、設定されたサービスに画像を送信します。そこでほかの人に見られる可能性があります。Markettaは、追加した画像をアップロードするときにだけこのプログラムを実行します。
+
+# Preferences (preferencewindow.cpp)
+en: Load images from the web
+to: Webから画像を読み込む
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: opening a note then contacts the servers of its images. They learn your network address and when you read the note.
+to: プライバシー：オンにすると、ノートを開いたときに画像のサーバに接続します。サーバには、ネットワークアドレスとノートを読んだ時刻が伝わります。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Search
+to: 検索
+
+# Label of a field: files that the search skips (preferencewindow.cpp)
+en: Skip
+to: 除外
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns of files and folders, separated by commas.
+to: ファイルとフォルダの名前またはパターンをカンマで区切ります。
+
+# Preferences (preferencewindow.cpp)
+en: Largest file
+to: 最大ファイルサイズ
+
+# Preferences (preferencewindow.cpp)
+en: %1 MB
+to: %1 MB
+
+# Preferences (preferencewindow.cpp)
+en: Search hidden files and folders
+to: 不可視のファイルとフォルダも検索
+
+# Preferences (preferencewindow.cpp)
+en: Search files that .gitignore excludes
+to: .gitignoreで除外されたファイルも検索
+
+# Preferences (preferencewindow.cpp)
+en: Follow symbolic links
+to: シンボリックリンクをたどる
+
+# Page of the preferences (preferencewindow.cpp)
+en: Spelling
+to: スペル
+
+# Preferences (preferencewindow.cpp)
+en: Check spelling while you type
+to: 入力中にスペルチェック
+
+# Preferences (preferencewindow.cpp)
+en: Uses the checker and the dictionaries of macOS. Right-click a marked word for suggestions.
+to: macOSのスペルチェック機能と辞書を使います。印の付いた単語を右クリックすると候補が表示されます。
+
+# Preferences (preferencewindow.cpp)
+en: Not available on this system.
+to: このシステムでは利用できません。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Shortcuts
+to: ショートカット
+
+# Button (preferencewindow.cpp)
+en: Edit Shortcuts…
+to: ショートカットを編集…
+
+# Preferences (preferencewindow.cpp)
+en: Keyboard shortcuts
+to: キーボードショートカット
+
+# Preferences (preferencewindow.cpp)
+en: Change the keys of any command, or give keys to a command without them.
+to: コマンドのキーを変更したり、キーのないコマンドにキーを割り当てたりできます。
+
+# Read aloud by screen readers (searchpane.cpp); Hint in an empty field (searchpane.cpp)
+en: Search files and contents
+to: ファイル名と内容を検索
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Match case
+to: 大文字/小文字を区別
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Words
+to: 単語
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Whole words only
+to: 単語単位で検索
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Regex
+to: 正規表現
+
+# Search in files (searchpane.cpp)
+en: Regular expression
+to: 正規表現
+
+# Read aloud by screen readers (searchpane.cpp)
+en: Search results
+to: 検索結果
+
+# Search in files (searchpane.cpp)
+en: Invalid pattern: %1
+to: 無効なパターン：%1
+
+# Search in files (searchpane.cpp)
+en: Searching…
+to: 検索中…
+
+# Number of search results. %1 is "3 files" (searchpane.cpp)
+en: %n match(es) in %1
+other: %1に%n件一致
+
+# Goes into "5 matches in %1" (searchpane.cpp)
+en: %n file(s)
+other: %n個のファイル
+
+# Search in files (searchpane.cpp)
+en: Searching… %1
+to: 検索中… %1
+
+# Search in files (searchpane.cpp)
+en: No results
+to: 結果なし
+
+# Search in files (searchpane.cpp)
+en: There are more. Search for something more specific to see the rest.
+to: ほかにもあります。すべて見るには、検索する語句を絞ってください。
+
+# Search in files (searchpane.cpp)
+en: The pattern is too complex for %n file(s).
+other: パターンが複雑すぎて、%n個のファイルを検索できません。
+
+# Search in files (searchpane.cpp)
+en: Skipped the text of %n large file(s).
+other: %n個の大きいファイルの内容を省きました。
+
+# Search in files (searchpane.cpp)
+en: Could not read %n file(s).
+other: %n個のファイルを読み込めませんでした。
+
+# Search in files (searchpane.cpp)
+en: Skipped very long lines in %n file(s).
+other: %n個のファイルで、非常に長い行を省きました。
+
+# Last line of a list of notes (session.cpp)
+en: and %n more
+other: ほか%n件
+
+# Title of a window (session.cpp)
+en: Recover documents
+to: 書類を復旧
+
+# Message about changes that are not saved (session.cpp)
+en: Marketta closed before these changes were saved.
+to: これらの変更が保存される前にMarkettaが終了しました。
+
+# Button (session.cpp)
+en: Recover
+to: 復旧
+
+# Button (session.cpp)
+en: Delete Changes
+to: 変更を削除
+
+# Button (session.cpp)
+en: Reload From Disk
+to: ディスクから再読み込み
+
+# Button (session.cpp)
+en: Keep My Version
+to: 自分のバージョンを残す
+
+# Message about changes that are not saved (session.cpp)
+en: This file was moved or deleted. Save to write it again.
+to: このファイルは移動または削除されました。保存すると、もう一度書き込まれます。
+
+# Message about changes that are not saved (session.cpp)
+en: Another program changed this file. Your version has changes that are not saved.
+to: 別のプログラムがこのファイルを変更しました。自分のバージョンには保存していない変更があります。
+
+# Context menu of a misspelled word (spelling.cpp)
+en: No Suggestions
+to: 候補なし
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Learn Spelling
+to: スペルを学習
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Ignore Spelling
+to: スペルを無視
+
+# Read aloud by screen readers (tabs.cpp); Tooltip (tabs.cpp)
+en: Close tab
+to: タブを閉じる
+
+# Read aloud by screen readers (tabs.cpp)
+en: Opened files
+to: 開いているファイル
+
+# Title of the sidebar, in capitals where the language has them (tabs.cpp, window.cpp)
+en: FOLDERS
+to: フォルダ
+
+# Context menu of a tab (tabs.cpp)
+en: Close Others
+to: ほかを閉じる
+
+# Context menu of a tab (tabs.cpp)
+en: Close Saved
+to: 保存済みを閉じる
+
+# Context menu of a tab (tabs.cpp)
+en: Close All
+to: すべてを閉じる
+
+# Menu (tabs.cpp)
+en: &Window
+to: ウインドウ(&W)
+
+# Menu command (tabs.cpp)
+en: Minimize
+to: 最小化
+
+# Menu command: makes the window as large as the screen (tabs.cpp)
+en: Zoom
+to: 拡大/縮小
+
+# Menu command (tabs.cpp)
+en: Always on Top
+to: 常に手前に表示
+
+# Menu command (tabs.cpp)
+en: Bring All to Front
+to: すべてを手前に移動
+
+# Menu command (tabs.cpp)
+en: Next Tab
+to: 次のタブ
+
+# Menu command (tabs.cpp)
+en: Previous Tab
+to: 前のタブ
+
+# Menu command (tabs.cpp)
+en: Move Tab Left
+to: タブを左に移動
+
+# Menu command (tabs.cpp)
+en: Move Tab Right
+to: タブを右に移動
+
+# Menu (tabs.cpp)
+en: Switch to Tab
+to: タブに切り替える
+
+# Menu command (tabs.cpp)
+en: Tab %1
+to: タブ%1
+
+# Menu command (tabs.cpp)
+en: Keep Tab Open
+to: タブを開いたままにする
+
+# Menu command (tabs.cpp)
+en: Close Other Tabs
+to: ほかのタブを閉じる
+
+# Menu command (tabs.cpp)
+en: Close Saved Tabs
+to: 保存済みのタブを閉じる
+
+# Menu command (tabs.cpp)
+en: Close All Tabs
+to: すべてのタブを閉じる
+
+# Text (textsearch.cpp)
+en: this expression does not work with whole words
+to: この正規表現は単語単位の検索では使えません
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Alert: %1
+to: コールアウト：%1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Diagram: %1
+to: 図：%1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Sequence
+to: シーケンス
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: This footnote has no text yet.
+to: この脚注にはまだテキストがありません。
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Go to Note
+to: 脚注に移動
+
+# Button in dialogs (translation.cpp)
+en: OK
+to: OK
+
+# Button in dialogs: closes a note without saving it (translation.cpp)
+en: Discard
+to: 破棄
+
+# Button in dialogs on macOS: closes a note without saving it (translation.cpp)
+en: Don't Save
+to: 保存しない
+
+# Button in dialogs (translation.cpp)
+en: &Yes
+to: はい(&Y)
+
+# Button in dialogs (translation.cpp)
+en: &No
+to: いいえ(&N)
+
+# Context menu of a text field (translation.cpp)
+en: &Undo
+to: 取り消す(&U)
+
+# Context menu of a text field (translation.cpp)
+en: &Redo
+to: やり直す(&R)
+
+# Context menu of a text field (translation.cpp)
+en: Cu&t
+to: カット(&T)
+
+# Context menu of a text field (translation.cpp)
+en: &Copy
+to: コピー(&C)
+
+# Context menu of a text field (translation.cpp)
+en: &Paste
+to: ペースト(&P)
+
+# Context menu of a text field (translation.cpp)
+en: Delete
+to: 削除
+
+# Context menu of a number field (translation.cpp)
+en: &Select All
+to: すべてを選択(&S)
+
+# Context menu of a number field: makes the number larger (translation.cpp)
+en: &Step up
+to: 1つ増やす(&I)
+
+# Context menu of a number field: makes the number smaller (translation.cpp)
+en: Step &down
+to: 1つ減らす(&D)
+
+# Hint in the field that records a keyboard shortcut (translation.cpp)
+en: Press shortcut
+to: ショートカットを入力
+
+# Tooltip of the cross on a tab (translation.cpp)
+en: Close Tab
+to: タブを閉じる
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Left
+to: 左にスクロール
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Right
+to: 右にスクロール
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll here
+to: ここまでスクロール
+
+# Context menu of a scroll bar: go to the start of the text (translation.cpp)
+en: Top
+to: 先頭
+
+# Context menu of a scroll bar: go to the end of the text (translation.cpp)
+en: Bottom
+to: 末尾
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page up
+to: 1ページ上へ
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page down
+to: 1ページ下へ
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll up
+to: 上にスクロール
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll down
+to: 下にスクロール
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: About %1
+to: %1について
+
+# Application menu of macOS (translation.cpp)
+en: Preferences...
+to: 設定...
+
+# Application menu of macOS (translation.cpp)
+en: Services
+to: サービス
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Hide %1
+to: %1を非表示
+
+# Application menu of macOS (translation.cpp)
+en: Hide Others
+to: ほかを非表示
+
+# Application menu of macOS (translation.cpp)
+en: Show All
+to: すべてを表示
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Quit %1
+to: %1を終了
+
+# Error with a file (translation.cpp)
+en: Permission denied
+to: アクセス権がありません
+
+# Error with a file (translation.cpp)
+en: Too many open files
+to: 開いているファイルが多すぎます
+
+# Error with a file (translation.cpp)
+en: No such file or directory
+to: ファイルまたはフォルダが見つかりません
+
+# Error with a file (translation.cpp)
+en: No space left on device
+to: ディスクに空き領域がありません
+
+# Name of a key on the keyboard (translation.cpp)
+en: Ctrl
+context: key
+to: Ctrl
+
+# Name of a key on the keyboard (translation.cpp)
+en: Shift
+context: key
+to: Shift
+
+# Name of a key on the keyboard (translation.cpp)
+en: Alt
+context: key
+to: Alt
+
+# Name of a key on the keyboard (translation.cpp)
+en: Meta
+context: key
+to: Meta
+
+# Name of a key on the keyboard (translation.cpp)
+en: Space
+context: key
+to: Space
+
+# Name of a key on the keyboard (translation.cpp)
+en: Tab
+context: key
+to: Tab
+
+# Name of a key on the keyboard (translation.cpp)
+en: Backspace
+context: key
+to: Backspace
+
+# Name of a key on the keyboard (translation.cpp)
+en: Return
+context: key
+to: Return
+
+# Name of a key on the keyboard (translation.cpp)
+en: Enter
+context: key
+to: Enter
+
+# Name of a key on the keyboard (translation.cpp)
+en: Del
+context: key
+to: Del
+
+# Name of a key on the keyboard (translation.cpp)
+en: Home
+context: key
+to: Home
+
+# Name of a key on the keyboard (translation.cpp)
+en: End
+context: key
+to: End
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgUp
+context: key
+to: PgUp
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgDown
+context: key
+to: PgDown
+
+# Name of a key on the keyboard (translation.cpp)
+en: Left
+context: key
+to: ←
+
+# Name of a key on the keyboard (translation.cpp)
+en: Right
+context: key
+to: →
+
+# Name of a key on the keyboard (translation.cpp)
+en: Up
+context: key
+to: ↑
+
+# Name of a key on the keyboard (translation.cpp)
+en: Down
+context: key
+to: ↓
+
+# Error message (uploader.cpp)
+en: The upload program could not be started.
+to: アップロードプログラムを起動できませんでした。
+
+# Error message (uploader.cpp)
+en: The upload program took too long.
+to: アップロードプログラムに時間がかかりすぎました。
+
+# Error message (uploader.cpp)
+en: The upload program failed.
+to: アップロードプログラムが失敗しました。
+
+# Error message (uploader.cpp)
+en: The upload program printed no address.
+to: アップロードプログラムがアドレスを出力しませんでした。
+
+# Error message (uploader.cpp)
+en: Choose an upload program in the preferences first.
+to: 先に設定でアップロードプログラムを選択してください。
+
+# Read aloud by screen readers (viewer.cpp); Title of a window (viewer.cpp)
+en: Picture
+to: 画像
+
+# Button (viewer.cpp)
+en: Zoom out (-)
+to: 縮小 (-)
+
+# Button (viewer.cpp)
+en: Zoom in (+)
+to: 拡大 (+)
+
+# Button that makes the picture fit in the window (viewer.cpp)
+en: Fit
+to: 合わせる
+
+# Button (viewer.cpp)
+en: Fit in the window (0)
+to: ウインドウに合わせる (0)
+
+# Button (viewer.cpp)
+en: Actual size (1)
+to: 実際のサイズ (1)
+
+# Button (viewer.cpp)
+en: Copy as an image
+to: 画像としてコピー
+
+# Button (viewer.cpp)
+en: Save as PNG…
+to: PNGとして保存…
+
+# Button (viewer.cpp)
+en: Save as PNG
+to: PNGとして保存
+
+# Button (viewer.cpp)
+en: Save as SVG…
+to: SVGとして保存…
+
+# Button (viewer.cpp)
+en: Save as SVG
+to: SVGとして保存
+
+# Zoom of a picture in percent (viewer.cpp); Zoom of the page in percent (window.cpp)
+en: %1%
+to: %1%
+
+# Title of a file dialog (viewer.cpp); Warning in a dialog (viewer.cpp)
+en: Save Diagram
+to: 図を保存
+
+# Warning in a dialog (viewer.cpp)
+en: The picture could not be saved.
+to: 画像を保存できませんでした。
+
+# Sidebar, search or word count (window.cpp)
+en: %n word(s)
+other: %n語
+
+# Sidebar, search or word count (window.cpp)
+en: %n character(s)
+other: %n文字
+
+# Sidebar, search or word count (window.cpp)
+en: %n line(s)
+other: %n行
+
+# Sidebar, search or word count (window.cpp)
+en: %n minute(s)
+other: %n分
+
+# Tooltip (window.cpp)
+en: Document statistics
+to: 書類の統計情報
+
+# Tooltip of a button (window.cpp)
+en: Toggle sidebar
+to: サイドバーの表示を切り替える
+
+# Tooltip of a button (window.cpp)
+en: Source code mode
+to: ソースコードモード
+
+# Tooltip of a button (window.cpp)
+en: Document menu
+to: 書類メニュー
+
+# Hint in an empty field (window.cpp)
+en: Search file names
+to: ファイル名を検索
+
+# Read aloud by screen readers (window.cpp)
+en: Open and recent files
+to: 開いているファイルと最近使ったファイル
+
+# Sidebar, search or word count (window.cpp)
+en: File tree
+to: ファイルツリー
+
+# Sidebar, search or word count (window.cpp)
+en: Search files
+to: ファイルを検索
+
+# Tooltip of a button (window.cpp)
+en: New document
+to: 新規書類
+
+# Hint in an empty field (window.cpp)
+en: Find
+to: 検索
+
+# Tooltip (window.cpp)
+en: Regular expression. Replacements can use \\1 or $1 for a group.
+to: 正規表現。置換後の文字列では、\\1または$1でグループを使えます。
+
+# Tooltip of a button (window.cpp)
+en: Previous
+to: 前へ
+
+# Tooltip of a button (window.cpp)
+en: Next
+to: 次へ
+
+# Hint in an empty field (window.cpp)
+en: Replace with
+to: 置換後の文字列
+
+# Sidebar, search or word count (window.cpp)
+en: Replace All
+to: すべて置換
+
+# Sidebar, search or word count (window.cpp)
+en: Replace
+to: 置換
+
+# Hint in an empty field (window.cpp)
+en: Filter files
+to: ファイルを絞り込む
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: OPENED FILES
+to: 開いているファイル
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: SEARCH
+to: 検索
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: FILES
+to: ファイル
+
+# Sidebar, search or word count (window.cpp)
+en: In Selection
+to: 選択範囲
+
+# Sidebar, search or word count (window.cpp)
+en: The expression needs too much work here.
+to: この正規表現はここでの処理が重すぎます。
+
+# Sidebar, search or word count (window.cpp)
+en: Skipped lines over %1 characters.
+to: %1文字を超える行を省きました。
+
+# Sidebar, search or word count (window.cpp)
+en: Invalid
+to: 無効
+
+# Sidebar, search or word count (window.cpp)
+en: Too complex
+to: 複雑すぎます
+
+# Sidebar, search or word count (window.cpp)
+en: No Results
+to: 結果なし

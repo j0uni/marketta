@@ -1,0 +1,2489 @@
+# The texts of Marketta. tools/translations.py update writes this file.
+# Only the lines one: and other: are written by hand.
+
+# Menu (appearance.cpp)
+en: &Themes
+
+# Menu command (appearance.cpp)
+en: Follow System Theme
+
+# Menu (appearance.cpp)
+en: Light
+context: themes
+
+# Menu (appearance.cpp)
+en: Dark
+context: themes
+
+# Menu (blockmenu.cpp)
+en: Block
+
+# Menu command (blockmenu.cpp)
+en: Duplicate Block
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph Before
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph After
+
+# Menu command (blockmenu.cpp)
+en: Move Block Up
+
+# Menu command (blockmenu.cpp)
+en: Move Block Down
+
+# Menu (blockmenu.cpp)
+en: Turn Into
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Paragraph
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Heading %1
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Quote
+
+# Menu command (blockmenu.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Code Block
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Math Block
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: HTML Block
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Unordered List
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Ordered List
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Task List
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Markdown
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as HTML Code
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Rich Text
+
+# Menu command (blockmenu.cpp)
+en: Delete Block
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Cut
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp); Button (viewer.cpp)
+en: Copy
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Paste
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as Markdown
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as HTML Code
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp); Context menu of a text field (translation.cpp)
+en: Select All
+
+# Context menu (blockmenu.cpp)
+en: Look Up
+
+# Hint in an empty field (commands.cpp)
+en: Run a command
+
+# Title of a window (commands.cpp)
+en: Keyboard Shortcuts
+
+# Hint in an empty field (commands.cpp)
+en: Filter commands or shortcuts
+
+# List of shortcuts (commands.cpp)
+en: Command
+
+# List of shortcuts (commands.cpp)
+en: Shortcut
+
+# Button (commands.cpp)
+en: Assign
+
+# Button (commands.cpp)
+en: Remove
+
+# Button (commands.cpp)
+en: Use Default
+
+# Question in a dialog (commands.cpp)
+en: Shortcut in use
+
+# Question in a dialog (commands.cpp)
+en: %1 belongs to “%2”. Remove it there and use it here?
+
+# Hint in an empty field (commands.cpp)
+en: Open a note by name
+
+# Message in place of a diagram (diagrams.cpp)
+en: This chart is longer than 50,000 characters.
+
+# Message in place of a diagram (diagramsource.cpp, mermaid.cpp)
+en: Line %1 · %2
+
+# Message in place of a diagram (diagramsource.cpp); Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Flowchart
+
+# Message in place of a diagram (diagramsource.cpp)
+en: Sequence diagram
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this is not a symbol or a connection.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this kind of symbol is not supported.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this connection is not supported.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not defined.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not supported here.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(yes) or %1(no).
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(path1).
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this line style is not supported.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: connect at least two symbols with ->.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: a note spans two different actors.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this statement is not supported.
+
+# Message in place of a diagram (diagramsource.cpp)
+en: add a line such as A->B: Hello.
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Rename…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp)
+en: Move To…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Copy Path
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Show in File Manager
+
+# Menu command (documents.cpp); Context menu of a tab (tabs.cpp)
+en: Show in Sidebar
+
+# Menu command (documents.cpp)
+en: Reopen with Encoding…
+
+# Menu command (documents.cpp)
+en: Save with Encoding…
+
+# Menu command (documents.cpp)
+en: Import…
+
+# Menu (documents.cpp)
+en: Convert with Pandoc
+
+# Menu (documents.cpp)
+en: Sort Files
+
+# File menu, statistics or progress (documents.cpp)
+en: By Name
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Created
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Modified
+
+# Menu command (documents.cpp)
+en: Descending
+
+# Menu command (documents.cpp)
+en: Show Tab Bar
+
+# Menu command (documents.cpp)
+en: Expand Outline
+
+# Menu command (documents.cpp)
+en: Collapse Outline
+
+# Menu command (documents.cpp)
+en: Outline on the Right
+
+# Error message (documents.cpp)
+en: This note is not in the folders of this window.
+
+# Dialog (documents.cpp); Context menu (foldertree.cpp)
+en: Rename
+
+# Dialog (documents.cpp, foldertree.cpp); Choice in the preferences (preferencewindow.cpp)
+en: Name
+
+# Title of a file dialog (documents.cpp, foldertree.cpp)
+en: Move to folder
+
+# Error message (documents.cpp)
+en: This note has no file yet.
+
+# File menu, statistics or progress (documents.cpp)
+en: In use
+
+# Hint in an empty field (documents.cpp)
+en: Save with encoding
+
+# Hint in an empty field (documents.cpp)
+en: Reopen with encoding
+
+# Question in a dialog (documents.cpp)
+en: Reopen document
+
+# Question in a dialog (documents.cpp)
+en: Reopen %1 and lose the changes that are not saved?
+
+# Error message (documents.cpp)
+en: This encoding has no code for some of the characters in the note.
+
+# Title of a file dialog (documents.cpp)
+en: Import document
+
+# Title of a file dialog (documents.cpp)
+en: Documents
+
+# File menu, statistics or progress (documents.cpp)
+en: Importing %1…
+
+# Title of a file dialog (documents.cpp)
+en: Convert to %1
+
+# Error message (documents.cpp)
+en: Choose a different file for the conversion.
+
+# Error message (documents.cpp)
+en: The conversion could not be prepared.
+
+# File menu, statistics or progress (documents.cpp)
+en: Converting to %1…
+
+# Error message (documents.cpp)
+en: Pandoc did not write a document.
+
+# File menu, statistics or progress (documents.cpp)
+en: %n paragraph(s)
+one: %n paragraph
+other: %n paragraphs
+
+# File menu, statistics or progress (documents.cpp)
+en: %n character(s) without spaces
+one: %n character without spaces
+other: %n characters without spaces
+
+# File menu, statistics or progress (documents.cpp)
+en: Created %1
+
+# File menu, statistics or progress (documents.cpp)
+en: Modified %1
+
+# Hint in an empty field (editing.cpp)
+en: Insert an emoji
+
+# Read aloud by screen readers (editor.cpp)
+en: Markdown editor
+
+# Text (editor.cpp); Context menu (foldertree.cpp); Message about changes that are not saved (session.cpp)
+en: Untitled
+
+# Kind of text encoding, as in "Western (Windows-1252)" (encodings.cpp)
+en: Western
+
+# Kind of text encoding (encodings.cpp)
+en: Central European
+
+# Kind of text encoding (encodings.cpp)
+en: Cyrillic
+
+# Kind of text encoding (encodings.cpp)
+en: Greek
+
+# Kind of text encoding (encodings.cpp)
+en: Turkish
+
+# Kind of text encoding (encodings.cpp)
+en: Hebrew
+
+# Kind of text encoding (encodings.cpp)
+en: Arabic
+
+# Kind of text encoding (encodings.cpp)
+en: Baltic
+
+# Kind of text encoding (encodings.cpp)
+en: South European
+
+# Kind of text encoding (encodings.cpp)
+en: Nordic
+
+# Kind of text encoding (encodings.cpp)
+en: Simplified Chinese
+
+# Kind of text encoding (encodings.cpp)
+en: Traditional Chinese
+
+# Kind of text encoding (encodings.cpp)
+en: Japanese
+
+# Kind of text encoding (encodings.cpp)
+en: Korean
+
+# Text encoding with a byte order mark (encodings.cpp)
+en: UTF-8 with BOM
+
+# Export options (exportdialog.cpp)
+en: %1 mm
+
+# Title of a window (exportdialog.cpp)
+en: Export Options
+
+# Tab in a dialog (exportdialog.cpp)
+en: Page
+
+# Tab in a dialog (exportdialog.cpp)
+en: Style
+
+# Tab in a dialog (exportdialog.cpp)
+en: Content
+
+# Tab in a dialog (exportdialog.cpp)
+en: Header and Footer
+
+# Choice in a list (exportdialog.cpp)
+en: Automatic
+context: paper
+
+# Choice in a list (exportdialog.cpp)
+en: Custom
+context: paper
+
+# Label of a field (exportdialog.cpp)
+en: Paper
+
+# Label of a field (exportdialog.cpp)
+en: Width and height
+
+# Choice in a list (exportdialog.cpp)
+en: Portrait
+
+# Choice in a list (exportdialog.cpp)
+en: Landscape
+
+# Label of a field (exportdialog.cpp)
+en: Orientation
+
+# Label of a field (exportdialog.cpp)
+en: Left and right margin
+
+# Between the fields for two margins (exportdialog.cpp); Label of a field (exportdialog.cpp)
+en: and
+
+# Label of a field (exportdialog.cpp)
+en: Top and bottom margin
+
+# Label of a field (exportdialog.cpp)
+en: For PDF files and prints. Automatic is A4 in PDF files and the paper of the printer in prints.
+
+# Choice in a list (exportdialog.cpp)
+en: Standard
+context: theme
+
+# Choice in a list (exportdialog.cpp)
+en: Missing: %1
+
+# Label of a field (exportdialog.cpp); Page of the preferences (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: Theme
+
+# Check box (exportdialog.cpp)
+en: Use another font
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Font
+
+# Export options (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: %1 px
+
+# Export options (exportdialog.cpp)
+en: From theme
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Text size
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Line height
+
+# Label of a field (exportdialog.cpp)
+en: Standard uses the colors of the editor in HTML files. Your own themes are CSS files in the export themes folder.
+
+# Label of a field (exportdialog.cpp)
+en: Title of this note
+
+# Check box (exportdialog.cpp)
+en: Number headings
+
+# Check box (exportdialog.cpp)
+en: Show front matter
+
+# Check box (exportdialog.cpp)
+en: Add a table of contents
+
+# Label of a field (exportdialog.cpp)
+en: Heading of the table
+
+# Tooltip (exportdialog.cpp)
+en: Leaves out headings below this level
+
+# Label of a field (exportdialog.cpp)
+en: Heading levels
+
+# Label of a field (exportdialog.cpp)
+en: The table of contents goes where the note has [TOC], or to its beginning.
+
+# Export options (exportdialog.cpp)
+en: Header
+
+# Export options (exportdialog.cpp)
+en: Header left
+
+# Export options (exportdialog.cpp)
+en: Header center
+
+# Export options (exportdialog.cpp)
+en: Header right
+
+# Export options (exportdialog.cpp)
+en: Footer
+
+# Export options (exportdialog.cpp)
+en: Footer left
+
+# Export options (exportdialog.cpp)
+en: Footer center
+
+# Export options (exportdialog.cpp)
+en: Footer right
+
+# Choice in a list (exportdialog.cpp)
+en: None
+context: header or footer
+
+# Choice in a list (exportdialog.cpp)
+en: One cell
+
+# Choice in a list (exportdialog.cpp)
+en: Three cells
+
+# Label of a field (exportdialog.cpp)
+en: {page}, {pages}, {title} and {date} are filled in. For PDF files and prints.
+
+# Error message (exportdialog.cpp)
+en: The export theme %1 cannot be read. Choose another one in File › Export › Export Options.
+
+# Error message (exportdialog.cpp)
+en: Could not open the folder %1
+
+# Export options (exporting.cpp)
+en: US Letter
+
+# Export options (exporting.cpp)
+en: US Legal
+
+# Export options (exporting.cpp)
+en: Tabloid
+
+# Export options (exporting.cpp)
+en: Reduce the margins or choose a larger page.
+
+# Error message (fileactions.cpp)
+en: Choose a name without slashes.
+
+# Error message (fileactions.cpp)
+en: “%1” already exists there.
+
+# Error message (fileactions.cpp)
+en: The folder could not be moved.
+
+# Error message (fileactions.cpp)
+en: A link could not be copied.
+
+# Error message (fileactions.cpp)
+en: The folder could not be created.
+
+# Error message (fileactions.cpp)
+en: Choose a folder.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be moved into itself.
+
+# Error message (fileactions.cpp)
+en: “%1” does not exist anymore.
+
+# Error message (fileactions.cpp)
+en: A folder cannot be copied into itself.
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy %2
+
+# Error message (fileactions.cpp)
+en: This could not be moved to the Trash.
+
+# Read aloud by screen readers (files.cpp)
+en: Table size grid
+
+# Text (files.cpp)
+en: All files
+
+# Title of a file dialog (files.cpp)
+en: Open document
+
+# Title of a file dialog (files.cpp)
+en: Add folder
+
+# Title of a file dialog (files.cpp); Tooltip (files.cpp); Tooltip of a button (window.cpp)
+en: Open folder
+
+# Error message (files.cpp)
+en: This folder is unavailable.
+
+# Text (files.cpp); Menu command (menus.cpp)
+en: Open Folder…
+
+# Text (files.cpp)
+en: %n folder(s)
+one: %n folder
+other: %n folders
+
+# Menu command (files.cpp)
+en: Clear Menu
+
+# Question in a dialog (files.cpp)
+en: Open external link
+
+# Question in a dialog (files.cpp)
+en: Open in the default application?\n%1
+
+# Error message (files.cpp)
+en: Could not open the link.
+
+# Title of a file dialog (files.cpp)
+en: Save document
+
+# Error message (files.cpp)
+en: This document is already open in another tab.
+
+# Warning in a dialog (files.cpp)
+en: File changed
+
+# Warning in a dialog (files.cpp)
+en: This file changed on disk or was moved. Overwrite it with the editor contents?
+
+# Question in a dialog (files.cpp)
+en: Change encoding
+
+# Question in a dialog (files.cpp)
+en: The encoding of this file has no code for some of the characters you added. Save the file as UTF-8?
+
+# Error message (files.cpp)
+en: Could not encode the illustration.
+
+# Question in a dialog (files.cpp)
+en: Save sample picture
+
+# Question in a dialog (files.cpp)
+en: Save the illustration beside this document as coastal-trail.png?
+
+# Error message (files.cpp)
+en: Could not save the illustration.
+
+# Question in a dialog (files.cpp)
+en: Unsaved document
+
+# Question in a dialog (files.cpp)
+en: Save changes to %1?
+
+# Progress (files.cpp)
+en: Drawing diagrams…
+
+# Progress (files.cpp, mediatools.cpp, pandoc.cpp); Button in dialogs (translation.cpp)
+en: Cancel
+
+# Text (files.cpp)
+en: Custom Style Sheet
+
+# Text (files.cpp)
+en: Styled exports use your style sheet.
+
+# Button (files.cpp)
+en: Choose Another…
+
+# Button (files.cpp)
+en: Stop Using It
+
+# Title of a file dialog (files.cpp)
+en: Choose a style sheet
+
+# Error message (files.cpp)
+en: Choose a style sheet of at most 256 KB.
+
+# Title of a file dialog (files.cpp); Menu (menus.cpp)
+en: Export
+
+# Error message (files.cpp)
+en: Choose a different file for the export.
+
+# Error message (files.cpp)
+en: The PDF page size or margins could not be applied.
+
+# Error message (files.cpp)
+en: The PDF could not be made.
+
+# Error message (files.cpp)
+en: The PDF could not be saved.
+
+# Error message (files.cpp)
+en: The document could not be printed.
+
+# Dialog (files.cpp)
+en: Insert link
+
+# Dialog (files.cpp)
+en: Address or #heading
+
+# Title of a window (files.cpp)
+en: Insert table
+
+# Label of a field (files.cpp)
+en: Columns
+
+# Label of a field (files.cpp)
+en: Body rows
+
+# Read aloud by screen readers (foldertree.cpp)
+en: Folder tree
+
+# Context menu (foldertree.cpp)
+en: New Note…
+
+# Context menu (foldertree.cpp)
+en: New Note
+
+# Context menu (foldertree.cpp)
+en: New Folder…
+
+# Context menu (foldertree.cpp)
+en: New Folder
+
+# Context menu (foldertree.cpp)
+en: New folder
+
+# Context menu (foldertree.cpp)
+en: Move to Trash
+
+# Context menu (foldertree.cpp)
+en: Remove Folder From Window
+
+# Error message (images.cpp)
+en: Choose an image folder inside the folder of the note.
+
+# Error message (images.cpp)
+en: The image could not be saved beside the note.
+
+# Error message (images.cpp)
+en: Paste an image of at most 48 megapixels and 32 MiB.
+
+# Error message (images.cpp)
+en: Choose an image of at most 32 MiB.
+
+# Error message (images.cpp)
+en: An image could not be saved beside the note.
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: View
+context: button at an image or diagram
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Image
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Diagram
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit
+context: button at an image or diagram
+
+# Tool or menu at an image or diagram (mediatools.cpp); Title of a window (mediatools.cpp)
+en: Edit Image
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit Diagram
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: No Alignment
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Left
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Center
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Right
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Upload Image
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove
+context: button at an image or diagram
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Remove Image
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove Diagram
+
+# Tooltip (mediatools.cpp)
+en: Drag to resize
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the right
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the left
+
+# Progress (mediatools.cpp)
+en: Uploading the picture…
+
+# Error message (mediatools.cpp)
+en: Put the cursor on a line that holds only an image, or in a diagram.
+
+# Error message (mediatools.cpp)
+en: This diagram has no picture yet.
+
+# Error message (mediatools.cpp)
+en: This image is not available.
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Image
+
+# Button (mediatools.cpp); Preferences (preferencewindow.cpp)
+en: Choose…
+
+# Label of a field (mediatools.cpp); Read aloud by screen readers (popups.cpp)
+en: Address
+
+# Tooltip (mediatools.cpp)
+en: Read aloud, and shown when the image is missing
+
+# Label of a field (mediatools.cpp)
+en: Alternative text
+
+# Label of a field (mediatools.cpp)
+en: Title
+
+# Title of a file dialog (mediatools.cpp)
+en: Choose Image
+
+# Title of a file dialog (mediatools.cpp, menus.cpp); Page of the preferences (preferencewindow.cpp)
+en: Images
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed.
+
+# Error message (mediatools.cpp)
+en: The note is read-only now. The image is at\n%1
+
+# Error message (mediatools.cpp)
+en: The note links the local file.
+
+# Error message (mediatools.cpp)
+en: The image is stored beside the note.
+
+# Error message (mediatools.cpp)
+en: Only an image from this computer can be uploaded.
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed. Its address is\n%1
+
+# Menu (menus.cpp)
+en: &File
+
+# Menu command (menus.cpp)
+en: New
+
+# Menu command (menus.cpp)
+en: New Window
+
+# Menu command (menus.cpp)
+en: Open…
+
+# Menu command (menus.cpp)
+en: Open Quickly…
+
+# Menu command (menus.cpp)
+en: Add Folder to Window…
+
+# Menu (menus.cpp)
+en: Open Recent
+
+# Menu command (menus.cpp)
+en: Clear Recent
+
+# Menu command (menus.cpp); Button in dialogs (translation.cpp)
+en: Save
+
+# Menu command (menus.cpp)
+en: Save As…
+
+# Menu command (menus.cpp)
+en: Save All
+
+# Menu command (menus.cpp)
+en: Auto Save
+
+# Menu command (menus.cpp)
+en: Auto Save Delay…
+
+# Dialog (menus.cpp)
+en: Auto Save Delay
+
+# Dialog (menus.cpp)
+en: Seconds from the last change
+
+# Text (menus.cpp)
+en: Restore Windows at Startup
+
+# Menu command (menus.cpp)
+en: Make Default for Markdown Files
+
+# Menu command (menus.cpp)
+en: PDF…
+
+# Menu command (menus.cpp)
+en: HTML…
+
+# Menu command (menus.cpp)
+en: HTML Without Styles…
+
+# Menu command (menus.cpp)
+en: Plain Text…
+
+# Menu command (menus.cpp)
+en: Export Options…
+
+# Menu command (menus.cpp)
+en: Custom Style Sheet…
+
+# Menu command (menus.cpp)
+en: Open Export Themes Folder
+
+# Menu command (menus.cpp)
+en: Print…
+
+# Menu command (menus.cpp)
+en: Preferences…
+
+# Menu command (menus.cpp); Context menu of a tab (tabs.cpp); Button in dialogs (translation.cpp); Tooltip of a button (window.cpp)
+en: Close
+
+# Menu command (menus.cpp)
+en: Quit
+
+# Menu (menus.cpp)
+en: &Edit
+
+# Menu command (menus.cpp)
+en: Undo
+
+# Menu command (menus.cpp)
+en: Redo
+
+# Menu command (menus.cpp)
+en: Paste as Plain Text
+
+# Menu command (menus.cpp)
+en: Copy as Plain Text
+
+# Menu command (menus.cpp)
+en: Select Word
+
+# Menu command (menus.cpp)
+en: Select Line
+
+# Menu command (menus.cpp)
+en: Find…
+
+# Menu command (menus.cpp)
+en: Find and Replace…
+
+# Menu command (menus.cpp)
+en: Find Next
+
+# Menu command (menus.cpp)
+en: Find Previous
+
+# Menu command (menus.cpp)
+en: Search Files
+
+# Menu command (menus.cpp)
+en: Check Spelling
+
+# Menu command (menus.cpp)
+en: Windows Line Endings
+
+# Menu command (menus.cpp)
+en: Insert Final New Line on Save
+
+# Menu (menus.cpp)
+en: &Paragraph
+
+# Menu command (menus.cpp)
+en: Decrease Heading Level
+
+# Menu command (menus.cpp)
+en: Increase Heading Level
+
+# Menu (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table
+
+# Menu command (menus.cpp)
+en: Insert Table…
+
+# Menu command (menus.cpp)
+en: Add Row Above
+
+# Menu command (menus.cpp)
+en: Add Row Below
+
+# Menu command (menus.cpp)
+en: Remove Row
+
+# Menu command (menus.cpp)
+en: Add Column Before
+
+# Menu command (menus.cpp)
+en: Add Column After
+
+# Menu command (menus.cpp)
+en: Remove Column
+
+# Menu command (menus.cpp)
+en: Move Row Up
+
+# Menu command (menus.cpp)
+en: Move Row Down
+
+# Menu command (menus.cpp)
+en: Move Column Left
+
+# Menu command (menus.cpp)
+en: Move Column Right
+
+# Menu (menus.cpp)
+en: List
+
+# Menu command (menus.cpp)
+en: Loose List Item
+
+# Menu command (menus.cpp)
+en: Toggle Task Status
+
+# Menu command (menus.cpp)
+en: Indent
+
+# Menu command (menus.cpp)
+en: Outdent
+
+# Menu (menus.cpp)
+en: Alert
+
+# Menu command (menus.cpp)
+en: Code Fences
+
+# Menu (menus.cpp)
+en: Mermaid Diagram
+
+# Menu command (menus.cpp)
+en: Sequence Diagram
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Pie Chart
+
+# Menu command (menus.cpp)
+en: Bar Chart
+
+# Menu command (menus.cpp)
+en: Line Chart
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Gantt Chart
+
+# Menu command (menus.cpp)
+en: Mind Map
+
+# Menu command (menus.cpp)
+en: State Diagram
+
+# Menu command (menus.cpp)
+en: Class Diagram
+
+# Menu command (menus.cpp)
+en: Entity Relationship Diagram
+
+# Menu (menus.cpp)
+en: Other Diagram
+
+# Menu command (menus.cpp)
+en: Flowchart (flowchart.js)
+
+# Menu command (menus.cpp)
+en: Sequence (js-sequence-diagrams)
+
+# Menu command (menus.cpp)
+en: Vega-Lite Chart
+
+# Menu command (menus.cpp)
+en: Footnote
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Front Matter
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Horizontal Line
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table of Contents
+
+# Menu (menus.cpp)
+en: F&ormat
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strong
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Emphasis
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Underline
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strike
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Highlight
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp); Group in the preferences (preferencewindow.cpp)
+en: Code
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Inline Math
+
+# Menu command (menus.cpp)
+en: Keyboard
+
+# Menu command (menus.cpp)
+en: Superscript
+
+# Menu command (menus.cpp)
+en: Subscript
+
+# Menu command (menus.cpp)
+en: Hyperlink…
+
+# Menu command (menus.cpp)
+en: Insert Image…
+
+# Title of a file dialog (menus.cpp)
+en: Insert image
+
+# Menu command (menus.cpp)
+en: Edit Image…
+
+# Menu command (menus.cpp)
+en: Reload Images
+
+# Text (menus.cpp)
+en: Copy Images Into Image Folder
+
+# Tooltip (menus.cpp)
+en: Copies images you drop or insert. Pasted images are always stored.
+
+# Menu command (menus.cpp)
+en: Image Folder…
+
+# Dialog (menus.cpp)
+en: Image Folder
+
+# Dialog (menus.cpp)
+en: Folder beside the note. ${filename} stands for the name of the note.
+
+# Error message (menus.cpp); Preferences (preferencewindow.cpp)
+en: Choose a folder inside the folder of the note.
+
+# Menu command (menus.cpp)
+en: Emoji…
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Clear Format
+
+# Menu (menus.cpp)
+en: &View
+
+# Menu command (menus.cpp)
+en: Command Palette…
+
+# Menu command (menus.cpp)
+en: Toggle Sidebar
+
+# Menu command (menus.cpp); Read aloud by screen readers (window.cpp); Sidebar, search or word count (window.cpp)
+en: Outline
+
+# Menu command (menus.cpp); Group in the preferences (preferencewindow.cpp); Sidebar, search or word count (window.cpp)
+en: Files
+
+# Menu command (menus.cpp)
+en: File Tree
+
+# Menu command (menus.cpp)
+en: Word Count
+
+# Menu command (menus.cpp)
+en: Always Show Word Count
+
+# Menu command (menus.cpp)
+en: Reading Speed…
+
+# Dialog (menus.cpp)
+en: Reading Speed
+
+# Dialog (menus.cpp)
+en: Words per minute
+
+# Menu command (menus.cpp)
+en: Fold Section
+
+# Menu command (menus.cpp)
+en: Fold All Sections
+
+# Menu command (menus.cpp)
+en: Unfold All Sections
+
+# Menu command (menus.cpp)
+en: Source Code Mode
+
+# Menu command (menus.cpp)
+en: Focus Mode
+
+# Menu command (menus.cpp)
+en: Typewriter Mode
+
+# Menu command (menus.cpp)
+en: Read Only
+
+# Menu command (menus.cpp)
+en: Zoom In
+
+# Menu command (menus.cpp)
+en: Zoom Out
+
+# Menu command (menus.cpp); Button (viewer.cpp)
+en: Actual Size
+
+# Menu command (menus.cpp)
+en: Full Screen
+
+# Menu (menus.cpp)
+en: &Help
+
+# Menu command (menus.cpp)
+en: Example Document
+
+# Menu command (menus.cpp)
+en: Keyboard Shortcuts…
+
+# Menu command (menus.cpp)
+en: Writing Guide
+
+# Text in a dialog (menus.cpp)
+en: Writing with Markdown
+
+# Text in a dialog (menus.cpp)
+en: Start a heading with # and a space. Wrap text in ** for bold or * for emphasis. Use - [ ] for a task, > for a quote and three backticks for code.\n\nClick a table cell to edit it. Use Tab and Shift+Tab to move between cells. Click a picture to edit its source. Use Command-click on a link to follow it. Choose View > Source Code Mode to see the Markdown text.\n\nFor more actions, use the Paragraph and Format menus. Open a folder to browse your notes.
+
+# Menu command (menus.cpp); Text in a dialog (menus.cpp)
+en: About Marketta
+
+# Text in a dialog (menus.cpp)
+en: Marketta 1.0\nA local Markdown editor built with Qt 6.\nOpen source under the MIT license.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the diagram syntax.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the mark, the encoding and the other parts of the chart.
+
+# Message in place of a diagram (mermaid.cpp)
+en: External data and images are not loaded. Put the data in the chart.
+
+# Message in place of a diagram (mermaid.cpp)
+en: A chart is a JSON object with a mark and an encoding.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Line %1 · Check the JSON: %2.
+
+# Message in place of a diagram (mermaid.cpp)
+en: syntax error
+
+# Message in place of a diagram (mermaid.cpp)
+en: Cannot start the Mermaid renderer.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Unable to draw this chart. Try a simpler diagram.
+
+# Message in place of a diagram (mermaid.cpp)
+en: Mermaid pictures require macOS.
+
+# Message in place of a diagram (mermaid.cpp)
+en: The pictures in this note are too large to preview.
+
+# Message in place of a diagram (mermaid_mac.mm)
+en: Could not draw this chart.
+
+# Error message (mermaid_mac.mm)
+en: Cannot open the local diagram renderer.
+
+# Error message (mermaid_mac.mm)
+en: Unknown diagram theme.
+
+# Error message (mermaid_mac.mm)
+en: Unknown kind of diagram.
+
+# Error message (mermaid_mac.mm)
+en: Check the length of the diagram.
+
+# Error message (mermaid_mac.mm)
+en: Could not draw this diagram.
+
+# Error message (mermaid_mac.mm)
+en: Use a smaller diagram without embedded images or external links.
+
+# Error message (mermaid_mac.mm)
+en: Could not make a picture of this diagram.
+
+# Error message (model.cpp)
+en: Choose a local text document.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 8 MiB.
+
+# Error message (model.cpp)
+en: The file cannot be read in this encoding without losing text.
+
+# Error message (model.cpp)
+en: This file is not a text document. Its contents have been left untouched.
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 250,000 line breaks.
+
+# Kind of alert, a colored quote (model.cpp)
+en: Note
+context: alert
+
+# Kind of alert, a colored quote (model.cpp)
+en: Tip
+context: alert
+
+# Kind of alert, a colored quote (model.cpp)
+en: Important
+context: alert
+
+# Kind of alert, a colored quote (model.cpp)
+en: Warning
+context: alert
+
+# Kind of alert, a colored quote (model.cpp)
+en: Caution
+context: alert
+
+# Error message (network.cpp)
+en: The server sent the request somewhere else.
+
+# Error message (network.cpp)
+en: The server did not answer.
+
+# Error message (network.cpp)
+en: The server answered with error %1.
+
+# Error message (network.cpp)
+en: The server took too long to answer.
+
+# Error message (network.cpp)
+en: The picture is too large.
+
+# Error message (network.cpp)
+en: This build has no network support.
+
+# Error message (network.cpp)
+en: Check the server address and the length.
+
+# Error message (network.cpp)
+en: The server sent no picture.
+
+# Title of a window (openwith.cpp); Text in a dialog (openwith.cpp)
+en: Markdown files
+
+# Text (openwith.cpp)
+en: Open Markdown files with Marketta?
+
+# Text (openwith.cpp)
+en: A double click on a .md file will then open it here. You can also do this later with File > Make Default for Markdown Files.
+
+# Button (openwith.cpp)
+en: Use Marketta
+
+# Button (openwith.cpp, session.cpp)
+en: Not Now
+
+# Error message (openwith.cpp)
+en: The app for Markdown files did not change. In Finder, select a .md file, choose File > Get Info, and set the app under Open with.
+
+# Text in a dialog (openwith.cpp)
+en: Markdown files now open with Marketta.
+
+# Title of the sidebar, in capitals where the language has them (outline.cpp, window.cpp)
+en: OUTLINE
+
+# Tooltip of a button (outline.cpp)
+en: Close outline
+
+# Menu command (outline.cpp)
+en: Expand All
+
+# Menu command (outline.cpp)
+en: Collapse All
+
+# Error message (pandoc.cpp)
+en: The converted note exceeds the limit of 8 MiB.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not convert this document.
+
+# Error message (pandoc.cpp)
+en: Pandoc could not be started.
+
+# Read aloud by screen readers (picker.cpp)
+en: Results
+
+# Read aloud by screen readers (popups.cpp)
+en: Suggestions
+
+# Tooltip in the format bar (popups.cpp)
+en: Link
+
+# Tooltip in the format bar (popups.cpp)
+en: Text Color
+
+# Tooltip in the format bar (popups.cpp)
+en: Background Color
+
+# Tooltip in the format bar (popups.cpp)
+en: Red
+
+# Tooltip in the format bar (popups.cpp)
+en: Orange
+
+# Tooltip in the format bar (popups.cpp)
+en: Yellow
+
+# Tooltip in the format bar (popups.cpp)
+en: Green
+
+# Tooltip in the format bar (popups.cpp)
+en: Blue
+
+# Tooltip in the format bar (popups.cpp)
+en: Purple
+
+# Tooltip in the format bar (popups.cpp)
+en: Pink
+
+# Tooltip in the format bar (popups.cpp)
+en: Gray
+
+# Tooltip in the format bar (popups.cpp)
+en: No Color
+
+# Button (popups.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Open
+
+# Button (popups.cpp)
+en: Edit
+
+# Button (popups.cpp)
+en: Remove Link
+
+# Tooltip (popups.cpp)
+en: Block. Click for a menu, drag to move.
+
+# Tooltip (popups.cpp)
+en: Table row. Click for a menu, drag to move.
+
+# Tooltip (popups.cpp)
+en: Table column. Click for a menu, drag to move.
+
+# Read aloud by screen readers (popups.cpp)
+en: Block handle
+
+# Read aloud by screen readers (popups.cpp)
+en: Table row handle
+
+# Read aloud by screen readers (popups.cpp)
+en: Table column handle
+
+# Preferences (preferencewindow.cpp)
+en: Use a width such as 80ch, 900px or 70%.
+
+# Preferences (preferencewindow.cpp)
+en: Use an address that begins with https:// or http://.
+
+# Preferences (preferencewindow.cpp)
+en: This folder does not exist.
+
+# Preferences (preferencewindow.cpp)
+en: This is not a program. Use its full path.
+
+# Title of a window (preferencewindow.cpp)
+en: Preferences
+
+# Hint in an empty field (preferencewindow.cpp); Read aloud by screen readers (preferencewindow.cpp)
+en: Search settings
+
+# Read aloud by screen readers (preferencewindow.cpp)
+en: Pages
+
+# Preferences (preferencewindow.cpp)
+en: No setting matches your search.
+
+# Button (preferencewindow.cpp)
+en: Restore Defaults…
+
+# Question in a dialog (preferencewindow.cpp); Button in dialogs (translation.cpp)
+en: Restore Defaults
+
+# Question in a dialog (preferencewindow.cpp)
+en: Set everything in this window back to its default? Your theme, shortcuts and notes stay as they are.
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a folder
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a program
+
+# Hint in an empty field (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: None
+
+# Page of the preferences (preferencewindow.cpp)
+en: General
+
+# Group in the preferences (preferencewindow.cpp)
+en: Saving
+
+# Preferences (preferencewindow.cpp)
+en: Save automatically
+
+# Preferences (preferencewindow.cpp)
+en: Saves notes that already have a file. New notes need one save by you first.
+
+# Preferences (preferencewindow.cpp)
+en: Save after
+
+# Preferences (preferencewindow.cpp)
+en: %1 s
+
+# Preferences (preferencewindow.cpp)
+en: Time without changes before a note is saved.
+
+# Group in the preferences (preferencewindow.cpp)
+en: Startup
+
+# Preferences (preferencewindow.cpp)
+en: At startup
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Restore the last windows and tabs
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open the last folder
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open a certain folder
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Start with an empty note
+
+# Preferences (preferencewindow.cpp)
+en: Folder
+
+# Preferences (preferencewindow.cpp)
+en: No folder
+
+# Group in the preferences (preferencewindow.cpp)
+en: Opening files
+
+# Preferences (preferencewindow.cpp)
+en: Open notes for
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Editing
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Reading only
+
+# Preferences (preferencewindow.cpp)
+en: Open files in a new window
+
+# Preferences (preferencewindow.cpp)
+en: Open folders in a new window
+
+# Preferences (preferencewindow.cpp)
+en: Preview files from the sidebar in one tab
+
+# Preferences (preferencewindow.cpp)
+en: The tab stays open once you edit the note or double-click the file.
+
+# Preferences (preferencewindow.cpp)
+en: Show the tab bar
+
+# Group in the preferences (preferencewindow.cpp)
+en: Sidebar
+
+# Preferences (preferencewindow.cpp)
+en: Show open files above the folders
+
+# Preferences (preferencewindow.cpp)
+en: Show the current note in the file tree
+
+# Preferences (preferencewindow.cpp)
+en: Sort files by
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date created
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date changed
+
+# Preferences (preferencewindow.cpp)
+en: Sort in descending order
+
+# Preferences (preferencewindow.cpp)
+en: Hide in file tree
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns, separated by commas. For example: build, *.tmp
+
+# Label before a choice of "Left" or "Right" (preferencewindow.cpp)
+en: Outline on the
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Left
+context: side
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Right
+context: side
+
+# Preferences (preferencewindow.cpp)
+en: Wrap long headings in the outline
+
+# Group in the preferences (preferencewindow.cpp)
+en: Other
+
+# Preferences (preferencewindow.cpp)
+en: Reading speed
+
+# Preferences (preferencewindow.cpp)
+en: %1 words per minute
+
+# Preferences (preferencewindow.cpp)
+en: System language
+
+# Preferences (preferencewindow.cpp)
+en: Language
+
+# Preferences (preferencewindow.cpp)
+en: The window uses it when Marketta starts again.
+
+# Preferences (preferencewindow.cpp)
+en: Show Pandoc import and export
+
+# Preferences (preferencewindow.cpp)
+en: Needs the Pandoc program on this computer.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Editor
+
+# Group in the preferences (preferencewindow.cpp)
+en: Text
+
+# Preferences (preferencewindow.cpp)
+en: Font of the theme
+
+# Preferences (preferencewindow.cpp)
+en: Line width
+
+# Preferences (preferencewindow.cpp)
+en: Automatic
+context: line width
+
+# Preferences (preferencewindow.cpp)
+en: For example 80ch for 80 characters, 900px or 70%.
+
+# Preferences (preferencewindow.cpp)
+en: Write from right to left
+
+# Preferences (preferencewindow.cpp)
+en: Code blocks keep their direction.
+
+# Preferences (preferencewindow.cpp)
+en: Hide the scroll bar
+
+# Preferences (preferencewindow.cpp)
+en: Code font
+
+# Preferences (preferencewindow.cpp)
+en: Usual code font
+
+# Preferences (preferencewindow.cpp)
+en: Code size
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers beside code blocks
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers in source code mode
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines at the start and end of code blocks
+
+# Group in the preferences (preferencewindow.cpp)
+en: Typing
+
+# Preferences (preferencewindow.cpp)
+en: Tab width
+
+# Preferences (preferencewindow.cpp)
+en: %1 spaces
+
+# Preferences (preferencewindow.cpp)
+en: The Tab key inserts this many spaces. List items always move by two.
+
+# Preferences (preferencewindow.cpp)
+en: Close brackets
+
+# Preferences (preferencewindow.cpp)
+en: Close quotes
+
+# Preferences (preferencewindow.cpp)
+en: Close Markdown marks such as * and `
+
+# Preferences (preferencewindow.cpp)
+en: Offer blocks to insert after typing /
+
+# Preferences (preferencewindow.cpp)
+en: Show formatting buttons over selected text
+
+# Preferences (preferencewindow.cpp)
+en: Check related tasks together
+
+# Preferences (preferencewindow.cpp)
+en: Encoding of new notes
+
+# Preferences (preferencewindow.cpp)
+en: Detect the encoding of files
+
+# Preferences (preferencewindow.cpp)
+en: Line endings of new notes
+
+# Choice in the preferences (preferencewindow.cpp)
+en: LF (macOS and Linux)
+
+# Choice in the preferences (preferencewindow.cpp)
+en: CRLF (Windows)
+
+# Preferences (preferencewindow.cpp)
+en: End of file
+
+# Preferences (preferencewindow.cpp)
+en: Keep as typed
+
+# Preferences (preferencewindow.cpp)
+en: End with one new line
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines
+
+# Page of the preferences (preferencewindow.cpp)
+en: Markdown
+
+# Group in the preferences (preferencewindow.cpp)
+en: Writing
+
+# Preferences (preferencewindow.cpp)
+en: Bullets
+
+# Choice in the preferences (preferencewindow.cpp)
+en: - Item
+
+# Choice in the preferences (preferencewindow.cpp)
+en: * Item
+
+# Choice in the preferences (preferencewindow.cpp)
+en: + Item
+
+# Preferences (preferencewindow.cpp)
+en: Numbers
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1. Item
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1) Item
+
+# Preferences (preferencewindow.cpp)
+en: Headings
+
+# Choice in the preferences (preferencewindow.cpp)
+en: # Heading
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Underlined, for levels 1 and 2
+
+# Preferences (preferencewindow.cpp)
+en: Front matter
+
+# Choice in the preferences (preferencewindow.cpp)
+en: YAML between ---
+
+# Choice in the preferences (preferencewindow.cpp)
+en: TOML between +++
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between ;;;
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between braces
+
+# Preferences (preferencewindow.cpp)
+en: Put an empty line between new list items
+
+# Group in the preferences (preferencewindow.cpp)
+en: Syntax
+
+# Preferences (preferencewindow.cpp)
+en: Superscript x^2^ and subscript H~2~O
+
+# Preferences (preferencewindow.cpp)
+en: Footnotes [^1]
+
+# Preferences (preferencewindow.cpp)
+en: Highlight ==text==
+
+# Preferences (preferencewindow.cpp)
+en: Alerts > [!NOTE]
+
+# Preferences (preferencewindow.cpp)
+en: Show HTML as formatted text
+
+# Preferences (preferencewindow.cpp)
+en: Emphasis next to Chinese, Japanese and Korean punctuation
+
+# Preferences (preferencewindow.cpp)
+en: Show a single line break as a space
+
+# Preferences (preferencewindow.cpp)
+en: The line break stays in the file.
+
+# Preferences (preferencewindow.cpp)
+en: Letters and Roman numerals in lists
+
+# Preferences (preferencewindow.cpp)
+en: Changes {+added+} and [-removed-]
+
+# Preferences (preferencewindow.cpp)
+en: Quotes between >>> lines
+
+# Group in the preferences (preferencewindow.cpp)
+en: Math
+
+# Preferences (preferencewindow.cpp)
+en: Between dollar signs $x$
+
+# Preferences (preferencewindow.cpp)
+en: As on GitHub $`x`$ and ```math
+
+# Preferences (preferencewindow.cpp)
+en: Between \\( and \\)
+
+# Preferences (preferencewindow.cpp)
+en: Escaped brackets such as \\[TODO\\] then become formulas.
+
+# Preferences (preferencewindow.cpp)
+en: Between \\\\( and \\\\)
+
+# Group in the preferences (preferencewindow.cpp)
+en: Diagrams
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in light themes
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in dark themes
+
+# Preferences (preferencewindow.cpp)
+en: PlantUML server
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: the text of your PlantUML diagrams is sent to this server, which draws them. Leave it empty to send nothing.
+
+# Preferences (preferencewindow.cpp)
+en: Follow the light and dark mode of the system
+
+# Preferences (preferencewindow.cpp)
+en: In light mode
+
+# Preferences (preferencewindow.cpp)
+en: In dark mode
+
+# Preferences (preferencewindow.cpp)
+en: When you add an image
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Link to the file where it is
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Copy it to the image folder
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Upload it
+
+# Preferences (preferencewindow.cpp)
+en: Images you paste are always stored, since they have no file.
+
+# Preferences (preferencewindow.cpp)
+en: Image folder
+
+# Preferences (preferencewindow.cpp)
+en: A folder beside the note. ${filename} stands for the name of the note.
+
+# Preferences (preferencewindow.cpp)
+en: Upload program
+
+# Preferences (preferencewindow.cpp)
+en: Path of PicGo
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: this program sends your images to the service it is set up for. Others may be able to see them there. Marketta runs it only to upload images you add.
+
+# Preferences (preferencewindow.cpp)
+en: Load images from the web
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: opening a note then contacts the servers of its images. They learn your network address and when you read the note.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Search
+
+# Label of a field: files that the search skips (preferencewindow.cpp)
+en: Skip
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns of files and folders, separated by commas.
+
+# Preferences (preferencewindow.cpp)
+en: Largest file
+
+# Preferences (preferencewindow.cpp)
+en: %1 MB
+
+# Preferences (preferencewindow.cpp)
+en: Search hidden files and folders
+
+# Preferences (preferencewindow.cpp)
+en: Search files that .gitignore excludes
+
+# Preferences (preferencewindow.cpp)
+en: Follow symbolic links
+
+# Page of the preferences (preferencewindow.cpp)
+en: Spelling
+
+# Preferences (preferencewindow.cpp)
+en: Check spelling while you type
+
+# Preferences (preferencewindow.cpp)
+en: Uses the checker and the dictionaries of macOS. Right-click a marked word for suggestions.
+
+# Preferences (preferencewindow.cpp)
+en: Not available on this system.
+
+# Page of the preferences (preferencewindow.cpp)
+en: Shortcuts
+
+# Button (preferencewindow.cpp)
+en: Edit Shortcuts…
+
+# Preferences (preferencewindow.cpp)
+en: Keyboard shortcuts
+
+# Preferences (preferencewindow.cpp)
+en: Change the keys of any command, or give keys to a command without them.
+
+# Read aloud by screen readers (searchpane.cpp); Hint in an empty field (searchpane.cpp)
+en: Search files and contents
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Match case
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Words
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Whole words only
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Regex
+
+# Search in files (searchpane.cpp)
+en: Regular expression
+
+# Read aloud by screen readers (searchpane.cpp)
+en: Search results
+
+# Search in files (searchpane.cpp)
+en: Invalid pattern: %1
+
+# Search in files (searchpane.cpp)
+en: Searching…
+
+# Number of search results. %1 is "3 files" (searchpane.cpp)
+en: %n match(es) in %1
+one: %n match in %1
+other: %n matches in %1
+
+# Goes into "5 matches in %1" (searchpane.cpp)
+en: %n file(s)
+one: %n file
+other: %n files
+
+# Search in files (searchpane.cpp)
+en: Searching… %1
+
+# Search in files (searchpane.cpp)
+en: No results
+
+# Search in files (searchpane.cpp)
+en: There are more. Search for something more specific to see the rest.
+
+# Search in files (searchpane.cpp)
+en: The pattern is too complex for %n file(s).
+one: The pattern is too complex for %n file.
+other: The pattern is too complex for %n files.
+
+# Search in files (searchpane.cpp)
+en: Skipped the text of %n large file(s).
+one: Skipped the text of %n large file.
+other: Skipped the text of %n large files.
+
+# Search in files (searchpane.cpp)
+en: Could not read %n file(s).
+one: Could not read %n file.
+other: Could not read %n files.
+
+# Search in files (searchpane.cpp)
+en: Skipped very long lines in %n file(s).
+one: Skipped very long lines in %n file.
+other: Skipped very long lines in %n files.
+
+# Last line of a list of notes (session.cpp)
+en: and %n more
+one: and %n more
+other: and %n more
+
+# Title of a window (session.cpp)
+en: Recover documents
+
+# Message about changes that are not saved (session.cpp)
+en: Marketta closed before these changes were saved.
+
+# Button (session.cpp)
+en: Recover
+
+# Button (session.cpp)
+en: Delete Changes
+
+# Button (session.cpp)
+en: Reload From Disk
+
+# Button (session.cpp)
+en: Keep My Version
+
+# Message about changes that are not saved (session.cpp)
+en: This file was moved or deleted. Save to write it again.
+
+# Message about changes that are not saved (session.cpp)
+en: Another program changed this file. Your version has changes that are not saved.
+
+# Context menu of a misspelled word (spelling.cpp)
+en: No Suggestions
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Learn Spelling
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Ignore Spelling
+
+# Read aloud by screen readers (tabs.cpp); Tooltip (tabs.cpp)
+en: Close tab
+
+# Read aloud by screen readers (tabs.cpp)
+en: Opened files
+
+# Title of the sidebar, in capitals where the language has them (tabs.cpp, window.cpp)
+en: FOLDERS
+
+# Context menu of a tab (tabs.cpp)
+en: Close Others
+
+# Context menu of a tab (tabs.cpp)
+en: Close Saved
+
+# Context menu of a tab (tabs.cpp)
+en: Close All
+
+# Menu (tabs.cpp)
+en: &Window
+
+# Menu command (tabs.cpp)
+en: Minimize
+
+# Menu command: makes the window as large as the screen (tabs.cpp)
+en: Zoom
+
+# Menu command (tabs.cpp)
+en: Always on Top
+
+# Menu command (tabs.cpp)
+en: Bring All to Front
+
+# Menu command (tabs.cpp)
+en: Next Tab
+
+# Menu command (tabs.cpp)
+en: Previous Tab
+
+# Menu command (tabs.cpp)
+en: Move Tab Left
+
+# Menu command (tabs.cpp)
+en: Move Tab Right
+
+# Menu (tabs.cpp)
+en: Switch to Tab
+
+# Menu command (tabs.cpp)
+en: Tab %1
+
+# Menu command (tabs.cpp)
+en: Keep Tab Open
+
+# Menu command (tabs.cpp)
+en: Close Other Tabs
+
+# Menu command (tabs.cpp)
+en: Close Saved Tabs
+
+# Menu command (tabs.cpp)
+en: Close All Tabs
+
+# Text (textsearch.cpp)
+en: this expression does not work with whole words
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Alert: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Diagram: %1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Sequence
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: This footnote has no text yet.
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Go to Note
+
+# Button in dialogs (translation.cpp)
+en: OK
+
+# Button in dialogs: closes a note without saving it (translation.cpp)
+en: Discard
+
+# Button in dialogs on macOS: closes a note without saving it (translation.cpp)
+en: Don't Save
+
+# Button in dialogs (translation.cpp)
+en: &Yes
+
+# Button in dialogs (translation.cpp)
+en: &No
+
+# Context menu of a text field (translation.cpp)
+en: &Undo
+
+# Context menu of a text field (translation.cpp)
+en: &Redo
+
+# Context menu of a text field (translation.cpp)
+en: Cu&t
+
+# Context menu of a text field (translation.cpp)
+en: &Copy
+
+# Context menu of a text field (translation.cpp)
+en: &Paste
+
+# Context menu of a text field (translation.cpp)
+en: Delete
+
+# Context menu of a number field (translation.cpp)
+en: &Select All
+
+# Context menu of a number field: makes the number larger (translation.cpp)
+en: &Step up
+
+# Context menu of a number field: makes the number smaller (translation.cpp)
+en: Step &down
+
+# Hint in the field that records a keyboard shortcut (translation.cpp)
+en: Press shortcut
+
+# Tooltip of the cross on a tab (translation.cpp)
+en: Close Tab
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Left
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Right
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll here
+
+# Context menu of a scroll bar: go to the start of the text (translation.cpp)
+en: Top
+
+# Context menu of a scroll bar: go to the end of the text (translation.cpp)
+en: Bottom
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page up
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page down
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll up
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll down
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: About %1
+
+# Application menu of macOS (translation.cpp)
+en: Preferences...
+
+# Application menu of macOS (translation.cpp)
+en: Services
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Hide %1
+
+# Application menu of macOS (translation.cpp)
+en: Hide Others
+
+# Application menu of macOS (translation.cpp)
+en: Show All
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Quit %1
+
+# Error with a file (translation.cpp)
+en: Permission denied
+
+# Error with a file (translation.cpp)
+en: Too many open files
+
+# Error with a file (translation.cpp)
+en: No such file or directory
+
+# Error with a file (translation.cpp)
+en: No space left on device
+
+# Name of a key on the keyboard (translation.cpp)
+en: Ctrl
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Shift
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Alt
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Meta
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Space
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Tab
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Backspace
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Return
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Enter
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Del
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Home
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: End
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgUp
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgDown
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Left
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Right
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Up
+context: key
+
+# Name of a key on the keyboard (translation.cpp)
+en: Down
+context: key
+
+# Error message (uploader.cpp)
+en: The upload program could not be started.
+
+# Error message (uploader.cpp)
+en: The upload program took too long.
+
+# Error message (uploader.cpp)
+en: The upload program failed.
+
+# Error message (uploader.cpp)
+en: The upload program printed no address.
+
+# Error message (uploader.cpp)
+en: Choose an upload program in the preferences first.
+
+# Read aloud by screen readers (viewer.cpp); Title of a window (viewer.cpp)
+en: Picture
+
+# Button (viewer.cpp)
+en: Zoom out (-)
+
+# Button (viewer.cpp)
+en: Zoom in (+)
+
+# Button that makes the picture fit in the window (viewer.cpp)
+en: Fit
+
+# Button (viewer.cpp)
+en: Fit in the window (0)
+
+# Button (viewer.cpp)
+en: Actual size (1)
+
+# Button (viewer.cpp)
+en: Copy as an image
+
+# Button (viewer.cpp)
+en: Save as PNG…
+
+# Button (viewer.cpp)
+en: Save as PNG
+
+# Button (viewer.cpp)
+en: Save as SVG…
+
+# Button (viewer.cpp)
+en: Save as SVG
+
+# Zoom of a picture in percent (viewer.cpp); Zoom of the page in percent (window.cpp)
+en: %1%
+
+# Title of a file dialog (viewer.cpp); Warning in a dialog (viewer.cpp)
+en: Save Diagram
+
+# Warning in a dialog (viewer.cpp)
+en: The picture could not be saved.
+
+# Sidebar, search or word count (window.cpp)
+en: %n word(s)
+one: %n word
+other: %n words
+
+# Sidebar, search or word count (window.cpp)
+en: %n character(s)
+one: %n character
+other: %n characters
+
+# Sidebar, search or word count (window.cpp)
+en: %n line(s)
+one: %n line
+other: %n lines
+
+# Sidebar, search or word count (window.cpp)
+en: %n minute(s)
+one: %n minute
+other: %n minutes
+
+# Tooltip (window.cpp)
+en: Document statistics
+
+# Tooltip of a button (window.cpp)
+en: Toggle sidebar
+
+# Tooltip of a button (window.cpp)
+en: Source code mode
+
+# Tooltip of a button (window.cpp)
+en: Document menu
+
+# Hint in an empty field (window.cpp)
+en: Search file names
+
+# Read aloud by screen readers (window.cpp)
+en: Open and recent files
+
+# Sidebar, search or word count (window.cpp)
+en: File tree
+
+# Sidebar, search or word count (window.cpp)
+en: Search files
+
+# Tooltip of a button (window.cpp)
+en: New document
+
+# Hint in an empty field (window.cpp)
+en: Find
+
+# Tooltip (window.cpp)
+en: Regular expression. Replacements can use \\1 or $1 for a group.
+
+# Tooltip of a button (window.cpp)
+en: Previous
+
+# Tooltip of a button (window.cpp)
+en: Next
+
+# Hint in an empty field (window.cpp)
+en: Replace with
+
+# Sidebar, search or word count (window.cpp)
+en: Replace All
+
+# Sidebar, search or word count (window.cpp)
+en: Replace
+
+# Hint in an empty field (window.cpp)
+en: Filter files
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: OPENED FILES
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: SEARCH
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: FILES
+
+# Sidebar, search or word count (window.cpp)
+en: In Selection
+
+# Sidebar, search or word count (window.cpp)
+en: The expression needs too much work here.
+
+# Sidebar, search or word count (window.cpp)
+en: Skipped lines over %1 characters.
+
+# Sidebar, search or word count (window.cpp)
+en: Invalid
+
+# Sidebar, search or word count (window.cpp)
+en: Too complex
+
+# Sidebar, search or word count (window.cpp)
+en: No Results

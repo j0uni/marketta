@@ -1,0 +1,3268 @@
+# Marketta: zh-CN. See README.md in this folder.
+
+# Menu (appearance.cpp)
+en: &Themes
+to: 主题(&T)
+
+# Menu command (appearance.cpp)
+en: Follow System Theme
+to: 跟随系统主题
+
+# Menu (appearance.cpp)
+en: Light
+context: themes
+to: 浅色
+
+# Menu (appearance.cpp)
+en: Dark
+context: themes
+to: 深色
+
+# Menu (blockmenu.cpp)
+en: Block
+to: 块
+
+# Menu command (blockmenu.cpp)
+en: Duplicate Block
+to: 创建块副本
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph Before
+to: 在前面新建段落
+
+# Menu command (blockmenu.cpp)
+en: New Paragraph After
+to: 在后面新建段落
+
+# Menu command (blockmenu.cpp)
+en: Move Block Up
+to: 上移块
+
+# Menu command (blockmenu.cpp)
+en: Move Block Down
+to: 下移块
+
+# Menu (blockmenu.cpp)
+en: Turn Into
+to: 转换为
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Paragraph
+to: 段落
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Heading %1
+to: %1 级标题
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Quote
+to: 引用
+
+# Menu command (blockmenu.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Code Block
+to: 代码块
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Math Block
+to: 公式块
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: HTML Block
+to: HTML 块
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Unordered List
+to: 无序列表
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Ordered List
+to: 有序列表
+
+# Menu command (blockmenu.cpp, menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Task List
+to: 任务列表
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Markdown
+to: 将块复制为 Markdown
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as HTML Code
+to: 将块复制为 HTML 代码
+
+# Menu command (blockmenu.cpp)
+en: Copy Block as Rich Text
+to: 将块复制为富文本
+
+# Menu command (blockmenu.cpp)
+en: Delete Block
+to: 删除块
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Cut
+to: 剪切
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp); Button (viewer.cpp)
+en: Copy
+to: 复制
+
+# Context menu (blockmenu.cpp, foldertree.cpp); Menu command (menus.cpp)
+en: Paste
+to: 粘贴
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as Markdown
+to: 复制为 Markdown
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp)
+en: Copy as HTML Code
+to: 复制为 HTML 代码
+
+# Context menu (blockmenu.cpp); Menu command (menus.cpp); Context menu of a text field (translation.cpp)
+en: Select All
+to: 全选
+
+# Context menu (blockmenu.cpp)
+en: Look Up
+to: 查询
+
+# Hint in an empty field (commands.cpp)
+en: Run a command
+to: 运行命令
+
+# Title of a window (commands.cpp)
+en: Keyboard Shortcuts
+to: 键盘快捷键
+
+# Hint in an empty field (commands.cpp)
+en: Filter commands or shortcuts
+to: 筛选命令或快捷键
+
+# List of shortcuts (commands.cpp)
+en: Command
+to: 命令
+
+# List of shortcuts (commands.cpp)
+en: Shortcut
+to: 快捷键
+
+# Button (commands.cpp)
+en: Assign
+to: 指定
+
+# Button (commands.cpp)
+en: Remove
+to: 移除
+
+# Button (commands.cpp)
+en: Use Default
+to: 使用默认值
+
+# Question in a dialog (commands.cpp)
+en: Shortcut in use
+to: 快捷键已被使用
+
+# Question in a dialog (commands.cpp)
+en: %1 belongs to “%2”. Remove it there and use it here?
+to: %1 已用于“%2”。要从那里移除并用于此处吗？
+
+# Hint in an empty field (commands.cpp)
+en: Open a note by name
+to: 按名称打开笔记
+
+# Message in place of a diagram (diagrams.cpp)
+en: This chart is longer than 50,000 characters.
+to: 此图表超过 50,000 个字符。
+
+# Message in place of a diagram (diagramsource.cpp, mermaid.cpp)
+en: Line %1 · %2
+to: 第 %1 行 · %2
+
+# Message in place of a diagram (diagramsource.cpp); Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Flowchart
+to: 流程图
+
+# Message in place of a diagram (diagramsource.cpp)
+en: Sequence diagram
+to: 时序图
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this is not a symbol or a connection.
+to: 这不是符号或连接。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this kind of symbol is not supported.
+to: 不支持此类符号。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this connection is not supported.
+to: 不支持此连接。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not defined.
+to: %1 未定义。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: %1 is not supported here.
+to: 此处不支持 %1。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(yes) or %1(no).
+to: 请写成 %1(yes) 或 %1(no)。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: write %1(path1).
+to: 请写成 %1(path1)。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this line style is not supported.
+to: 不支持此线条样式。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: connect at least two symbols with ->.
+to: 请用 -> 连接至少两个符号。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: a note spans two different actors.
+to: 注释须跨越两个不同的参与者。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: this statement is not supported.
+to: 不支持此语句。
+
+# Message in place of a diagram (diagramsource.cpp)
+en: add a line such as A->B: Hello.
+to: 请添加一行，例如 A->B: 你好。
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Rename…
+to: 重命名…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp)
+en: Move To…
+to: 移动到…
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Copy Path
+to: 复制路径
+
+# Menu command (documents.cpp); Context menu (foldertree.cpp); Context menu of a tab (tabs.cpp)
+en: Show in File Manager
+to: 在文件管理器中显示
+
+# Menu command (documents.cpp); Context menu of a tab (tabs.cpp)
+en: Show in Sidebar
+to: 在边栏中显示
+
+# Menu command (documents.cpp)
+en: Reopen with Encoding…
+to: 用其他编码重新打开…
+
+# Menu command (documents.cpp)
+en: Save with Encoding…
+to: 用其他编码保存…
+
+# Menu command (documents.cpp)
+en: Import…
+to: 导入…
+
+# Menu (documents.cpp)
+en: Convert with Pandoc
+to: 用 Pandoc 转换
+
+# Menu (documents.cpp)
+en: Sort Files
+to: 文件排序
+
+# File menu, statistics or progress (documents.cpp)
+en: By Name
+to: 按名称
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Created
+to: 按创建日期
+
+# File menu, statistics or progress (documents.cpp)
+en: By Date Modified
+to: 按修改日期
+
+# Menu command (documents.cpp)
+en: Descending
+to: 降序
+
+# Menu command (documents.cpp)
+en: Show Tab Bar
+to: 显示标签页栏
+
+# Menu command (documents.cpp)
+en: Expand Outline
+to: 展开大纲
+
+# Menu command (documents.cpp)
+en: Collapse Outline
+to: 折叠大纲
+
+# Menu command (documents.cpp)
+en: Outline on the Right
+to: 大纲在右侧
+
+# Error message (documents.cpp)
+en: This note is not in the folders of this window.
+to: 此笔记不在本窗口的文件夹中。
+
+# Dialog (documents.cpp); Context menu (foldertree.cpp)
+en: Rename
+to: 重命名
+
+# Dialog (documents.cpp, foldertree.cpp); Choice in the preferences (preferencewindow.cpp)
+en: Name
+to: 名称
+
+# Title of a file dialog (documents.cpp, foldertree.cpp)
+en: Move to folder
+to: 移动到文件夹
+
+# Error message (documents.cpp)
+en: This note has no file yet.
+to: 此笔记还没有文件。
+
+# File menu, statistics or progress (documents.cpp)
+en: In use
+to: 使用中
+
+# Hint in an empty field (documents.cpp)
+en: Save with encoding
+to: 用其他编码保存
+
+# Hint in an empty field (documents.cpp)
+en: Reopen with encoding
+to: 用其他编码重新打开
+
+# Question in a dialog (documents.cpp)
+en: Reopen document
+to: 重新打开文档
+
+# Question in a dialog (documents.cpp)
+en: Reopen %1 and lose the changes that are not saved?
+to: 要重新打开 %1 并丢弃未保存的更改吗？
+
+# Error message (documents.cpp)
+en: This encoding has no code for some of the characters in the note.
+to: 此编码无法表示笔记中的某些字符。
+
+# Title of a file dialog (documents.cpp)
+en: Import document
+to: 导入文档
+
+# Title of a file dialog (documents.cpp)
+en: Documents
+to: 文档
+
+# File menu, statistics or progress (documents.cpp)
+en: Importing %1…
+to: 正在导入 %1…
+
+# Title of a file dialog (documents.cpp)
+en: Convert to %1
+to: 转换为 %1
+
+# Error message (documents.cpp)
+en: Choose a different file for the conversion.
+to: 请为转换结果选择其他文件。
+
+# Error message (documents.cpp)
+en: The conversion could not be prepared.
+to: 无法准备转换。
+
+# File menu, statistics or progress (documents.cpp)
+en: Converting to %1…
+to: 正在转换为 %1…
+
+# Error message (documents.cpp)
+en: Pandoc did not write a document.
+to: Pandoc 没有生成文档。
+
+# File menu, statistics or progress (documents.cpp)
+en: %n paragraph(s)
+other: %n 个段落
+
+# File menu, statistics or progress (documents.cpp)
+en: %n character(s) without spaces
+other: %n 个字符（不含空格）
+
+# File menu, statistics or progress (documents.cpp)
+en: Created %1
+to: 创建于 %1
+
+# File menu, statistics or progress (documents.cpp)
+en: Modified %1
+to: 修改于 %1
+
+# Hint in an empty field (editing.cpp)
+en: Insert an emoji
+to: 插入表情符号
+
+# Read aloud by screen readers (editor.cpp)
+en: Markdown editor
+to: Markdown 编辑器
+
+# Text (editor.cpp); Context menu (foldertree.cpp); Message about changes that are not saved (session.cpp)
+en: Untitled
+to: 未命名
+
+# Kind of text encoding, as in "Western (Windows-1252)" (encodings.cpp)
+en: Western
+to: 西欧
+
+# Kind of text encoding (encodings.cpp)
+en: Central European
+to: 中欧
+
+# Kind of text encoding (encodings.cpp)
+en: Cyrillic
+to: 西里尔文
+
+# Kind of text encoding (encodings.cpp)
+en: Greek
+to: 希腊文
+
+# Kind of text encoding (encodings.cpp)
+en: Turkish
+to: 土耳其文
+
+# Kind of text encoding (encodings.cpp)
+en: Hebrew
+to: 希伯来文
+
+# Kind of text encoding (encodings.cpp)
+en: Arabic
+to: 阿拉伯文
+
+# Kind of text encoding (encodings.cpp)
+en: Baltic
+to: 波罗的海
+
+# Kind of text encoding (encodings.cpp)
+en: South European
+to: 南欧
+
+# Kind of text encoding (encodings.cpp)
+en: Nordic
+to: 北欧
+
+# Kind of text encoding (encodings.cpp)
+en: Simplified Chinese
+to: 简体中文
+
+# Kind of text encoding (encodings.cpp)
+en: Traditional Chinese
+to: 繁体中文
+
+# Kind of text encoding (encodings.cpp)
+en: Japanese
+to: 日文
+
+# Kind of text encoding (encodings.cpp)
+en: Korean
+to: 韩文
+
+# Text encoding with a byte order mark (encodings.cpp)
+en: UTF-8 with BOM
+to: UTF-8（带 BOM）
+
+# Export options (exportdialog.cpp)
+en: %1 mm
+to: %1 毫米
+
+# Title of a window (exportdialog.cpp)
+en: Export Options
+to: 导出选项
+
+# Tab in a dialog (exportdialog.cpp)
+en: Page
+to: 页面
+
+# Tab in a dialog (exportdialog.cpp)
+en: Style
+to: 样式
+
+# Tab in a dialog (exportdialog.cpp)
+en: Content
+to: 内容
+
+# Tab in a dialog (exportdialog.cpp)
+en: Header and Footer
+to: 页眉和页脚
+
+# Choice in a list (exportdialog.cpp)
+en: Automatic
+context: paper
+to: 自动
+
+# Choice in a list (exportdialog.cpp)
+en: Custom
+context: paper
+to: 自定义
+
+# Label of a field (exportdialog.cpp)
+en: Paper
+to: 纸张
+
+# Label of a field (exportdialog.cpp)
+en: Width and height
+to: 宽度和高度
+
+# Choice in a list (exportdialog.cpp)
+en: Portrait
+to: 纵向
+
+# Choice in a list (exportdialog.cpp)
+en: Landscape
+to: 横向
+
+# Label of a field (exportdialog.cpp)
+en: Orientation
+to: 方向
+
+# Label of a field (exportdialog.cpp)
+en: Left and right margin
+to: 左右页边距
+
+# Between the fields for two margins (exportdialog.cpp); Label of a field (exportdialog.cpp)
+en: and
+to: 和
+
+# Label of a field (exportdialog.cpp)
+en: Top and bottom margin
+to: 上下页边距
+
+# Label of a field (exportdialog.cpp)
+en: For PDF files and prints. Automatic is A4 in PDF files and the paper of the printer in prints.
+to: 用于 PDF 文件和打印。“自动”在 PDF 文件中为 A4，打印时为打印机的纸张。
+
+# Choice in a list (exportdialog.cpp)
+en: Standard
+context: theme
+to: 标准
+
+# Choice in a list (exportdialog.cpp)
+en: Missing: %1
+to: 缺失：%1
+
+# Label of a field (exportdialog.cpp); Page of the preferences (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: Theme
+to: 主题
+
+# Check box (exportdialog.cpp)
+en: Use another font
+to: 使用其他字体
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Font
+to: 字体
+
+# Export options (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: %1 px
+to: %1 像素
+
+# Export options (exportdialog.cpp)
+en: From theme
+to: 由主题决定
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Text size
+to: 文字大小
+
+# Label of a field (exportdialog.cpp); Preferences (preferencewindow.cpp)
+en: Line height
+to: 行高
+
+# Label of a field (exportdialog.cpp)
+en: Standard uses the colors of the editor in HTML files. Your own themes are CSS files in the export themes folder.
+to: “标准”在 HTML 文件中使用编辑器的颜色。你自己的主题是导出主题文件夹中的 CSS 文件。
+
+# Label of a field (exportdialog.cpp)
+en: Title of this note
+to: 此笔记的标题
+
+# Check box (exportdialog.cpp)
+en: Number headings
+to: 为标题编号
+
+# Check box (exportdialog.cpp)
+en: Show front matter
+to: 显示 Front Matter
+
+# Check box (exportdialog.cpp)
+en: Add a table of contents
+to: 添加目录
+
+# Label of a field (exportdialog.cpp)
+en: Heading of the table
+to: 目录的标题
+
+# Tooltip (exportdialog.cpp)
+en: Leaves out headings below this level
+to: 不包含低于此级别的标题
+
+# Label of a field (exportdialog.cpp)
+en: Heading levels
+to: 标题级别
+
+# Label of a field (exportdialog.cpp)
+en: The table of contents goes where the note has [TOC], or to its beginning.
+to: 目录会放在笔记中 [TOC] 的位置；没有 [TOC] 时放在开头。
+
+# Export options (exportdialog.cpp)
+en: Header
+to: 页眉
+
+# Export options (exportdialog.cpp)
+en: Header left
+to: 页眉左侧
+
+# Export options (exportdialog.cpp)
+en: Header center
+to: 页眉中间
+
+# Export options (exportdialog.cpp)
+en: Header right
+to: 页眉右侧
+
+# Export options (exportdialog.cpp)
+en: Footer
+to: 页脚
+
+# Export options (exportdialog.cpp)
+en: Footer left
+to: 页脚左侧
+
+# Export options (exportdialog.cpp)
+en: Footer center
+to: 页脚中间
+
+# Export options (exportdialog.cpp)
+en: Footer right
+to: 页脚右侧
+
+# Choice in a list (exportdialog.cpp)
+en: None
+context: header or footer
+to: 无
+
+# Choice in a list (exportdialog.cpp)
+en: One cell
+to: 一栏
+
+# Choice in a list (exportdialog.cpp)
+en: Three cells
+to: 三栏
+
+# Label of a field (exportdialog.cpp)
+en: {page}, {pages}, {title} and {date} are filled in. For PDF files and prints.
+to: {page}、{pages}、{title} 和 {date} 会自动填入。用于 PDF 文件和打印。
+
+# Error message (exportdialog.cpp)
+en: The export theme %1 cannot be read. Choose another one in File › Export › Export Options.
+to: 无法读取导出主题 %1。请在“文件 › 导出 › 导出选项”中选择其他主题。
+
+# Error message (exportdialog.cpp)
+en: Could not open the folder %1
+to: 无法打开文件夹 %1
+
+# Export options (exporting.cpp)
+en: US Letter
+to: US Letter
+
+# Export options (exporting.cpp)
+en: US Legal
+to: US Legal
+
+# Export options (exporting.cpp)
+en: Tabloid
+to: Tabloid
+
+# Export options (exporting.cpp)
+en: Reduce the margins or choose a larger page.
+to: 请减小页边距或选择更大的页面。
+
+# Error message (fileactions.cpp)
+en: Choose a name without slashes.
+to: 名称中不能包含斜杠。
+
+# Error message (fileactions.cpp)
+en: “%1” already exists there.
+to: “%1”在该处已存在。
+
+# Error message (fileactions.cpp)
+en: The folder could not be moved.
+to: 无法移动文件夹。
+
+# Error message (fileactions.cpp)
+en: A link could not be copied.
+to: 无法复制某个链接。
+
+# Error message (fileactions.cpp)
+en: The folder could not be created.
+to: 无法创建文件夹。
+
+# Error message (fileactions.cpp)
+en: Choose a folder.
+to: 请选择一个文件夹。
+
+# Error message (fileactions.cpp)
+en: A folder cannot be moved into itself.
+to: 文件夹不能移动到自身内部。
+
+# Error message (fileactions.cpp)
+en: “%1” does not exist anymore.
+to: “%1”已不存在。
+
+# Error message (fileactions.cpp)
+en: A folder cannot be copied into itself.
+to: 文件夹不能复制到自身内部。
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy
+to: %1 副本
+
+# Name of a copied file. %1 is the name of the original (fileactions.cpp)
+en: %1 copy %2
+to: %1 副本 %2
+
+# Error message (fileactions.cpp)
+en: This could not be moved to the Trash.
+to: 无法移到废纸篓。
+
+# Read aloud by screen readers (files.cpp)
+en: Table size grid
+to: 表格大小网格
+
+# Text (files.cpp)
+en: All files
+to: 所有文件
+
+# Title of a file dialog (files.cpp)
+en: Open document
+to: 打开文档
+
+# Title of a file dialog (files.cpp)
+en: Add folder
+to: 添加文件夹
+
+# Title of a file dialog (files.cpp); Tooltip (files.cpp); Tooltip of a button (window.cpp)
+en: Open folder
+to: 打开文件夹
+
+# Error message (files.cpp)
+en: This folder is unavailable.
+to: 此文件夹不可用。
+
+# Text (files.cpp); Menu command (menus.cpp)
+en: Open Folder…
+to: 打开文件夹…
+
+# Text (files.cpp)
+en: %n folder(s)
+other: %n 个文件夹
+
+# Menu command (files.cpp)
+en: Clear Menu
+to: 清除菜单
+
+# Question in a dialog (files.cpp)
+en: Open external link
+to: 打开外部链接
+
+# Question in a dialog (files.cpp)
+en: Open in the default application?\n%1
+to: 要在默认应用中打开吗？\n%1
+
+# Error message (files.cpp)
+en: Could not open the link.
+to: 无法打开链接。
+
+# Title of a file dialog (files.cpp)
+en: Save document
+to: 保存文档
+
+# Error message (files.cpp)
+en: This document is already open in another tab.
+to: 此文档已在另一个标签页中打开。
+
+# Warning in a dialog (files.cpp)
+en: File changed
+to: 文件已更改
+
+# Warning in a dialog (files.cpp)
+en: This file changed on disk or was moved. Overwrite it with the editor contents?
+to: 此文件在磁盘上已更改或被移动。要用编辑器中的内容覆盖它吗？
+
+# Question in a dialog (files.cpp)
+en: Change encoding
+to: 更改编码
+
+# Question in a dialog (files.cpp)
+en: The encoding of this file has no code for some of the characters you added. Save the file as UTF-8?
+to: 此文件的编码无法表示你添加的某些字符。要将文件保存为 UTF-8 吗？
+
+# Error message (files.cpp)
+en: Could not encode the illustration.
+to: 无法对插图进行编码。
+
+# Question in a dialog (files.cpp)
+en: Save sample picture
+to: 保存示例图片
+
+# Question in a dialog (files.cpp)
+en: Save the illustration beside this document as coastal-trail.png?
+to: 要将插图保存在此文档旁边，命名为 coastal-trail.png 吗？
+
+# Error message (files.cpp)
+en: Could not save the illustration.
+to: 无法保存插图。
+
+# Question in a dialog (files.cpp)
+en: Unsaved document
+to: 未保存的文档
+
+# Question in a dialog (files.cpp)
+en: Save changes to %1?
+to: 要保存对 %1 的更改吗？
+
+# Progress (files.cpp)
+en: Drawing diagrams…
+to: 正在绘制图表…
+
+# Progress (files.cpp, mediatools.cpp, pandoc.cpp); Button in dialogs (translation.cpp)
+en: Cancel
+to: 取消
+
+# Text (files.cpp)
+en: Custom Style Sheet
+to: 自定义样式表
+
+# Text (files.cpp)
+en: Styled exports use your style sheet.
+to: 带样式的导出会使用你的样式表。
+
+# Button (files.cpp)
+en: Choose Another…
+to: 选择其他…
+
+# Button (files.cpp)
+en: Stop Using It
+to: 停止使用
+
+# Title of a file dialog (files.cpp)
+en: Choose a style sheet
+to: 选择样式表
+
+# Error message (files.cpp)
+en: Choose a style sheet of at most 256 KB.
+to: 请选择不超过 256 KB 的样式表。
+
+# Title of a file dialog (files.cpp); Menu (menus.cpp)
+en: Export
+to: 导出
+
+# Error message (files.cpp)
+en: Choose a different file for the export.
+to: 请为导出选择其他文件。
+
+# Error message (files.cpp)
+en: The PDF page size or margins could not be applied.
+to: 无法应用 PDF 的页面大小或页边距。
+
+# Error message (files.cpp)
+en: The PDF could not be made.
+to: 无法生成 PDF。
+
+# Error message (files.cpp)
+en: The PDF could not be saved.
+to: 无法保存 PDF。
+
+# Error message (files.cpp)
+en: The document could not be printed.
+to: 无法打印文档。
+
+# Dialog (files.cpp)
+en: Insert link
+to: 插入链接
+
+# Dialog (files.cpp)
+en: Address or #heading
+to: 地址或 #标题
+
+# Title of a window (files.cpp)
+en: Insert table
+to: 插入表格
+
+# Label of a field (files.cpp)
+en: Columns
+to: 列数
+
+# Label of a field (files.cpp)
+en: Body rows
+to: 正文行数
+
+# Read aloud by screen readers (foldertree.cpp)
+en: Folder tree
+to: 文件夹树
+
+# Context menu (foldertree.cpp)
+en: New Note…
+to: 新建笔记…
+
+# Context menu (foldertree.cpp)
+en: New Note
+to: 新建笔记
+
+# Context menu (foldertree.cpp)
+en: New Folder…
+to: 新建文件夹…
+
+# Context menu (foldertree.cpp)
+en: New Folder
+to: 新建文件夹
+
+# Context menu (foldertree.cpp)
+en: New folder
+to: 新建文件夹
+
+# Context menu (foldertree.cpp)
+en: Move to Trash
+to: 移到废纸篓
+
+# Context menu (foldertree.cpp)
+en: Remove Folder From Window
+to: 从窗口移除文件夹
+
+# Error message (images.cpp)
+en: Choose an image folder inside the folder of the note.
+to: 请选择笔记所在文件夹内的图片文件夹。
+
+# Error message (images.cpp)
+en: The image could not be saved beside the note.
+to: 无法将图片保存在笔记旁边。
+
+# Error message (images.cpp)
+en: Paste an image of at most 48 megapixels and 32 MiB.
+to: 请粘贴不超过 4800 万像素和 32 MiB 的图片。
+
+# Error message (images.cpp)
+en: Choose an image of at most 32 MiB.
+to: 请选择不超过 32 MiB 的图片。
+
+# Error message (images.cpp)
+en: An image could not be saved beside the note.
+to: 有一张图片无法保存在笔记旁边。
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: View
+context: button at an image or diagram
+to: 查看
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Image
+to: 查看图片
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: View Diagram
+to: 查看图表
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit
+context: button at an image or diagram
+to: 编辑
+
+# Tool or menu at an image or diagram (mediatools.cpp); Title of a window (mediatools.cpp)
+en: Edit Image
+to: 编辑图片
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Edit Diagram
+to: 编辑图表
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: No Alignment
+to: 不对齐
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Left
+to: 左对齐
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Center
+to: 居中对齐
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Align Right
+to: 右对齐
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Upload Image
+to: 上传图片
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove
+context: button at an image or diagram
+to: 移除
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu command (menus.cpp)
+en: Remove Image
+to: 移除图片
+
+# Tool or menu at an image or diagram (mediatools.cpp)
+en: Remove Diagram
+to: 移除图表
+
+# Tooltip (mediatools.cpp)
+en: Drag to resize
+to: 拖动以调整大小
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the right
+to: 从右侧调整大小
+
+# Read aloud by screen readers (mediatools.cpp)
+en: Resize from the left
+to: 从左侧调整大小
+
+# Progress (mediatools.cpp)
+en: Uploading the picture…
+to: 正在上传图片…
+
+# Error message (mediatools.cpp)
+en: Put the cursor on a line that holds only an image, or in a diagram.
+to: 请将光标放在只有一张图片的行上，或放在图表中。
+
+# Error message (mediatools.cpp)
+en: This diagram has no picture yet.
+to: 此图表还没有图片。
+
+# Error message (mediatools.cpp)
+en: This image is not available.
+to: 此图片不可用。
+
+# Tool or menu at an image or diagram (mediatools.cpp); Menu (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Image
+to: 图片
+
+# Button (mediatools.cpp); Preferences (preferencewindow.cpp)
+en: Choose…
+to: 选择…
+
+# Label of a field (mediatools.cpp); Read aloud by screen readers (popups.cpp)
+en: Address
+to: 地址
+
+# Tooltip (mediatools.cpp)
+en: Read aloud, and shown when the image is missing
+to: 供屏幕朗读，并在图片缺失时显示
+
+# Label of a field (mediatools.cpp)
+en: Alternative text
+to: 替代文本
+
+# Label of a field (mediatools.cpp)
+en: Title
+to: 标题
+
+# Title of a file dialog (mediatools.cpp)
+en: Choose Image
+to: 选择图片
+
+# Title of a file dialog (mediatools.cpp, menus.cpp); Page of the preferences (preferencewindow.cpp)
+en: Images
+to: 图片
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed.
+to: 此图片所在的行已更改。
+
+# Error message (mediatools.cpp)
+en: The note is read-only now. The image is at\n%1
+to: 笔记现在是只读的。图片位于\n%1
+
+# Error message (mediatools.cpp)
+en: The note links the local file.
+to: 笔记将链接到本地文件。
+
+# Error message (mediatools.cpp)
+en: The image is stored beside the note.
+to: 图片已存储在笔记旁边。
+
+# Error message (mediatools.cpp)
+en: Only an image from this computer can be uploaded.
+to: 只能上传这台电脑上的图片。
+
+# Error message (mediatools.cpp)
+en: The line of this image has changed. Its address is\n%1
+to: 此图片所在的行已更改。图片地址是\n%1
+
+# Menu (menus.cpp)
+en: &File
+to: 文件(&F)
+
+# Menu command (menus.cpp)
+en: New
+to: 新建
+
+# Menu command (menus.cpp)
+en: New Window
+to: 新建窗口
+
+# Menu command (menus.cpp)
+en: Open…
+to: 打开…
+
+# Menu command (menus.cpp)
+en: Open Quickly…
+to: 快速打开…
+
+# Menu command (menus.cpp)
+en: Add Folder to Window…
+to: 将文件夹添加到窗口…
+
+# Menu (menus.cpp)
+en: Open Recent
+to: 打开最近使用
+
+# Menu command (menus.cpp)
+en: Clear Recent
+to: 清除最近使用
+
+# Menu command (menus.cpp); Button in dialogs (translation.cpp)
+en: Save
+to: 保存
+
+# Menu command (menus.cpp)
+en: Save As…
+to: 另存为…
+
+# Menu command (menus.cpp)
+en: Save All
+to: 全部保存
+
+# Menu command (menus.cpp)
+en: Auto Save
+to: 自动保存
+
+# Menu command (menus.cpp)
+en: Auto Save Delay…
+to: 自动保存延迟…
+
+# Dialog (menus.cpp)
+en: Auto Save Delay
+to: 自动保存延迟
+
+# Dialog (menus.cpp)
+en: Seconds from the last change
+to: 最后一次更改后的秒数
+
+# Text (menus.cpp)
+en: Restore Windows at Startup
+to: 启动时恢复窗口
+
+# Menu command (menus.cpp)
+en: Make Default for Markdown Files
+to: 设为 Markdown 文件的默认应用
+
+# Menu command (menus.cpp)
+en: PDF…
+to: PDF…
+
+# Menu command (menus.cpp)
+en: HTML…
+to: HTML…
+
+# Menu command (menus.cpp)
+en: HTML Without Styles…
+to: 不带样式的 HTML…
+
+# Menu command (menus.cpp)
+en: Plain Text…
+to: 纯文本…
+
+# Menu command (menus.cpp)
+en: Export Options…
+to: 导出选项…
+
+# Menu command (menus.cpp)
+en: Custom Style Sheet…
+to: 自定义样式表…
+
+# Menu command (menus.cpp)
+en: Open Export Themes Folder
+to: 打开导出主题文件夹
+
+# Menu command (menus.cpp)
+en: Print…
+to: 打印…
+
+# Menu command (menus.cpp)
+en: Preferences…
+to: 设置…
+
+# Menu command (menus.cpp); Context menu of a tab (tabs.cpp); Button in dialogs (translation.cpp); Tooltip of a button (window.cpp)
+en: Close
+to: 关闭
+
+# Menu command (menus.cpp)
+en: Quit
+to: 退出
+
+# Menu (menus.cpp)
+en: &Edit
+to: 编辑(&E)
+
+# Menu command (menus.cpp)
+en: Undo
+to: 撤销
+
+# Menu command (menus.cpp)
+en: Redo
+to: 重做
+
+# Menu command (menus.cpp)
+en: Paste as Plain Text
+to: 粘贴为纯文本
+
+# Menu command (menus.cpp)
+en: Copy as Plain Text
+to: 复制为纯文本
+
+# Menu command (menus.cpp)
+en: Select Word
+to: 选择单词
+
+# Menu command (menus.cpp)
+en: Select Line
+to: 选择行
+
+# Menu command (menus.cpp)
+en: Find…
+to: 查找…
+
+# Menu command (menus.cpp)
+en: Find and Replace…
+to: 查找和替换…
+
+# Menu command (menus.cpp)
+en: Find Next
+to: 查找下一个
+
+# Menu command (menus.cpp)
+en: Find Previous
+to: 查找上一个
+
+# Menu command (menus.cpp)
+en: Search Files
+to: 搜索文件
+
+# Menu command (menus.cpp)
+en: Check Spelling
+to: 检查拼写
+
+# Menu command (menus.cpp)
+en: Windows Line Endings
+to: Windows 换行符
+
+# Menu command (menus.cpp)
+en: Insert Final New Line on Save
+to: 保存时在末尾插入换行符
+
+# Menu (menus.cpp)
+en: &Paragraph
+to: 段落(&P)
+
+# Menu command (menus.cpp)
+en: Decrease Heading Level
+to: 降低标题级别
+
+# Menu command (menus.cpp)
+en: Increase Heading Level
+to: 提升标题级别
+
+# Menu (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table
+to: 表格
+
+# Menu command (menus.cpp)
+en: Insert Table…
+to: 插入表格…
+
+# Menu command (menus.cpp)
+en: Add Row Above
+to: 在上方添加行
+
+# Menu command (menus.cpp)
+en: Add Row Below
+to: 在下方添加行
+
+# Menu command (menus.cpp)
+en: Remove Row
+to: 移除行
+
+# Menu command (menus.cpp)
+en: Add Column Before
+to: 在前面添加列
+
+# Menu command (menus.cpp)
+en: Add Column After
+to: 在后面添加列
+
+# Menu command (menus.cpp)
+en: Remove Column
+to: 移除列
+
+# Menu command (menus.cpp)
+en: Move Row Up
+to: 上移行
+
+# Menu command (menus.cpp)
+en: Move Row Down
+to: 下移行
+
+# Menu command (menus.cpp)
+en: Move Column Left
+to: 左移列
+
+# Menu command (menus.cpp)
+en: Move Column Right
+to: 右移列
+
+# Menu (menus.cpp)
+en: List
+to: 列表
+
+# Menu command (menus.cpp)
+en: Loose List Item
+to: 松散列表项
+
+# Menu command (menus.cpp)
+en: Toggle Task Status
+to: 切换任务状态
+
+# Menu command (menus.cpp)
+en: Indent
+to: 增加缩进
+
+# Menu command (menus.cpp)
+en: Outdent
+to: 减少缩进
+
+# Menu (menus.cpp)
+en: Alert
+to: 提示框
+
+# Menu command (menus.cpp)
+en: Code Fences
+to: 代码块
+
+# Menu (menus.cpp)
+en: Mermaid Diagram
+to: Mermaid 图表
+
+# Menu command (menus.cpp)
+en: Sequence Diagram
+to: 时序图
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Pie Chart
+to: 饼图
+
+# Menu command (menus.cpp)
+en: Bar Chart
+to: 柱状图
+
+# Menu command (menus.cpp)
+en: Line Chart
+to: 折线图
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Gantt Chart
+to: 甘特图
+
+# Menu command (menus.cpp)
+en: Mind Map
+to: 思维导图
+
+# Menu command (menus.cpp)
+en: State Diagram
+to: 状态图
+
+# Menu command (menus.cpp)
+en: Class Diagram
+to: 类图
+
+# Menu command (menus.cpp)
+en: Entity Relationship Diagram
+to: 实体关系图
+
+# Menu (menus.cpp)
+en: Other Diagram
+to: 其他图表
+
+# Menu command (menus.cpp)
+en: Flowchart (flowchart.js)
+to: 流程图 (flowchart.js)
+
+# Menu command (menus.cpp)
+en: Sequence (js-sequence-diagrams)
+to: 时序图 (js-sequence-diagrams)
+
+# Menu command (menus.cpp)
+en: Vega-Lite Chart
+to: Vega-Lite 图表
+
+# Menu command (menus.cpp)
+en: Footnote
+to: 脚注
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Front Matter
+to: Front Matter
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Horizontal Line
+to: 分隔线
+
+# Menu command (menus.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Table of Contents
+to: 目录
+
+# Menu (menus.cpp)
+en: F&ormat
+to: 格式(&O)
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strong
+to: 加粗
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Emphasis
+to: 斜体
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Underline
+to: 下划线
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Strike
+to: 删除线
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Highlight
+to: 高亮
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp); Group in the preferences (preferencewindow.cpp)
+en: Code
+to: 代码
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Inline Math
+to: 行内公式
+
+# Menu command (menus.cpp)
+en: Keyboard
+to: 键盘按键
+
+# Menu command (menus.cpp)
+en: Superscript
+to: 上标
+
+# Menu command (menus.cpp)
+en: Subscript
+to: 下标
+
+# Menu command (menus.cpp)
+en: Hyperlink…
+to: 超链接…
+
+# Menu command (menus.cpp)
+en: Insert Image…
+to: 插入图片…
+
+# Title of a file dialog (menus.cpp)
+en: Insert image
+to: 插入图片
+
+# Menu command (menus.cpp)
+en: Edit Image…
+to: 编辑图片…
+
+# Menu command (menus.cpp)
+en: Reload Images
+to: 重新加载图片
+
+# Text (menus.cpp)
+en: Copy Images Into Image Folder
+to: 将图片复制到图片文件夹
+
+# Tooltip (menus.cpp)
+en: Copies images you drop or insert. Pasted images are always stored.
+to: 复制你拖入或插入的图片。粘贴的图片始终会存储。
+
+# Menu command (menus.cpp)
+en: Image Folder…
+to: 图片文件夹…
+
+# Dialog (menus.cpp)
+en: Image Folder
+to: 图片文件夹
+
+# Dialog (menus.cpp)
+en: Folder beside the note. ${filename} stands for the name of the note.
+to: 笔记旁边的文件夹。${filename} 代表笔记的名称。
+
+# Error message (menus.cpp); Preferences (preferencewindow.cpp)
+en: Choose a folder inside the folder of the note.
+to: 请选择笔记所在文件夹内的文件夹。
+
+# Menu command (menus.cpp)
+en: Emoji…
+to: 表情符号…
+
+# Menu command (menus.cpp); Tooltip in the format bar (popups.cpp)
+en: Clear Format
+to: 清除格式
+
+# Menu (menus.cpp)
+en: &View
+to: 视图(&V)
+
+# Menu command (menus.cpp)
+en: Command Palette…
+to: 命令面板…
+
+# Menu command (menus.cpp)
+en: Toggle Sidebar
+to: 显示或隐藏边栏
+
+# Menu command (menus.cpp); Read aloud by screen readers (window.cpp); Sidebar, search or word count (window.cpp)
+en: Outline
+to: 大纲
+
+# Menu command (menus.cpp); Group in the preferences (preferencewindow.cpp); Sidebar, search or word count (window.cpp)
+en: Files
+to: 文件
+
+# Menu command (menus.cpp)
+en: File Tree
+to: 文件树
+
+# Menu command (menus.cpp)
+en: Word Count
+to: 字数统计
+
+# Menu command (menus.cpp)
+en: Always Show Word Count
+to: 始终显示字数统计
+
+# Menu command (menus.cpp)
+en: Reading Speed…
+to: 阅读速度…
+
+# Dialog (menus.cpp)
+en: Reading Speed
+to: 阅读速度
+
+# Dialog (menus.cpp)
+en: Words per minute
+to: 每分钟词数
+
+# Menu command (menus.cpp)
+en: Fold Section
+to: 折叠章节
+
+# Menu command (menus.cpp)
+en: Fold All Sections
+to: 折叠所有章节
+
+# Menu command (menus.cpp)
+en: Unfold All Sections
+to: 展开所有章节
+
+# Menu command (menus.cpp)
+en: Source Code Mode
+to: 源代码模式
+
+# Menu command (menus.cpp)
+en: Focus Mode
+to: 专注模式
+
+# Menu command (menus.cpp)
+en: Typewriter Mode
+to: 打字机模式
+
+# Menu command (menus.cpp)
+en: Read Only
+to: 只读
+
+# Menu command (menus.cpp)
+en: Zoom In
+to: 放大
+
+# Menu command (menus.cpp)
+en: Zoom Out
+to: 缩小
+
+# Menu command (menus.cpp); Button (viewer.cpp)
+en: Actual Size
+to: 实际大小
+
+# Menu command (menus.cpp)
+en: Full Screen
+to: 全屏
+
+# Menu (menus.cpp)
+en: &Help
+to: 帮助(&H)
+
+# Menu command (menus.cpp)
+en: Example Document
+to: 示例文档
+
+# Menu command (menus.cpp)
+en: Keyboard Shortcuts…
+to: 键盘快捷键…
+
+# Menu command (menus.cpp)
+en: Writing Guide
+to: 写作指南
+
+# Text in a dialog (menus.cpp)
+en: Writing with Markdown
+to: 用 Markdown 写作
+
+# Text in a dialog (menus.cpp)
+en: Start a heading with # and a space. Wrap text in ** for bold or * for emphasis. Use - [ ] for a task, > for a quote and three backticks for code.\n\nClick a table cell to edit it. Use Tab and Shift+Tab to move between cells. Click a picture to edit its source. Use Command-click on a link to follow it. Choose View > Source Code Mode to see the Markdown text.\n\nFor more actions, use the Paragraph and Format menus. Open a folder to browse your notes.
+to: 以 # 和一个空格开始标题。用 ** 包住文字表示加粗，用 * 表示斜体。用 - [ ] 表示任务，用 > 表示引用，用三个反引号表示代码。\n\n点击表格单元格即可编辑。用 Tab 和 Shift+Tab 在单元格之间移动。点击图片可编辑其源代码。按住 Command 点击链接可打开链接。选择“视图 > 源代码模式”可查看 Markdown 文本。\n\n更多操作请使用“段落”和“格式”菜单。打开文件夹即可浏览你的笔记。
+
+# Menu command (menus.cpp); Text in a dialog (menus.cpp)
+en: About Marketta
+to: 关于 Marketta
+
+# Text in a dialog (menus.cpp)
+en: Marketta 1.0\nA local Markdown editor built with Qt 6.\nOpen source under the MIT license.
+to: Marketta 1.0\n使用 Qt 6 构建的本地 Markdown 编辑器。\n以 MIT 许可证开源。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the diagram syntax.
+to: 请检查图表的语法。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Check the mark, the encoding and the other parts of the chart.
+to: 请检查图表的 mark、encoding 和其他部分。
+
+# Message in place of a diagram (mermaid.cpp)
+en: External data and images are not loaded. Put the data in the chart.
+to: 不会加载外部数据和图片。请将数据写在图表中。
+
+# Message in place of a diagram (mermaid.cpp)
+en: A chart is a JSON object with a mark and an encoding.
+to: 图表是包含 mark 和 encoding 的 JSON 对象。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Line %1 · Check the JSON: %2.
+to: 第 %1 行 · 请检查 JSON：%2。
+
+# Message in place of a diagram (mermaid.cpp)
+en: syntax error
+to: 语法错误
+
+# Message in place of a diagram (mermaid.cpp)
+en: Cannot start the Mermaid renderer.
+to: 无法启动 Mermaid 渲染器。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Unable to draw this chart. Try a simpler diagram.
+to: 无法绘制此图表。请尝试更简单的图表。
+
+# Message in place of a diagram (mermaid.cpp)
+en: Mermaid pictures require macOS.
+to: Mermaid 图片需要 macOS。
+
+# Message in place of a diagram (mermaid.cpp)
+en: The pictures in this note are too large to preview.
+to: 此笔记中的图片太大，无法预览。
+
+# Message in place of a diagram (mermaid_mac.mm)
+en: Could not draw this chart.
+to: 无法绘制此图表。
+
+# Error message (mermaid_mac.mm)
+en: Cannot open the local diagram renderer.
+to: 无法打开本地图表渲染器。
+
+# Error message (mermaid_mac.mm)
+en: Unknown diagram theme.
+to: 未知的图表主题。
+
+# Error message (mermaid_mac.mm)
+en: Unknown kind of diagram.
+to: 未知的图表类型。
+
+# Error message (mermaid_mac.mm)
+en: Check the length of the diagram.
+to: 请检查图表的长度。
+
+# Error message (mermaid_mac.mm)
+en: Could not draw this diagram.
+to: 无法绘制此图表。
+
+# Error message (mermaid_mac.mm)
+en: Use a smaller diagram without embedded images or external links.
+to: 请使用较小的图表，且不要包含嵌入图片或外部链接。
+
+# Error message (mermaid_mac.mm)
+en: Could not make a picture of this diagram.
+to: 无法生成此图表的图片。
+
+# Error message (model.cpp)
+en: Choose a local text document.
+to: 请选择本地文本文档。
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 8 MiB.
+to: 此文档超过了 8 MiB 的上限。
+
+# Error message (model.cpp)
+en: The file cannot be read in this encoding without losing text.
+to: 用此编码读取文件会丢失文本。
+
+# Error message (model.cpp)
+en: This file is not a text document. Its contents have been left untouched.
+to: 此文件不是文本文档。其内容未作任何改动。
+
+# Error message (model.cpp)
+en: This document exceeds the limit of 250,000 line breaks.
+to: 此文档超过了 250,000 个换行的上限。
+
+# Kind of alert, a colored quote (model.cpp)
+en: Note
+context: alert
+to: 备注
+
+# Kind of alert, a colored quote (model.cpp)
+en: Tip
+context: alert
+to: 技巧
+
+# Kind of alert, a colored quote (model.cpp)
+en: Important
+context: alert
+to: 重要
+
+# Kind of alert, a colored quote (model.cpp)
+en: Warning
+context: alert
+to: 警告
+
+# Kind of alert, a colored quote (model.cpp)
+en: Caution
+context: alert
+to: 小心
+
+# Error message (network.cpp)
+en: The server sent the request somewhere else.
+to: 服务器将请求转到了别处。
+
+# Error message (network.cpp)
+en: The server did not answer.
+to: 服务器没有响应。
+
+# Error message (network.cpp)
+en: The server answered with error %1.
+to: 服务器返回错误 %1。
+
+# Error message (network.cpp)
+en: The server took too long to answer.
+to: 服务器响应时间过长。
+
+# Error message (network.cpp)
+en: The picture is too large.
+to: 图片太大。
+
+# Error message (network.cpp)
+en: This build has no network support.
+to: 此版本不支持网络。
+
+# Error message (network.cpp)
+en: Check the server address and the length.
+to: 请检查服务器地址和长度。
+
+# Error message (network.cpp)
+en: The server sent no picture.
+to: 服务器没有发送图片。
+
+# Title of a window (openwith.cpp); Text in a dialog (openwith.cpp)
+en: Markdown files
+to: Markdown 文件
+
+# Text (openwith.cpp)
+en: Open Markdown files with Marketta?
+to: 用 Marketta 打开 Markdown 文件吗？
+
+# Text (openwith.cpp)
+en: A double click on a .md file will then open it here. You can also do this later with File > Make Default for Markdown Files.
+to: 之后双击 .md 文件就会在这里打开。以后也可以通过“文件 > 设为 Markdown 文件的默认应用”进行设置。
+
+# Button (openwith.cpp)
+en: Use Marketta
+to: 使用 Marketta
+
+# Button (openwith.cpp, session.cpp)
+en: Not Now
+to: 以后再说
+
+# Error message (openwith.cpp)
+en: The app for Markdown files did not change. In Finder, select a .md file, choose File > Get Info, and set the app under Open with.
+to: Markdown 文件的打开应用没有改变。请在访达中选择一个 .md 文件，选取“文件 > 显示简介”，然后在“打开方式”下设置应用。
+
+# Text in a dialog (openwith.cpp)
+en: Markdown files now open with Marketta.
+to: Markdown 文件现在用 Marketta 打开。
+
+# Title of the sidebar, in capitals where the language has them (outline.cpp, window.cpp)
+en: OUTLINE
+to: 大纲
+
+# Tooltip of a button (outline.cpp)
+en: Close outline
+to: 关闭大纲
+
+# Menu command (outline.cpp)
+en: Expand All
+to: 全部展开
+
+# Menu command (outline.cpp)
+en: Collapse All
+to: 全部折叠
+
+# Error message (pandoc.cpp)
+en: The converted note exceeds the limit of 8 MiB.
+to: 转换后的笔记超过了 8 MiB 的上限。
+
+# Error message (pandoc.cpp)
+en: Pandoc could not convert this document.
+to: Pandoc 无法转换此文档。
+
+# Error message (pandoc.cpp)
+en: Pandoc could not be started.
+to: 无法启动 Pandoc。
+
+# Read aloud by screen readers (picker.cpp)
+en: Results
+to: 结果
+
+# Read aloud by screen readers (popups.cpp)
+en: Suggestions
+to: 建议
+
+# Tooltip in the format bar (popups.cpp)
+en: Link
+to: 链接
+
+# Tooltip in the format bar (popups.cpp)
+en: Text Color
+to: 文字颜色
+
+# Tooltip in the format bar (popups.cpp)
+en: Background Color
+to: 背景颜色
+
+# Tooltip in the format bar (popups.cpp)
+en: Red
+to: 红色
+
+# Tooltip in the format bar (popups.cpp)
+en: Orange
+to: 橙色
+
+# Tooltip in the format bar (popups.cpp)
+en: Yellow
+to: 黄色
+
+# Tooltip in the format bar (popups.cpp)
+en: Green
+to: 绿色
+
+# Tooltip in the format bar (popups.cpp)
+en: Blue
+to: 蓝色
+
+# Tooltip in the format bar (popups.cpp)
+en: Purple
+to: 紫色
+
+# Tooltip in the format bar (popups.cpp)
+en: Pink
+to: 粉色
+
+# Tooltip in the format bar (popups.cpp)
+en: Gray
+to: 灰色
+
+# Tooltip in the format bar (popups.cpp)
+en: No Color
+to: 无颜色
+
+# Button (popups.cpp); Choice after typing / or a hint over the text (tools.cpp)
+en: Open
+to: 打开
+
+# Button (popups.cpp)
+en: Edit
+to: 编辑
+
+# Button (popups.cpp)
+en: Remove Link
+to: 移除链接
+
+# Tooltip (popups.cpp)
+en: Block. Click for a menu, drag to move.
+to: 块。点击打开菜单，拖动可移动。
+
+# Tooltip (popups.cpp)
+en: Table row. Click for a menu, drag to move.
+to: 表格行。点击打开菜单，拖动可移动。
+
+# Tooltip (popups.cpp)
+en: Table column. Click for a menu, drag to move.
+to: 表格列。点击打开菜单，拖动可移动。
+
+# Read aloud by screen readers (popups.cpp)
+en: Block handle
+to: 块控制柄
+
+# Read aloud by screen readers (popups.cpp)
+en: Table row handle
+to: 表格行控制柄
+
+# Read aloud by screen readers (popups.cpp)
+en: Table column handle
+to: 表格列控制柄
+
+# Preferences (preferencewindow.cpp)
+en: Use a width such as 80ch, 900px or 70%.
+to: 请使用 80ch、900px 或 70% 这样的宽度。
+
+# Preferences (preferencewindow.cpp)
+en: Use an address that begins with https:// or http://.
+to: 请使用以 https:// 或 http:// 开头的地址。
+
+# Preferences (preferencewindow.cpp)
+en: This folder does not exist.
+to: 此文件夹不存在。
+
+# Preferences (preferencewindow.cpp)
+en: This is not a program. Use its full path.
+to: 这不是程序。请使用完整路径。
+
+# Title of a window (preferencewindow.cpp)
+en: Preferences
+to: 设置
+
+# Hint in an empty field (preferencewindow.cpp); Read aloud by screen readers (preferencewindow.cpp)
+en: Search settings
+to: 搜索设置
+
+# Read aloud by screen readers (preferencewindow.cpp)
+en: Pages
+to: 页面
+
+# Preferences (preferencewindow.cpp)
+en: No setting matches your search.
+to: 没有匹配的设置。
+
+# Button (preferencewindow.cpp)
+en: Restore Defaults…
+to: 恢复默认设置…
+
+# Question in a dialog (preferencewindow.cpp); Button in dialogs (translation.cpp)
+en: Restore Defaults
+to: 恢复默认设置
+
+# Question in a dialog (preferencewindow.cpp)
+en: Set everything in this window back to its default? Your theme, shortcuts and notes stay as they are.
+to: 要将此窗口中的所有设置恢复为默认值吗？你的主题、快捷键和笔记会保持不变。
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a folder
+to: 选择文件夹
+
+# Title of a file dialog (preferencewindow.cpp)
+en: Choose a program
+to: 选择程序
+
+# Hint in an empty field (preferencewindow.cpp); Preferences (preferencewindow.cpp)
+en: None
+to: 无
+
+# Page of the preferences (preferencewindow.cpp)
+en: General
+to: 通用
+
+# Group in the preferences (preferencewindow.cpp)
+en: Saving
+to: 保存
+
+# Preferences (preferencewindow.cpp)
+en: Save automatically
+to: 自动保存
+
+# Preferences (preferencewindow.cpp)
+en: Saves notes that already have a file. New notes need one save by you first.
+to: 保存已有文件的笔记。新笔记需要你先保存一次。
+
+# Preferences (preferencewindow.cpp)
+en: Save after
+to: 保存延迟
+
+# Preferences (preferencewindow.cpp)
+en: %1 s
+to: %1 秒
+
+# Preferences (preferencewindow.cpp)
+en: Time without changes before a note is saved.
+to: 停止更改多久后保存笔记。
+
+# Group in the preferences (preferencewindow.cpp)
+en: Startup
+to: 启动
+
+# Preferences (preferencewindow.cpp)
+en: At startup
+to: 启动时
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Restore the last windows and tabs
+to: 恢复上次的窗口和标签页
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open the last folder
+to: 打开上次的文件夹
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Open a certain folder
+to: 打开指定文件夹
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Start with an empty note
+to: 从空白笔记开始
+
+# Preferences (preferencewindow.cpp)
+en: Folder
+to: 文件夹
+
+# Preferences (preferencewindow.cpp)
+en: No folder
+to: 无文件夹
+
+# Group in the preferences (preferencewindow.cpp)
+en: Opening files
+to: 打开文件
+
+# Preferences (preferencewindow.cpp)
+en: Open notes for
+to: 打开笔记时
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Editing
+to: 可编辑
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Reading only
+to: 只读
+
+# Preferences (preferencewindow.cpp)
+en: Open files in a new window
+to: 在新窗口中打开文件
+
+# Preferences (preferencewindow.cpp)
+en: Open folders in a new window
+to: 在新窗口中打开文件夹
+
+# Preferences (preferencewindow.cpp)
+en: Preview files from the sidebar in one tab
+to: 在同一个标签页中预览边栏里的文件
+
+# Preferences (preferencewindow.cpp)
+en: The tab stays open once you edit the note or double-click the file.
+to: 编辑笔记或双击文件后，标签页会保持打开。
+
+# Preferences (preferencewindow.cpp)
+en: Show the tab bar
+to: 显示标签页栏
+
+# Group in the preferences (preferencewindow.cpp)
+en: Sidebar
+to: 边栏
+
+# Preferences (preferencewindow.cpp)
+en: Show open files above the folders
+to: 在文件夹上方显示打开的文件
+
+# Preferences (preferencewindow.cpp)
+en: Show the current note in the file tree
+to: 在文件树中显示当前笔记
+
+# Preferences (preferencewindow.cpp)
+en: Sort files by
+to: 文件排序方式
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date created
+to: 创建日期
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Date changed
+to: 修改日期
+
+# Preferences (preferencewindow.cpp)
+en: Sort in descending order
+to: 按降序排列
+
+# Preferences (preferencewindow.cpp)
+en: Hide in file tree
+to: 在文件树中隐藏
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns, separated by commas. For example: build, *.tmp
+to: 名称或模式，用逗号分隔。例如：build, *.tmp
+
+# Label before a choice of "Left" or "Right" (preferencewindow.cpp)
+en: Outline on the
+to: 大纲位置
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Left
+context: side
+to: 左侧
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Right
+context: side
+to: 右侧
+
+# Preferences (preferencewindow.cpp)
+en: Wrap long headings in the outline
+to: 大纲中的长标题自动换行
+
+# Group in the preferences (preferencewindow.cpp)
+en: Other
+to: 其他
+
+# Preferences (preferencewindow.cpp)
+en: Reading speed
+to: 阅读速度
+
+# Preferences (preferencewindow.cpp)
+en: %1 words per minute
+to: 每分钟 %1 个词
+
+# Preferences (preferencewindow.cpp)
+en: System language
+to: 系统语言
+
+# Preferences (preferencewindow.cpp)
+en: Language
+to: 语言
+
+# Preferences (preferencewindow.cpp)
+en: The window uses it when Marketta starts again.
+to: 重新启动 Marketta 后，窗口会使用此语言。
+
+# Preferences (preferencewindow.cpp)
+en: Show Pandoc import and export
+to: 显示 Pandoc 导入和导出
+
+# Preferences (preferencewindow.cpp)
+en: Needs the Pandoc program on this computer.
+to: 需要在这台电脑上安装 Pandoc 程序。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Editor
+to: 编辑器
+
+# Group in the preferences (preferencewindow.cpp)
+en: Text
+to: 文本
+
+# Preferences (preferencewindow.cpp)
+en: Font of the theme
+to: 主题的字体
+
+# Preferences (preferencewindow.cpp)
+en: Line width
+to: 行宽
+
+# Preferences (preferencewindow.cpp)
+en: Automatic
+context: line width
+to: 自动
+
+# Preferences (preferencewindow.cpp)
+en: For example 80ch for 80 characters, 900px or 70%.
+to: 例如 80ch 表示 80 个字符，也可用 900px 或 70%。
+
+# Preferences (preferencewindow.cpp)
+en: Write from right to left
+to: 从右向左书写
+
+# Preferences (preferencewindow.cpp)
+en: Code blocks keep their direction.
+to: 代码块保持原有方向。
+
+# Preferences (preferencewindow.cpp)
+en: Hide the scroll bar
+to: 隐藏滚动条
+
+# Preferences (preferencewindow.cpp)
+en: Code font
+to: 代码字体
+
+# Preferences (preferencewindow.cpp)
+en: Usual code font
+to: 常用代码字体
+
+# Preferences (preferencewindow.cpp)
+en: Code size
+to: 代码大小
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers beside code blocks
+to: 在代码块旁显示行号
+
+# Preferences (preferencewindow.cpp)
+en: Show line numbers in source code mode
+to: 在源代码模式中显示行号
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines at the start and end of code blocks
+to: 移除代码块开头和末尾的空行
+
+# Group in the preferences (preferencewindow.cpp)
+en: Typing
+to: 输入
+
+# Preferences (preferencewindow.cpp)
+en: Tab width
+to: 制表符宽度
+
+# Preferences (preferencewindow.cpp)
+en: %1 spaces
+to: %1 个空格
+
+# Preferences (preferencewindow.cpp)
+en: The Tab key inserts this many spaces. List items always move by two.
+to: Tab 键会插入这么多空格。列表项始终移动两个空格。
+
+# Preferences (preferencewindow.cpp)
+en: Close brackets
+to: 自动补全括号
+
+# Preferences (preferencewindow.cpp)
+en: Close quotes
+to: 自动补全引号
+
+# Preferences (preferencewindow.cpp)
+en: Close Markdown marks such as * and `
+to: 自动补全 * 和 ` 等 Markdown 标记
+
+# Preferences (preferencewindow.cpp)
+en: Offer blocks to insert after typing /
+to: 输入 / 后提供可插入的块
+
+# Preferences (preferencewindow.cpp)
+en: Show formatting buttons over selected text
+to: 在所选文字上方显示格式按钮
+
+# Preferences (preferencewindow.cpp)
+en: Check related tasks together
+to: 同时勾选相关任务
+
+# Preferences (preferencewindow.cpp)
+en: Encoding of new notes
+to: 新笔记的编码
+
+# Preferences (preferencewindow.cpp)
+en: Detect the encoding of files
+to: 检测文件的编码
+
+# Preferences (preferencewindow.cpp)
+en: Line endings of new notes
+to: 新笔记的换行符
+
+# Choice in the preferences (preferencewindow.cpp)
+en: LF (macOS and Linux)
+to: LF（macOS 和 Linux）
+
+# Choice in the preferences (preferencewindow.cpp)
+en: CRLF (Windows)
+to: CRLF (Windows)
+
+# Preferences (preferencewindow.cpp)
+en: End of file
+to: 文件末尾
+
+# Preferences (preferencewindow.cpp)
+en: Keep as typed
+to: 保持输入时的样子
+
+# Preferences (preferencewindow.cpp)
+en: End with one new line
+to: 以一个换行符结尾
+
+# Preferences (preferencewindow.cpp)
+en: Remove empty lines
+to: 移除空行
+
+# Page of the preferences (preferencewindow.cpp)
+en: Markdown
+to: Markdown
+
+# Group in the preferences (preferencewindow.cpp)
+en: Writing
+to: 书写
+
+# Preferences (preferencewindow.cpp)
+en: Bullets
+to: 项目符号
+
+# Choice in the preferences (preferencewindow.cpp)
+en: - Item
+to: - 项目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: * Item
+to: * 项目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: + Item
+to: + 项目
+
+# Preferences (preferencewindow.cpp)
+en: Numbers
+to: 编号
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1. Item
+to: 1. 项目
+
+# Choice in the preferences (preferencewindow.cpp)
+en: 1) Item
+to: 1) 项目
+
+# Preferences (preferencewindow.cpp)
+en: Headings
+to: 标题
+
+# Choice in the preferences (preferencewindow.cpp)
+en: # Heading
+to: # 标题
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Underlined, for levels 1 and 2
+to: 下划线式，用于 1 级和 2 级
+
+# Preferences (preferencewindow.cpp)
+en: Front matter
+to: Front Matter
+
+# Choice in the preferences (preferencewindow.cpp)
+en: YAML between ---
+to: --- 之间的 YAML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: TOML between +++
+to: +++ 之间的 TOML
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between ;;;
+to: ;;; 之间的 JSON
+
+# Choice in the preferences (preferencewindow.cpp)
+en: JSON between braces
+to: 花括号之间的 JSON
+
+# Preferences (preferencewindow.cpp)
+en: Put an empty line between new list items
+to: 在新列表项之间加入空行
+
+# Group in the preferences (preferencewindow.cpp)
+en: Syntax
+to: 语法
+
+# Preferences (preferencewindow.cpp)
+en: Superscript x^2^ and subscript H~2~O
+to: 上标 x^2^ 和下标 H~2~O
+
+# Preferences (preferencewindow.cpp)
+en: Footnotes [^1]
+to: 脚注 [^1]
+
+# Preferences (preferencewindow.cpp)
+en: Highlight ==text==
+to: 高亮 ==文本==
+
+# Preferences (preferencewindow.cpp)
+en: Alerts > [!NOTE]
+to: 提示框 > [!NOTE]
+
+# Preferences (preferencewindow.cpp)
+en: Show HTML as formatted text
+to: 将 HTML 显示为带格式的文本
+
+# Preferences (preferencewindow.cpp)
+en: Emphasis next to Chinese, Japanese and Korean punctuation
+to: 紧邻中日韩标点的加粗和斜体
+
+# Preferences (preferencewindow.cpp)
+en: Show a single line break as a space
+to: 将单个换行显示为空格
+
+# Preferences (preferencewindow.cpp)
+en: The line break stays in the file.
+to: 文件中仍保留换行。
+
+# Preferences (preferencewindow.cpp)
+en: Letters and Roman numerals in lists
+to: 列表中的字母和罗马数字
+
+# Preferences (preferencewindow.cpp)
+en: Changes {+added+} and [-removed-]
+to: 修订 {+新增+} 和 [-删除-]
+
+# Preferences (preferencewindow.cpp)
+en: Quotes between >>> lines
+to: >>> 行之间的引用
+
+# Group in the preferences (preferencewindow.cpp)
+en: Math
+to: 公式
+
+# Preferences (preferencewindow.cpp)
+en: Between dollar signs $x$
+to: 美元符号之间 $x$
+
+# Preferences (preferencewindow.cpp)
+en: As on GitHub $`x`$ and ```math
+to: 与 GitHub 相同，$`x`$ 和 ```math
+
+# Preferences (preferencewindow.cpp)
+en: Between \\( and \\)
+to: \\( 和 \\) 之间
+
+# Preferences (preferencewindow.cpp)
+en: Escaped brackets such as \\[TODO\\] then become formulas.
+to: 此时 \\[TODO\\] 等转义括号会变成公式。
+
+# Preferences (preferencewindow.cpp)
+en: Between \\\\( and \\\\)
+to: \\\\( 和 \\\\) 之间
+
+# Group in the preferences (preferencewindow.cpp)
+en: Diagrams
+to: 图表
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in light themes
+to: 浅色主题中的 Mermaid
+
+# Preferences (preferencewindow.cpp)
+en: Mermaid in dark themes
+to: 深色主题中的 Mermaid
+
+# Preferences (preferencewindow.cpp)
+en: PlantUML server
+to: PlantUML 服务器
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: the text of your PlantUML diagrams is sent to this server, which draws them. Leave it empty to send nothing.
+to: 隐私：PlantUML 图表的文本会发送到此服务器，由它绘制。留空则不发送任何内容。
+
+# Preferences (preferencewindow.cpp)
+en: Follow the light and dark mode of the system
+to: 跟随系统的浅色和深色模式
+
+# Preferences (preferencewindow.cpp)
+en: In light mode
+to: 浅色模式下
+
+# Preferences (preferencewindow.cpp)
+en: In dark mode
+to: 深色模式下
+
+# Preferences (preferencewindow.cpp)
+en: When you add an image
+to: 添加图片时
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Link to the file where it is
+to: 链接到文件原位置
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Copy it to the image folder
+to: 复制到图片文件夹
+
+# Choice in the preferences (preferencewindow.cpp)
+en: Upload it
+to: 上传
+
+# Preferences (preferencewindow.cpp)
+en: Images you paste are always stored, since they have no file.
+to: 粘贴的图片没有文件，因此始终会存储。
+
+# Preferences (preferencewindow.cpp)
+en: Image folder
+to: 图片文件夹
+
+# Preferences (preferencewindow.cpp)
+en: A folder beside the note. ${filename} stands for the name of the note.
+to: 笔记旁边的文件夹。${filename} 代表笔记的名称。
+
+# Preferences (preferencewindow.cpp)
+en: Upload program
+to: 上传程序
+
+# Preferences (preferencewindow.cpp)
+en: Path of PicGo
+to: PicGo 的路径
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: this program sends your images to the service it is set up for. Others may be able to see them there. Marketta runs it only to upload images you add.
+to: 隐私：此程序会将你的图片发送到它所配置的服务，其他人可能会在那里看到这些图片。Marketta 仅在上传你添加的图片时运行它。
+
+# Preferences (preferencewindow.cpp)
+en: Load images from the web
+to: 从网络加载图片
+
+# Preferences (preferencewindow.cpp)
+en: Privacy: opening a note then contacts the servers of its images. They learn your network address and when you read the note.
+to: 隐私：打开笔记时会连接其中图片所在的服务器。它们会得知你的网络地址和阅读笔记的时间。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Search
+to: 搜索
+
+# Label of a field: files that the search skips (preferencewindow.cpp)
+en: Skip
+to: 跳过
+
+# Preferences (preferencewindow.cpp)
+en: Names or patterns of files and folders, separated by commas.
+to: 文件和文件夹的名称或模式，用逗号分隔。
+
+# Preferences (preferencewindow.cpp)
+en: Largest file
+to: 文件大小上限
+
+# Preferences (preferencewindow.cpp)
+en: %1 MB
+to: %1 MB
+
+# Preferences (preferencewindow.cpp)
+en: Search hidden files and folders
+to: 搜索隐藏的文件和文件夹
+
+# Preferences (preferencewindow.cpp)
+en: Search files that .gitignore excludes
+to: 搜索被 .gitignore 排除的文件
+
+# Preferences (preferencewindow.cpp)
+en: Follow symbolic links
+to: 跟随符号链接
+
+# Page of the preferences (preferencewindow.cpp)
+en: Spelling
+to: 拼写
+
+# Preferences (preferencewindow.cpp)
+en: Check spelling while you type
+to: 输入时检查拼写
+
+# Preferences (preferencewindow.cpp)
+en: Uses the checker and the dictionaries of macOS. Right-click a marked word for suggestions.
+to: 使用 macOS 的拼写检查和词典。右键点击标记的单词可查看建议。
+
+# Preferences (preferencewindow.cpp)
+en: Not available on this system.
+to: 在此系统上不可用。
+
+# Page of the preferences (preferencewindow.cpp)
+en: Shortcuts
+to: 快捷键
+
+# Button (preferencewindow.cpp)
+en: Edit Shortcuts…
+to: 编辑快捷键…
+
+# Preferences (preferencewindow.cpp)
+en: Keyboard shortcuts
+to: 键盘快捷键
+
+# Preferences (preferencewindow.cpp)
+en: Change the keys of any command, or give keys to a command without them.
+to: 更改任何命令的按键，或为没有按键的命令指定按键。
+
+# Read aloud by screen readers (searchpane.cpp); Hint in an empty field (searchpane.cpp)
+en: Search files and contents
+to: 搜索文件和内容
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Match case
+to: 区分大小写
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Words
+to: 全字
+
+# Search in files (searchpane.cpp); Tooltip (window.cpp)
+en: Whole words only
+to: 仅匹配整个单词
+
+# Search in files (searchpane.cpp); Check box (window.cpp)
+en: Regex
+to: 正则
+
+# Search in files (searchpane.cpp)
+en: Regular expression
+to: 正则表达式
+
+# Read aloud by screen readers (searchpane.cpp)
+en: Search results
+to: 搜索结果
+
+# Search in files (searchpane.cpp)
+en: Invalid pattern: %1
+to: 无效的模式：%1
+
+# Search in files (searchpane.cpp)
+en: Searching…
+to: 正在搜索…
+
+# Number of search results. %1 is "3 files" (searchpane.cpp)
+en: %n match(es) in %1
+other: 在 %1中找到 %n 处匹配
+
+# Goes into "5 matches in %1" (searchpane.cpp)
+en: %n file(s)
+other: %n 个文件
+
+# Search in files (searchpane.cpp)
+en: Searching… %1
+to: 正在搜索… %1
+
+# Search in files (searchpane.cpp)
+en: No results
+to: 无结果
+
+# Search in files (searchpane.cpp)
+en: There are more. Search for something more specific to see the rest.
+to: 还有更多结果。请输入更具体的内容以查看其余结果。
+
+# Search in files (searchpane.cpp)
+en: The pattern is too complex for %n file(s).
+other: 此模式对 %n 个文件来说过于复杂。
+
+# Search in files (searchpane.cpp)
+en: Skipped the text of %n large file(s).
+other: 已跳过 %n 个大文件的文本。
+
+# Search in files (searchpane.cpp)
+en: Could not read %n file(s).
+other: 无法读取 %n 个文件。
+
+# Search in files (searchpane.cpp)
+en: Skipped very long lines in %n file(s).
+other: 已跳过 %n 个文件中过长的行。
+
+# Last line of a list of notes (session.cpp)
+en: and %n more
+other: 以及另外 %n 个
+
+# Title of a window (session.cpp)
+en: Recover documents
+to: 恢复文档
+
+# Message about changes that are not saved (session.cpp)
+en: Marketta closed before these changes were saved.
+to: Marketta 在保存这些更改之前关闭了。
+
+# Button (session.cpp)
+en: Recover
+to: 恢复
+
+# Button (session.cpp)
+en: Delete Changes
+to: 删除更改
+
+# Button (session.cpp)
+en: Reload From Disk
+to: 从磁盘重新加载
+
+# Button (session.cpp)
+en: Keep My Version
+to: 保留我的版本
+
+# Message about changes that are not saved (session.cpp)
+en: This file was moved or deleted. Save to write it again.
+to: 此文件已被移动或删除。保存即可重新写入。
+
+# Message about changes that are not saved (session.cpp)
+en: Another program changed this file. Your version has changes that are not saved.
+to: 另一个程序更改了此文件。你的版本中有未保存的更改。
+
+# Context menu of a misspelled word (spelling.cpp)
+en: No Suggestions
+to: 无建议
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Learn Spelling
+to: 学习拼写
+
+# Context menu of a misspelled word (spelling.cpp)
+en: Ignore Spelling
+to: 忽略拼写
+
+# Read aloud by screen readers (tabs.cpp); Tooltip (tabs.cpp)
+en: Close tab
+to: 关闭标签页
+
+# Read aloud by screen readers (tabs.cpp)
+en: Opened files
+to: 打开的文件
+
+# Title of the sidebar, in capitals where the language has them (tabs.cpp, window.cpp)
+en: FOLDERS
+to: 文件夹
+
+# Context menu of a tab (tabs.cpp)
+en: Close Others
+to: 关闭其他
+
+# Context menu of a tab (tabs.cpp)
+en: Close Saved
+to: 关闭已保存的
+
+# Context menu of a tab (tabs.cpp)
+en: Close All
+to: 全部关闭
+
+# Menu (tabs.cpp)
+en: &Window
+to: 窗口(&W)
+
+# Menu command (tabs.cpp)
+en: Minimize
+to: 最小化
+
+# Menu command: makes the window as large as the screen (tabs.cpp)
+en: Zoom
+to: 缩放
+
+# Menu command (tabs.cpp)
+en: Always on Top
+to: 始终置顶
+
+# Menu command (tabs.cpp)
+en: Bring All to Front
+to: 前置全部窗口
+
+# Menu command (tabs.cpp)
+en: Next Tab
+to: 下一个标签页
+
+# Menu command (tabs.cpp)
+en: Previous Tab
+to: 上一个标签页
+
+# Menu command (tabs.cpp)
+en: Move Tab Left
+to: 左移标签页
+
+# Menu command (tabs.cpp)
+en: Move Tab Right
+to: 右移标签页
+
+# Menu (tabs.cpp)
+en: Switch to Tab
+to: 切换到标签页
+
+# Menu command (tabs.cpp)
+en: Tab %1
+to: 标签页 %1
+
+# Menu command (tabs.cpp)
+en: Keep Tab Open
+to: 保持标签页打开
+
+# Menu command (tabs.cpp)
+en: Close Other Tabs
+to: 关闭其他标签页
+
+# Menu command (tabs.cpp)
+en: Close Saved Tabs
+to: 关闭已保存的标签页
+
+# Menu command (tabs.cpp)
+en: Close All Tabs
+to: 关闭所有标签页
+
+# Text (textsearch.cpp)
+en: this expression does not work with whole words
+to: 此表达式不能与全字匹配一起使用
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Alert: %1
+to: 提示框：%1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Diagram: %1
+to: 图表：%1
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Sequence
+to: 时序图
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: This footnote has no text yet.
+to: 此脚注还没有文本。
+
+# Choice after typing / or a hint over the text (tools.cpp)
+en: Go to Note
+to: 转到脚注
+
+# Button in dialogs (translation.cpp)
+en: OK
+to: 好
+
+# Button in dialogs: closes a note without saving it (translation.cpp)
+en: Discard
+to: 不保存
+
+# Button in dialogs on macOS: closes a note without saving it (translation.cpp)
+en: Don't Save
+to: 不保存
+
+# Button in dialogs (translation.cpp)
+en: &Yes
+to: 是(&Y)
+
+# Button in dialogs (translation.cpp)
+en: &No
+to: 否(&N)
+
+# Context menu of a text field (translation.cpp)
+en: &Undo
+to: 撤销(&U)
+
+# Context menu of a text field (translation.cpp)
+en: &Redo
+to: 重做(&R)
+
+# Context menu of a text field (translation.cpp)
+en: Cu&t
+to: 剪切(&T)
+
+# Context menu of a text field (translation.cpp)
+en: &Copy
+to: 复制(&C)
+
+# Context menu of a text field (translation.cpp)
+en: &Paste
+to: 粘贴(&P)
+
+# Context menu of a text field (translation.cpp)
+en: Delete
+to: 删除
+
+# Context menu of a number field (translation.cpp)
+en: &Select All
+to: 全选(&S)
+
+# Context menu of a number field: makes the number larger (translation.cpp)
+en: &Step up
+to: 增加(&I)
+
+# Context menu of a number field: makes the number smaller (translation.cpp)
+en: Step &down
+to: 减少(&D)
+
+# Hint in the field that records a keyboard shortcut (translation.cpp)
+en: Press shortcut
+to: 按下快捷键
+
+# Tooltip of the cross on a tab (translation.cpp)
+en: Close Tab
+to: 关闭标签页
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Left
+to: 向左滚动
+
+# Read aloud by screen readers: button that shows more tabs (translation.cpp)
+en: Scroll Right
+to: 向右滚动
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll here
+to: 滚动到此处
+
+# Context menu of a scroll bar: go to the start of the text (translation.cpp)
+en: Top
+to: 顶部
+
+# Context menu of a scroll bar: go to the end of the text (translation.cpp)
+en: Bottom
+to: 底部
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page up
+to: 向上翻页
+
+# Context menu of a scroll bar (translation.cpp)
+en: Page down
+to: 向下翻页
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll up
+to: 向上滚动
+
+# Context menu of a scroll bar (translation.cpp)
+en: Scroll down
+to: 向下滚动
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: About %1
+to: 关于 %1
+
+# Application menu of macOS (translation.cpp)
+en: Preferences...
+to: 设置...
+
+# Application menu of macOS (translation.cpp)
+en: Services
+to: 服务
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Hide %1
+to: 隐藏 %1
+
+# Application menu of macOS (translation.cpp)
+en: Hide Others
+to: 隐藏其他
+
+# Application menu of macOS (translation.cpp)
+en: Show All
+to: 全部显示
+
+# Application menu of macOS. %1 is Marketta (translation.cpp)
+en: Quit %1
+to: 退出 %1
+
+# Error with a file (translation.cpp)
+en: Permission denied
+to: 权限不足
+
+# Error with a file (translation.cpp)
+en: Too many open files
+to: 打开的文件过多
+
+# Error with a file (translation.cpp)
+en: No such file or directory
+to: 没有该文件或文件夹
+
+# Error with a file (translation.cpp)
+en: No space left on device
+to: 磁盘空间不足
+
+# Name of a key on the keyboard (translation.cpp)
+en: Ctrl
+context: key
+to: Ctrl
+
+# Name of a key on the keyboard (translation.cpp)
+en: Shift
+context: key
+to: Shift
+
+# Name of a key on the keyboard (translation.cpp)
+en: Alt
+context: key
+to: Alt
+
+# Name of a key on the keyboard (translation.cpp)
+en: Meta
+context: key
+to: Meta
+
+# Name of a key on the keyboard (translation.cpp)
+en: Space
+context: key
+to: 空格
+
+# Name of a key on the keyboard (translation.cpp)
+en: Tab
+context: key
+to: Tab
+
+# Name of a key on the keyboard (translation.cpp)
+en: Backspace
+context: key
+to: Backspace
+
+# Name of a key on the keyboard (translation.cpp)
+en: Return
+context: key
+to: Return
+
+# Name of a key on the keyboard (translation.cpp)
+en: Enter
+context: key
+to: Enter
+
+# Name of a key on the keyboard (translation.cpp)
+en: Del
+context: key
+to: Del
+
+# Name of a key on the keyboard (translation.cpp)
+en: Home
+context: key
+to: Home
+
+# Name of a key on the keyboard (translation.cpp)
+en: End
+context: key
+to: End
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgUp
+context: key
+to: PgUp
+
+# Name of a key on the keyboard (translation.cpp)
+en: PgDown
+context: key
+to: PgDown
+
+# Name of a key on the keyboard (translation.cpp)
+en: Left
+context: key
+to: 左
+
+# Name of a key on the keyboard (translation.cpp)
+en: Right
+context: key
+to: 右
+
+# Name of a key on the keyboard (translation.cpp)
+en: Up
+context: key
+to: 上
+
+# Name of a key on the keyboard (translation.cpp)
+en: Down
+context: key
+to: 下
+
+# Error message (uploader.cpp)
+en: The upload program could not be started.
+to: 无法启动上传程序。
+
+# Error message (uploader.cpp)
+en: The upload program took too long.
+to: 上传程序耗时过长。
+
+# Error message (uploader.cpp)
+en: The upload program failed.
+to: 上传程序运行失败。
+
+# Error message (uploader.cpp)
+en: The upload program printed no address.
+to: 上传程序没有输出地址。
+
+# Error message (uploader.cpp)
+en: Choose an upload program in the preferences first.
+to: 请先在设置中选择上传程序。
+
+# Read aloud by screen readers (viewer.cpp); Title of a window (viewer.cpp)
+en: Picture
+to: 图片
+
+# Button (viewer.cpp)
+en: Zoom out (-)
+to: 缩小 (-)
+
+# Button (viewer.cpp)
+en: Zoom in (+)
+to: 放大 (+)
+
+# Button that makes the picture fit in the window (viewer.cpp)
+en: Fit
+to: 适合窗口
+
+# Button (viewer.cpp)
+en: Fit in the window (0)
+to: 适合窗口 (0)
+
+# Button (viewer.cpp)
+en: Actual size (1)
+to: 实际大小 (1)
+
+# Button (viewer.cpp)
+en: Copy as an image
+to: 复制为图片
+
+# Button (viewer.cpp)
+en: Save as PNG…
+to: 保存为 PNG…
+
+# Button (viewer.cpp)
+en: Save as PNG
+to: 保存为 PNG
+
+# Button (viewer.cpp)
+en: Save as SVG…
+to: 保存为 SVG…
+
+# Button (viewer.cpp)
+en: Save as SVG
+to: 保存为 SVG
+
+# Zoom of a picture in percent (viewer.cpp); Zoom of the page in percent (window.cpp)
+en: %1%
+to: %1%
+
+# Title of a file dialog (viewer.cpp); Warning in a dialog (viewer.cpp)
+en: Save Diagram
+to: 保存图表
+
+# Warning in a dialog (viewer.cpp)
+en: The picture could not be saved.
+to: 无法保存图片。
+
+# Sidebar, search or word count (window.cpp)
+en: %n word(s)
+other: %n 个词
+
+# Sidebar, search or word count (window.cpp)
+en: %n character(s)
+other: %n 个字符
+
+# Sidebar, search or word count (window.cpp)
+en: %n line(s)
+other: %n 行
+
+# Sidebar, search or word count (window.cpp)
+en: %n minute(s)
+other: %n 分钟
+
+# Tooltip (window.cpp)
+en: Document statistics
+to: 文档统计
+
+# Tooltip of a button (window.cpp)
+en: Toggle sidebar
+to: 显示或隐藏边栏
+
+# Tooltip of a button (window.cpp)
+en: Source code mode
+to: 源代码模式
+
+# Tooltip of a button (window.cpp)
+en: Document menu
+to: 文档菜单
+
+# Hint in an empty field (window.cpp)
+en: Search file names
+to: 搜索文件名
+
+# Read aloud by screen readers (window.cpp)
+en: Open and recent files
+to: 打开的文件和最近的文件
+
+# Sidebar, search or word count (window.cpp)
+en: File tree
+to: 文件树
+
+# Sidebar, search or word count (window.cpp)
+en: Search files
+to: 搜索文件
+
+# Tooltip of a button (window.cpp)
+en: New document
+to: 新建文档
+
+# Hint in an empty field (window.cpp)
+en: Find
+to: 查找
+
+# Tooltip (window.cpp)
+en: Regular expression. Replacements can use \\1 or $1 for a group.
+to: 正则表达式。替换内容可用 \\1 或 $1 表示分组。
+
+# Tooltip of a button (window.cpp)
+en: Previous
+to: 上一个
+
+# Tooltip of a button (window.cpp)
+en: Next
+to: 下一个
+
+# Hint in an empty field (window.cpp)
+en: Replace with
+to: 替换为
+
+# Sidebar, search or word count (window.cpp)
+en: Replace All
+to: 全部替换
+
+# Sidebar, search or word count (window.cpp)
+en: Replace
+to: 替换
+
+# Hint in an empty field (window.cpp)
+en: Filter files
+to: 筛选文件
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: OPENED FILES
+to: 打开的文件
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: SEARCH
+to: 搜索
+
+# Title of the sidebar, in capitals where the language has them (window.cpp)
+en: FILES
+to: 文件
+
+# Sidebar, search or word count (window.cpp)
+en: In Selection
+to: 所选内容
+
+# Sidebar, search or word count (window.cpp)
+en: The expression needs too much work here.
+to: 此表达式在这里计算量过大。
+
+# Sidebar, search or word count (window.cpp)
+en: Skipped lines over %1 characters.
+to: 已跳过超过 %1 个字符的行。
+
+# Sidebar, search or word count (window.cpp)
+en: Invalid
+to: 无效
+
+# Sidebar, search or word count (window.cpp)
+en: Too complex
+to: 过于复杂
+
+# Sidebar, search or word count (window.cpp)
+en: No Results
+to: 无结果

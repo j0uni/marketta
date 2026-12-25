@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Marketta
+Comment=Write and edit Markdown files
+Exec=marketta %F
+Icon=marketta
+Categories=Utility;TextEditor;
+MimeType=text/markdown;text/plain;
+StartupWMClass=marketta
